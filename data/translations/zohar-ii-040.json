@@ -1,0 +1,1128 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 2,
+  "chapters": [
+    {
+      "id": "24a",
+      "title": "II 24a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Er zijn andere metalen die hen gelijken (zoals deze).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie: vuur, geest (roeach), water en aarde. Dit zijn de eersten en de wortels van boven en van beneden, en de lagere zijn op de hogere gegrondvest. Dit zijn de vier voor de vier zijden van de wereld, en zij staan op deze vier: noorden, zuiden, oosten en westen. Dit zijn de vier zijden van de wereld, en zij staan op deze vier. Vuur aan de noordzijde, geest aan de oostzijde, water aan de zuidzijde, omdat het zuiden heet en droog is en water koud en vochtig; aarde aan de westzijde. Deze vier zijn aan deze vier verbonden, en alles is één. En deze vier maken de vier metalen, namelijk goud, zilver, koper en ijzer. Zie, dat zijn twaalf, en alles is één.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kom en zie: het vuur is aan de linkerkant, aan de noordzijde, want het vuur heeft de kracht van hitte, en zijn droogte is sterk, en het noorden is zijn tegendeel. Het is één, vermengd met het ander. Water is aan de rechterkant, en dat is de zuidzijde. En de Heilige, gezegend zij Hij, om ze samen te voegen (variant: om ze terug te brengen) tot één, maakt de ene menging zoals de andere: het noorden is koud en vochtig, het vuur is heet en droog; Hij verwisselt ze naar de zuidzijde; het zuiden is heet en droog, het water koud en vochtig; en de Heilige, gezegend zij Hij, mengt ze tot één, zodat water uit het zuiden voortkomt en het noorden binnengaat, en uit het noorden komt water voort, vuur komt voort uit het noorden en gaat binnen in de kracht van het zuiden, en uit het zuiden komt de kracht van hitte voort naar de wereld. Omdat de Heilige, gezegend zij Hij, het ene van het andere leent, en ieder leent aan zijn metgezel van het zijne, zoals het hem past; zo ook geest en oosten, opdat ieder aan zijn metgezel leent en het ene in het andere wordt opgenomen om tot één verenigd te worden.",
+          "notes": [],
+          "uncertainties": [
+            "‘om ze terug te brengen’ is een variant in de bron tussen haakjes; de hoofdlezing is ‘samen te voegen’."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: het vuur van deze zijde en het water van die zijde zijn tegengesteld, en de geest (roeach) kwam tussen hen in en greep beide zijden, zoals geschreven staat: “En de geest van Elohim zweefde over het oppervlak van de wateren” (Genesis 1:2). Want het vuur staat boven aan deze zijde, en de wateren staan op het aanzicht van de aarde. De geest bracht zich tussen hen in en greep beide zijden en scheidde de tegenstelling.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "De aarde, waarop de wateren staan, en de geest en het vuur, ontvangt van alle drie, door de kracht van deze drie die erop staan.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie: geest en oosten. Het oosten is heet en vochtig; de geest is (koud en droog, de zijde die droog is) heet en vochtig. Daarom grijpt hij beide zijden, want het vuur is heet en droog en het water koud en vochtig; de geest is heet en vochtig; de zijde die heet is grijpt het vuur, de zijde die vochtig is grijpt het water, en daarom stemt hij in met beiden en scheidt de tegenstelling tussen vuur en water.",
+          "notes": [],
+          "uncertainties": [
+            "het haakje in de bron (‘koud en droog’) past niet bij de rest van de zin, dat wil zeggen ‘heet en vochtig’; vertaald zoals het er staat."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "De aarde is koud en droog, en daarom ontvangt zij alle vier en werken zij alle op haar, en zij ontvangt van allen om met hun krachten voedsel voort te brengen voor de wereld. Want in het westen is de aarde, die koud en droog is, verbonden, en de zijde die koud is, is verbonden met het noorden, dat koud en vochtig is, want het koude verbindt zich met het koude; daarom verbindt het noorden zich op deze wijze met het westen. Het zuiden, dat heet en droog is, verbindt zich met de droogte van dat westen, aan de Andere Kant, en het westen verbindt zich met twee zijden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Zo verbindt het zuiden zich met het oosten, want de hitte van het zuiden verbindt zich met de hitte van het oosten, en het oosten verbindt zich met het noorden, want zijn vochtigheid verbindt zich met de vochtigheid van het noorden. Nu blijkt: zuidoostelijk, oostnoordelijk, noordwestelijk, westzuidelijk, en alles is in elkaar gevlochten, zodat het ene uit het andere voortkomt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Zo maakt het noorden goud, want uit de kracht van het vuur wordt goud gemaakt, en dat is wat geschreven staat: “Uit het noorden komt goud” (Job 37:25). Het vuur verbindt zich met de aarde en wordt goud, en dat is wat geschreven staat: “En goudstof is voor hem” (Job 28:6), en het geheim hiervan: “twee cherubs van goud” (Exodus 25:18). Het water verbindt zich met de aarde, en de koelte met de vochtigheid maakt zilver. Nu verbindt de aarde zich met twee zijden, met goud en met zilver, en wordt daartussen gegeven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "De geest verbindt zich met het water, en verbindt zich …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "24b",
+      "title": "II 24b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… met het vuur, en brengt de twee voort: het aanzien van glanzend koper (Ezechiël 1:7). En de aarde die wij noemden, wanneer zij alleen is, komt door haar droogte en koelte als ijzer voort, en als teken: “Als het ijzer stomp is geworden, enzovoort” (Prediker 10:10). Deze aarde verbindt zich met allen, en allen werken erin zoals zij zelf.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie: zonder aarde is er geen goud, zilver of koper, want ieder leent aan zijn metgezel van het zijne om zich aan elkaar te verbinden, en de aarde verbindt zich met allen, omdat twee zijden, vuur en water, haar vasthouden; en de geest nadert haar door deze twee, en zij werkt erin. Men vindt dat wanneer de aarde zich met hen verenigt, zij andere aarde maakt en voortbrengt die gelijk is aan hen. Zoals goud een groene aarde voortbrengt, sosfita, die precies als goud is; zoals zilver lood voortbrengt; zoals het hogere koper tin voortbrengt, kassiteros, dat klein koper is; zoals ijzer ijzer voortbrengt. En als teken: “Ijzer scherpt ijzer” (Spreuken 27:16).",
+          "notes": [],
+          "uncertainties": [
+            "de namen ‘sosfita’ en ‘kassiteros’ (groene aarde, tin) zijn niet met zekerheid te vertalen; hier getranscribeerd."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kom en zie: vuur, geest, water en aarde zijn allen aan elkaar gehecht en verbonden, en er is geen scheiding tussen hen. Maar de aarde verbindt zich, wanneer zij voortbrengt, niet op dezelfde wijze als die hogere; zoals er staat: “En van daar wordt het verdeeld en wordt het vier hoofden” (Genesis 2:10). Hierdoor ontstond de scheiding. Want wanneer de aarde voortbrengt door de kracht van de drie hogere, brengt zij vier rivieren voort, en daar vindt men edelstenen, en zij bevinden zich op één plaats, zoals geschreven staat: “Het bedolach en de onyx-steen” (Genesis 2:12). En deze edelstenen zijn twaalf, en zij zijn voor de vier zijden van de wereld, tegenover de twaalf stammen, zoals geschreven staat: “En de stenen zullen zijn naar de namen van de zonen van Israël, twaalf naar hun namen” (Exodus 28:21). En deze twaalf runderen zijn onder de zee.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: al deze vier hogere zijden die wij noemden, hoewel zij aan elkaar verbonden zijn en het bestaan van boven en beneden vormen, het bestaan van de wereld hangt meer van de geest af, want alles bestaat erdoor, en de levensziel (nefesj) bestaat alleen door de geest. Als de geest zelfs één ogenblik zou verminderen, zou de levensziel niet kunnen bestaan. En dit geheim is geschreven: “Ook zonder kennis is de nefesj niet goed” (Spreuken 19:2): de levensziel zonder geest is niet goed en kan niet bestaan. En zie, die twaalf die wij noemden, dat zijn de twaalf stenen, dat zijn de twaalf runderen die onder de zee zijn; daarom namen die twaalf vorsten, “al het vee voor het brandoffer, twaalf varren, enzovoort” (Numeri 7:87). En alles is een hoog geheim, en wie op deze woorden let, let op het geheim van de hoge wijsheid waarop alles rust.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Sjimon zei: Wat Rabbi Chizkia zei, dat toen de Heilige, gezegend zij Hij, de mens schiep uit het stof van het aardse heiligdom, hem de ziel uit het stof van het hemelse heiligdom werd gegeven. Zoals toen hij uit het aardse stof werd geschapen, drie zijden van de elementen der wereld zich met hem verbonden, zo ook toen hij uit het hemelse stof werd geschapen, verbonden zich drie elementen van de wereld met hem, en Adam werd volmaakt. En dit is wat geschreven staat: “Gelukkig is de mens aan wie JHWH geen schuld toerekent, en in wiens geest geen bedrog is” (Psalm 32:2). Wanneer rekent JHWH hem geen schuld toe? Op het moment dat er in zijn geest geen bedrog is. Kom en zie: Mozes werd meer volmaakt dan de aartsvaders, omdat God met hem sprak op een hogere trede dan allen; Mozes was het binnenste van het paleis van de hoge Koning. Daarom staat geschreven: “En Ik verscheen aan Abraham, aan Isaak en aan Jakob, enzovoort” (Exodus 6:3). En wij hebben het woord al verklaard:",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“Daarom zeg tot de Israëlieten: Ik ben JHWH, en Ik zal u uitleiden” (Exodus 6:6). Rabbi Jehoeda zei: Dit vers is omgekeerd, want er staat eerst: “en Ik zal u uitleiden van onder de lasten van Egypte”, daarna: “en Ik zal u redden uit hun dienstbaarheid”, daarna: “en Ik zal u verlossen”. Het had eerst moeten staan: “en Ik zal u verlossen”, daarna “en Ik zal u uitleiden”. Maar dit is het fundament van alles: de Heilige, gezegend zij Hij, wilde hen eerst met de lof van het geheel verblijden, eerst.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Josi zei: Dit is de lof van het geheel: “en Ik zal u tot een volk voor Mij nemen, en Ik zal …”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כד ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "25a",
+      "title": "II 25a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… voor u tot God. Daarna zei hij tegen hem: In die tijd hadden zij geen lof dan de uittocht, omdat zij dachten dat zij nooit uit hun slavernij zouden komen, want zij zagen dat alle gevangenen die bij hen waren met een toverknoop werden vastgebonden en nooit uit hun midden konden ontkomen. Daarom wordt hun aangekondigd wat hun het liefste van alles is. En als je zegt: ook al gaan zij uit, misschien zullen zij achter hen aan gaan om hen kwaad te doen, er staat: “En Ik zal u verlossen van hun dienstbaarheid” (Exodus 6:6). En als je zegt: zij gaan uit en worden gered, maar er zal voor hen geen losgeld zijn, leert de Schrift: “En Ik zal u verlossen met uitgestrekte arm” (Exodus 6:6). En als je zegt: Hij zal hen niet aannemen, er staat: “En Ik zal u tot Mij nemen” (Exodus 6:7). En als je zegt: als Hij hen aanneemt, zal Hij hen niet naar het land brengen, er staat: “En Ik zal u brengen, enzovoort” (Exodus 6:8).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כה א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "De Trouwe Herder (Raja Mehemna): “En Ik zal u tot Mij nemen tot een volk, en Ik zal voor u tot God zijn, en gij zult weten dat Ik JHWH uw God ben, enzovoort” (Exodus 6:7). Dit is het eerste van alle geboden, het begin van alle geboden: God in het algemeen te kennen. Wat is “in het algemeen”? Te weten dat er een hoogste macht is, die de Heer van de wereld is, die alle werelden schiep, de hemelen en de aarde en al hun heirlegers. Dit is het algemene, en het einde van alles is het bijzondere: Hem in het bijzonder te kennen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "רעיא מהימנא דף כה א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "3",
+          "nl": "Het algemene en het bijzondere zijn hoofd en einde, het geheim van man en vrouw tezamen. En de mens in deze wereld houdt zich bezig met het algemene en het bijzondere: de mens in deze wereld is algemeen en bijzonder, de inrichting van deze wereld is algemeen en bijzonder. Daarom is het begin van alles te weten dat er een heerser en rechter over de wereld is, die Heer is van alle werelden, en dat Hij de mens uit het stof schiep en de levende ziel (nesjama) in zijn neus blies. Dit is de algemene wijze.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "רעיא מהימנא דף כה א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Toen Israël uit Egypte trok, kenden zij God niet. Zodra Mozes bij hen kwam, leerde hij hun dit eerste gebod, zoals geschreven staat: “En gij zult weten dat Ik JHWH uw God ben, die u uit Egypte heeft uitgeleid” (Exodus 6:7). En als dit gebod er niet was geweest, zouden de Israëlieten niet geloofd hebben in alle wonderen en machtige daden die Hij in Egypte voor hen deed. Toen zij dit gebod op algemene wijze kenden, werden voor hen wonderen en machtige daden verricht. En aan het eind van de veertig jaren, waarin zij zich bezighielden met al die geboden van de Tora die Mozes hun leerde, zowel degenen die in het land wonen als degenen die buiten het land wonen, toen leerde hij hen op bijzondere wijze, zoals geschreven staat: “En gij zult heden weten en het ter harte nemen, dat JHWH de God is” (Deuteronomium 4:39). Heden, precies, wat van ouds niet was toegestaan. “Dat JHWH de God is”, dit op bijzondere wijze. In dit woord zitten veel geheimen en verborgenheden, en dit en het eerdere zijn één woord: het ene algemeen, het andere bijzonder.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "רעיא מהימנא דף כה א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En als je zegt: er staat “De vreze van JHWH is het begin van kennis” (Spreuken 1:7). Het antwoord: dat is op bijzondere wijze, om te weten wie de vreze van JHWH is. En hoewel een mens God moet vrezen voordat hij Hem kent, staat hier “het begin van kennis” om Hem te kennen, want dit is het begin om Hem op bijzondere wijze te kennen. Daarom is het eerste gebod: God te kennen in het algemeen en in het bijzonder, aan het begin en aan het einde. En dit is het geheim: “Ik ben de eerste, en Ik ben de laatste” (Jesaja 44:6). Ik ben de eerste in het algemeen, en Ik ben de laatste in het bijzonder, en alles is in het algemeen één en één geheim.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "רעיא מהימנא דף כה א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Wanneer men dit in het algemeen kent, vervolmaakt men alle ledematen. En wat zijn de 248 geboden? Dat zijn de 248 leden van de mens. Wanneer hij zich daarin op dit algemene heeft volmaakt, dan kent hij het op bijzondere wijze, want dat is het heil voor allen, en hij kent alle dagen van het jaar, die zich verenigen om heil te geven aan alle leden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "רעיא מהימנא דף כה א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "7",
+          "nl": "En als je zegt: hoe geven alle dagen van het jaar heil aan alle leden? Zeker, zo is het boven en beneden: het jaar en zijn dagen geven heil aan alle leden, boven en beneden. Wanneer de leden (op het moment dat) zegeningen uitstorten over de dagen van het jaar, dan komen heil en leven op ons neer van boven, en worden zij van alles vervuld. Wie maakt hen? De dagen van het jaar. Zo ook beneden: wanneer de mens zijn lichaam heiligt met deze geboden van de Tora, is er geen dag waarop hij niet gezegend wordt, en wanneer zij van hem gezegend worden, dan hangen leven en heil van boven op hem. Wie maakt hem? Die dagen van het jaar, zoals zij van boven gezegend worden uit het geheim van …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "רעיא מהימנא דף כה א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "25b",
+      "title": "II 25b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“En Mozes sprak zo tot de Israëlieten, maar zij luisterden niet naar Mozes vanwege de kortademigheid van de geest” (Exodus 6:9). Wat betekent “vanwege de kortademigheid van de geest”? Rabbi Jehoeda zei: omdat zij zich niet vermenigvuldigden en de geest niet verzamelden. Rabbi Sjimon zei: “vanwege de kortademigheid van de geest” betekent dat zij zich vermenigvuldigden voordat het jubeljaar kwam om hen zegen te geven, en de latere geest was er voordat hij macht kreeg om zijn wetten te maken; toen was er het gevolg van de geest. En wie is die geest? De latere geest die wij noemden, (variant: voordat het jubeljaar hem zegen gaf over deze geest, om de lagere ziel in stand te houden; en deze geest heerste niet over de ziel, behalve wanneer hij van het jubeljaar gezegend was; dan is er geest). En wie is de geest? Dit is Jakob, zoals geschreven staat: “En de geest leefde op, enzovoort” (Genesis 45:27).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כה ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Zie, er staat: “Zie, de Israëlieten hebben naar mij niet geluisterd; hoe zal Farao naar mij luisteren, ik die onbesneden lippen heb?” (Exodus 6:12). Wat betekent “ik die onbesneden lippen heb”? Het staat toch al eerder geschreven: “Ik ben geen man van woorden … want zwaar van mond en zwaar van tong ben ik” (Exodus 4:10). En de Heilige, gezegd zij Hij, antwoordde hem: “Wie heeft de mond aan de mens gemaakt, enzovoort?” En Hij zei: “En Ik zal met uw mond zijn” (Exodus 4:12). Zou je denken dat het niet zo was? Maar nu zegt hij: “ik die onbesneden lippen heb”. Als dat zo is, waar is dan het woord dat de Heilige, gezegend zij Hij, hem eerst beloofde? Maar het geheim is dit: Mozes was de stem, en het woord dat zijn eigen woord was, was in ballingschap, en hij kon de woorden niet uitspreken. Daarom zei hij: “en hoe zal Farao naar mij luisteren”, terwijl mijn woord nog in zijn ballingschap is, want ik heb geen woord; ik ben alleen stem, een slechter woord dat in ballingschap is. Daarom verbond de Heilige, gezegend zij Hij, Aäron met hem.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כה ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kom en zie: zolang het woord in ballingschap was, was de stem van het woord weggenomen, en het woord zweeg zonder stem. Toen Mozes kwam, kwam de stem, en Mozes was een stem zonder woord, omdat het woord in ballingschap was; zolang het woord in ballingschap was, ging Mozes met een stem zonder woord. Zo ging het tot zij de berg Sinaï naderden en de Tora werd gegeven. Toen werd de stem met het woord verenigd, en toen sprak hij woord, zoals geschreven staat: “En God sprak al deze woorden” (Exodus 20:1). Toen was Mozes volmaakt in het woord, zoals het hoort: stem en woord samen in volmaaktheid. Daarom was Mozes verdrietig dat het woord hem ontbrak, behalve op het moment dat hij klaagde, toen geschreven staat: “Want sinds ik kwam tot Farao om in Uw naam te spreken …” (Exodus 5:23). Onmiddellijk daarna: “En God sprak tot Mozes” (Exodus 6:2).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כה ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie dat het zo is: hij begon het woord te spreken en hield op, omdat de tijd nog niet gekomen was. Er staat: “En God sprak …”, en hij hield op en voltooide de stem, zoals geschreven staat: “En Hij zei tot hem: Ik ben JHWH” (Exodus 6:2). Omdat het woord in ballingschap was en de tijd om te spreken nog niet gekomen was, daarom was Mozes in het begin niet volmaakt in het woord, zoals het scheen; het was alleen stem, en het woord kwam om hem uit de ballingschap te brengen. Zodra hij uit de ballingschap kwam en stem en woord samen op de berg Sinaï verenigd werden, werd Mozes volmaakt en tot rust gebracht, en toen waren stem en woord samen in volmaaktheid.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כה ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie: alle dagen dat Mozes in Egypte was, wilde hij het woord uit de ballingschap brengen, maar hij sprak geen woord dat het woord was. Zodra hij uit de ballingschap kwam en de stem zich met het woord verenigde, leidde en sprak dat woord, dat het woord was, tot de Israëlieten. Maar hij sprak niet, totdat zij bij de berg Sinaï kwamen en hij de Tora aanving, zoals het hoorde. En als je zegt: “Toen God zei: opdat het volk niet van spijt berouw krijgt” (Exodus 13:17): er staat niet “toen Hij sprak” maar “toen Hij zei”. Dat is de wil van het hart in het verborgene, en dit hebben wij al verklaard.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כה ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "… van de mens, zo werden zij ook van beneden gezegend uit het geheim van de mens.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "רעיא מהימנא דף כה ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "7",
+          "nl": "De Trouwe Herder (Raja Mehemna): Gelukkig zijn de Israëlieten in deze wereld met deze geboden van de Tora, die mens genoemd worden, zoals geschreven staat: “Gij zijt mensen” (Ezechiël 34:31): gij wordt mens genoemd, en de heidenen worden niet mens genoemd. Omdat Israël mens genoemd wordt, hebben zij zich bezig te houden met deze geboden van de Tora, opdat alles één wordt in het geheim van de mens.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "רעיא מהימנא דף כה ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Toen de Heilige, gezegend zij Hij, de Tora aan Israël op de berg Sinaï gaf, was het eerste woord “Ik” (anochi). Anochi leidt naar vele hoge geheimen, en hier is het geheim van het eerste gebod om God in het algemeen te kennen, want er staat “Ik”. Dit wijst erop dat er een hoogste God bestaat die over de wereld heerst, zoals gezegd wordt: “Want JHWH, uw God, is een verterend vuur” (Deuteronomium 4:24). Het eerste gebod is algemeen, en daarna in het bijzonder, omdat er staat: “JHWH, uw God”: dat is het bijzondere. Dit is algemeen en bijzonder, het eerste gebod dat men moet kennen, vooraan en achteraan, zoals wij hebben uitgelegd (zover de Trouwe Herder):",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "רעיא מהימנא דף כה ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "26a",
+      "title": "II 26a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“En God sprak tot Mozes en zei tot hem: Ik ben JHWH.” Rabbi Jehoeda begon: “Ik ben opgestaan om mijn Liefste open te doen, maar mijn Liefste was weggeglipt en voorbijgegaan, enzovoort” (Hooglied 5:5). “Ik ben opgestaan om mijn Liefste open te doen”: dit is de stem. Kom en zie: de gemeenschap van Israël, wanneer zij in ballingschap is, wordt haar stem weggenomen en haar woord gestolen, zoals gezegd wordt: “Ik was stom van stilte” (Psalm 39:3). En als het woord in beweging komt, wat staat er dan? “En mijn Liefste was weggeglipt en voorbijgegaan”, want de stem is van haar weggenomen en het woord is gestopt. Daarom: “En God sprak tot Mozes”: hij begon te spreken, hield op en zweeg; daarna voltooide hij de stem en zei: “En Hij zei tot hem: Ik ben JHWH.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“En Ik verscheen aan Abraham, aan Isaak en aan Jakob” (Exodus 6:3). Bij Jakob staat een extra vav, die de volmaaktheid van de aartsvaders aanduidt, zoals gezegd wordt: “God van Abraham, God van Isaak en God van Jakob”; bij Jakob de extra vav. Rabbi Josi zei: Als dat zo is, staat er toch: “Ik ben JHWH, de God van uw vader Abraham en de God van Isaak”; dan is er bij Isaak een extra vav? Hij zei tegen hem: Dat is juist, want Jakob was nog in leven, en hij voegde Jakob bij Isaak, omdat (hij stervende was): zijn ogen waren verduisterd en hij was als een dode. Want zolang de mens in deze wereld leeft, noemt men de heilige Naam niet over hem; daarom voegde hij hem bij Isaak. Nu, nu Jakob gestorven is, komt het woord op zijn plaats, zoals geschreven staat: “En Ik verscheen aan Abraham, aan Isaak en aan Jakob”, met de extra vav.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Met El Sjaddai” (Exodus 6:3). Ik liet Mij aan hen zien door een spiegel die niet verlicht was, en Ik liet Mij niet zien door een spiegel die verlicht was. En als je zegt: zij gebruikten alleen de vrouwelijke zijde (nukva) en niet meer: kom en zie, zij werden niet voor eeuwig gescheiden, zoals geschreven staat: “En Ik zal ook Mijn verbond met u oprichten” (Exodus 6:4), want het verbond is met haar verbonden. Van de Heilige, gezegend zij Hij, moet de mens leren, want Hij zegt dat Hij hen niet scheidde, zoals geschreven staat: “Met El Sjaddai”, en geschreven staat: “En Ik zal ook Mijn verbond met u oprichten”, opdat het in één eenheid bestaat. “En Ik zal ook Mijn verbond met u oprichten, enzovoort”: er is gezegd dat wie het verbond waardig is, het land erft.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Chijja en Rabbi Josi waren op een dag bij Rabbi Sjimon. Rabbi Sjimon begon en zei: “Vlucht voor het zwaard, want de toorn der misdaden is het zwaard, opdat gij het oordeel kent” (Job 19:29); er staat “Sjadon”. “Vlucht voor het zwaard”: wie is het zwaard? Dit is het wrekende zwaard van het verbond (Leviticus 26:25), want dit zwaard staat om hem te treffen die het verbond verloochent. Iedere wraak die over hem komt die het verbond verloochent, is dit zwaard, zoals geschreven staat: “Want de toorn der misdaden is het zwaard.” Waarom? Omdat wie het verbond verloochent, het verlangen afsnijdt, en wie het neemt, neemt het niet, en het wordt niet aan zijn plaats teruggegeven, want het keert niet terug naar zijn plaats.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En wie dit verbond bewaart, maakt dat dit verbond naar zijn plaats terugkeert, en de hogeren en lageren worden gezegend. Wie brengt dit verbond terug naar zijn plaats? Wanneer er rechtvaardigen in de wereld gevonden worden. Waar weten wij dat? Uit dit: “En Ik zal ook Mijn verbond met u oprichten, om hun het land Kanaän te geven, het land van hun verblijf” (Exodus 6:4). Wat is “verblijf”? Zoals gezegd: “Vlucht voor het zwaard”, want het is de plaats waar men in de wereld verblijft; daarom: “Vlucht voor het zwaard.” “Waar zij verbleven”: vanaf het moment dat zij de Heilige, gezegend zij Hij, naderden, vreesden zij Hem met een grote vrees, en de hoge vrees daarin was om Zijn geboden te bewaren (variant: en vrees, vrees, de hoge vrees daarin). Want als in dit (variant: want als het niet rust) de vrees niet op het hoofd van de mens rust, vreest hij de Heilige, gezegend zij Hij, nooit in de overige geboden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie: wanneer Israël van beneden opwekt en zich tot de Heilige, gezegend zij Hij, richt en tot Hem schreeuwt, wat staat er? “En Ik zal gedenken Mijn verbond” (Exodus 6:5), want in het verbond staat “gedenk”. Dan wekt het verlangen om alles aan één band te verbinden. Zodra dit verbond gewekt is, is de band van alles gewekt, en “En Ik zal gedenken Mijn verbond”, om zich op zijn plaats te paren. Daarom: “Zeg daarom tot de Israëlieten: Ik ben JHWH.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En JHWH sprak tot Mozes en tot Aäron, en gaf hun een bevel aan de Israëlieten en aan Farao, de koning van Egypte.” Rabbi Josi zei: “aan de Israëlieten”, om tot hen met zachtheid te spreken zoals het betaamt, …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "26b",
+      "title": "II 26b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… en aan Farao, om hem eer te bewijzen en hem te bevestigen.",
+          "notes": [],
+          "uncertainties": [
+            "het slotwerkwoord van deze zin is niet eenduidig; vertaald als ‘bevestigen’."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Jisa zei: Waarom staat hier direct “Dit zijn de hoofden van de vaderhuizen” (Exodus 6:14)? Maar de Heilige, gezegend zij Hij, zei tegen hem: Spreek tot de Israëlieten met zachtheid, want hoewel zij in zware dienstbaarheid zitten, zijn zij zonen van koningen. Daarom staat: “Dit zijn de hoofden van de vaderhuizen”: dezen die gij ziet, zijn de hoofden van de vaderhuizen. Rabbi Chijja zei: Omdat zij allen hun zeden niet veranderden en zich niet met een ander volk vermengden, zijn dit degenen die op hun heilige plaats stonden en de Egyptenaren niet toestonden zich met hen te vermengen. Rabbi Acha zei: om Mozes en Aäron te brengen, die dienden om de Israëlieten uit te leiden en om met Farao te spreken en hem met de staf te slaan, want onder alle hoofden van Israël werd niemand zoals zij gevonden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En Eleazar, de zoon van Aäron, nam zich een van de dochters van Putiël tot vrouw, en zij baarde hem Pinchas. Dit zijn de hoofden van de vaderen van de Levieten” (Exodus 6:25). Hoe kan er “dit zijn de hoofden” staan, terwijl hij alleen was? Maar omdat Pinchas standhield, duizenden en tienduizenden van Israël, en hij stond voor de hoofden van de vaderen van de Levieten, staat over hem “dit”. Verder: “en zij baarde hem Pinchas, dit zijn de hoofden”: de hoofdlijn van de Levieten vond in hem haar plaats, en wat zij (Nadab en Abihu) misten en verbrand werden, dat voltooide en herstelde hij in hun priesterschap, en de vastheid van beiden rustte op hem. De hoofdlijn van de Levieten vond in hem haar plaats. Wie zijn Nadab en Abihu? Zij weken af van hun plaats, en hij kwam en verenigde hen. Daarom werd hem het erfdeel en de geest van beiden gegeven, en hier wordt van hem gewag gemaakt voor wat later zou komen. En als je zegt: waarom wordt hier Pinchas genoemd? Omdat de Heilige, gezegend zij Hij, bij Aäron zag, op het moment dat Hij zei: “En Ik zal gedenken Mijn verbond”, dat twee zonen van Aäron dit verbond zouden schenden. En nu Hij hem naar Egypte zendt, wilde Hij Aäron laten nalaten op deze zending te gaan. Toen de Heilige, gezegend zij Hij, zag dat Pinchas opstond en dit verbond op zijn plaats hield, en hun verdorvenheid herstelde, toen zei Hij onmiddellijk: “Hij is Aäron en Mozes”: nu is het Aäron, hij is de Aäron van het begin.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Dit is Aäron en Mozes, aan wie JHWH gebood: Breng de Israëlieten uit het land Egypte …” (Exodus 6:26). “Hij is Aäron en Mozes”: zou er niet “Zij zijn Aäron en Mozes” moeten staan? Maar om de geest met het water te verenigen, en het water met de geest; daarom staat “hij” en niet “zij”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Elazar en Rabbi Abba waren op een nacht in Lod bij hun gastheer; zij stonden op om zich met de Tora bezig te houden. Rabbi Elazar begon en zei: “En gij zult heden weten en het ter harte nemen, dat JHWH de God is” (Deuteronomium 4:39). Dit vers zou zo moeten luiden: “En gij zult heden weten dat JHWH de God is”, en dan “en het ter harte nemen.” Waarom staat er “en het ter harte nemen”? Maar Mozes sprak: als gij op dit punt wilt staan en wilt weten dat JHWH de God is, neem het dan ter harte, en dan zult gij het weten. Het hart: de goede neiging en de kwade neiging zijn verbonden en zijn één; dan vindt gij dat JHWH de God is, want zij zijn verbonden en één. Waarom moet er nog “en neem het ter harte” staan? Daarom: “en het ter harte nemen”, om het woord te kennen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Verder zei Rabbi Elazar: De zondaars brengen een gebrek teweeg boven. Wat voor gebrek? Dat de linkerzijde niet met de rechterzijde verenigd is, dat de kwade neiging niet met de goede neiging verenigd is, vanwege de zonden van de mensenkinderen. En zij maken alleen het eigen gebrek, zoals geschreven staat: “Zijn gebrek is niet van Zijn kinderen, het is hun smet” (Deuteronomium 32:5). Het is als het ware: zij maken en maken niet. Zij maken dat de zegeningen van boven niet op hen neerdalen, zoals gezegd: “En Hij sluit de hemel, zodat er geen regen is” (Deuteronomium 11:17). En zij maken niet, want de hemelen nemen voor zichzelf de zegeningen, zoveel als nodig is, en nemen ze niet om ze naar beneden te trekken; het gebrek van deze zondaars is zeker. Verder: “lo” (aan hem) en “bo” (in hem): dat de rechterzijde niet met de linkerzijde verenigd is, opdat de zegeningen niet naar beneden getrokken worden; het is de letter vav en niet aleph, want zij nemen niet om naar beneden te trekken. Wat dit veroorzaakt: de zondaars scheiden de kwade neiging van de goede neiging en hechten zich aan de kwade neiging.",
+          "notes": [],
+          "uncertainties": [
+            "de bron speelt met de letters van het woord ‘lo’ (vav en aleph); dit wordt niet volledig in het Nederlands weergegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Kom en zie: Juda komt …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כו ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "27a",
+      "title": "II 27a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… van de linkerzijde, en hecht zich aan de rechterzijde, opdat hij de volken overwint en hun krachten breekt; want als hij zich niet aan de rechterzijde hecht, zullen hun krachten niet worden gebroken. En als je zegt: waarom aan de rechterzijde, terwijl de linkerzijde oordelen in de wereld opwekt? Maar het geheim hiervan: op het moment dat de Heilige, gezegend zij Hij, Israël oordeelt, oordeelt Hij hen alleen van de linkerzijde, opdat Hij hen met de linkerzijde levend houdt en met de rechterzijde nabij brengt. Aan de overige volken geeft Hij leven met de rechterzijde en brengt Hij hen met de linkerzijde nabij, zoals gezegd. En als teken: de rechtvaardige bekeerling, die Hij met de rechterzijde levend houdt, zoals geschreven staat: “Uw rechterhand, JHWH, is machtig in kracht; Uw rechterhand, JHWH, verplettert de vijand” (Exodus 15:6). Daarom hecht Juda, die van de linkerzijde is, zich aan de rechterzijde, en zijn lot is de rechterzijde, en allen die bij hem horen verenigen zich met de rechterzijde. Issaschar, die zich in de Tora verdiept, die rechts is, zoals geschreven staat: “Uit Zijn rechterhand een vurige wet voor hen” (Deuteronomium 33:2). Zebulon, die de Tora steunt, rechts, zoals gezegd: “de rechter-schenkel”. Daarom verbindt Juda zich van deze en gene zijde: het noorden in het water, de linkerkant in de rechterkant.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Ruben, die tegen zijn vader zondigde, werd rechts geplaatst, en hij verbond zich met de linkerkant en hechtte zich eraan. Daarom zijn zij die bij hem gevonden worden de linkerzijde. Simeon is de linkerzijde van de stier, zoals geschreven staat: “En het aanzicht van de stier aan de linkerzijde” (Ezechiël 1:10). Gad is de linkerdij, zoals geschreven staat: “Gad, een benden zal hem bedwingen, maar hij zal de hiel bedwingen” (Genesis 49:19). Hier hecht zich het zuiden aan het vuur, de rechter aan de linker.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Daarom, wat we zeiden, “en neem het ter harte”, is om hen samen te verenigen, de linkerzijde met de rechterzijde; dan zult gij weten “dat JHWH de God is” (Deuteronomium 4:38). Rabbi Abba zei: Zeker, zo is het, en nu is het bekend: het is Aäron en Mozes; hij, Mozes en Aäron, geest in het water en water in de geest, om één te zijn. Daarom staat geschreven “hij”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Abba begon en zei: “En gij zult JHWH, uw God, liefhebben met geheel uw hart en met geheel uw ziel en met geheel uw vermogen” (Deuteronomium 6:5). Zo wordt hier de heilige eenheid aangeduid, en het is een waarschuwing aan de mens om de heilige Naam op de juiste wijze te verenigen met de hoogste liefde. “Met geheel uw hart”: dit is de rechterzijde en de linkerzijde, die de goede neiging en de kwade neiging worden genoemd (variant: heilig). “Met geheel uw ziel”: dit is de ziel van David, die tussen hen in gegeven werd. “Met geheel uw vermogen”: om hen allen naar boven te verenigen, op een plaats waar geen maat is. Hier is de volmaakte eenheid om de Heilige, gezegend zij Hij, op de juiste wijze te verheerlijken. Verder: “met geheel uw vermogen” is Jakob, die zich aan alle zijden hecht, en alles is de volmaakte eenheid op de juiste wijze. Daarom is het Aäron en Mozes, het is Mozes en Aäron: alles is één, zonder scheiding.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Wanneer Farao tot u spreekt, zeggende …” Rabbi Jehoeda begon en zei: “Hoe lief heb ik Uw Tora! Zij is mijn gesprek de hele dag” (Psalm 119:97). En er staat: “Om middernacht sta ik op om U te danken om Uw rechtvaardige bepalingen” (Psalm 119:62). Kom en zie: David is de koning van Israël en moest het volk richten, om Israël te leiden als een herder die zijn kudde leidt, opdat zij niet van de weg der waarheid afdwalen. Hier staat in de nacht: “Om middernacht sta ik op om U te danken om Uw rechtvaardige bepalingen”, en hij hield zich bezig met de Tora en met de lofzangen op de Heilige, gezegend zij Hij, tot de dageraad kwam; en hij wekte de dageraad, zoals geschreven staat: “Ontwaak, mijn eer; ontwaak, harp en citer, ik zal de dageraad wekken” (Psalm 57:9). Toen de dag kwam, zei hij dit vers: “Hoe lief heb ik Uw Tora! Zij is mijn gesprek de hele dag.” Wat betekent “de hele dag is zij mijn gesprek”? Hieruit leren wij: wie zich met de Tora bezighoudt om het oordeel over de schepselen te voltooien, het is alsof hij de hele Tora heeft vervuld; daarom: “de hele dag is zij mijn gesprek”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie: overdag hield hij zich bezig met de Tora om de oordelen te voltooien, en ’s nachts hield hij zich bezig met lofzangen en prijzingen tot de dag aanbrak. Waarom elke dag bezig zijn met het voltooien van oordelen? Om de linkerzijde met de rechterzijde te verenigen; ’s nachts om de trede van de nacht met de dag te verenigen. En kom en zie: in de dagen van koning David dreef hij alle beesten van het veld naar de zee. Toen Salomo kwam, vulde de zee zich en gaf zij water, en wie van hen werd eerst gedrenkt? Dat hebben deze grote hoge draken verklaard, waarover geschreven staat: “En vervul de wateren in de zeeën” (Genesis 1:22).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "27b",
+      "title": "II 27b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… Elazar: Aan de hoge rechterzijde ontspringen dertien hoge bronnen, diepe rivieren; deze stijgen op en die dalen af, ieder gaat in de ander. Één laat zijn hoofd uitkomen en brengt het in twee lichamen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Het ene lichaam van de rivier neemt van rechts naar boven, en scheidt het naar beneden; duizend rivieren komen voort naar de vier zijden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Uit deze dertien bronrivieren scheiden zich dertien rivieren, gaan binnen en nemen water: vierhonderd negentig en negen rivieren en de helft van deze zijde, en vierhonderd negentig en negen rivieren en de helft van die zijde, aan de linkerkant. Er blijft de helft hier en de helft daar, en het wordt één. Dit gaat tussen die rivieren in en wordt een slang, met een kop rood als roos, schubben sterk als ijzer, en vleugels die uitgespreid zijn over alle rivieren.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Wanneer zijn staart (variant: naar hem toe) opstijgt, slaat hij en stoot hij de overige vissen neer; niemand kan voor hem standhouden. Zijn mond brandt van vuur. Wanneer hij alle rivieren neemt, sidderen de overige draken, vluchten en gaan de zee in. De ene draak ligt zeventig jaar aan deze zijde, en de andere ligt zeventig jaar aan die zijde. Duizend rivieren, minus één, worden vanuit hem gevuld; deze draak ligt tussen die rivieren.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Wanneer hij neemt, komt een vlam van vuur uit de schillen. Allen staan op en sidderen in zijn woede (variant: in zijn takken). Die rivieren vermengen zich met het oog van blauwzwart, en wervelingen nemen hem mee naar de vier hoeken van de wereld. Zijn staart richt zich op en slaat naar boven, slaat naar beneden; allen vluchten voor hem.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Totdat er aan de noordzijde een vlam van vuur opstaat, en een heraut roept: “Richt u op, gij (…) stokken!” Zij verstrooien zich naar de vier hoeken. Dan wordt hij wakker die een ring aan de neus van de draak heeft gezet, zoals gezegd: “En Ik zal haken in uw kaken leggen …” (Ezechiël 29:4). Dan verstrooien zij zich allen, nemen de draak en doorboren zijn neusgaten aan de zijde van zijn ribben, en brengen hem naar de diepe afgrond, totdat zijn kracht gebroken is. Dan brengen zij hem terug naar zijn stromen (variant: neusgaten). Zij doen dit zeventig jaar, opdat de plaatsen van de hemelen en hun steunpilaren niet verward raken; en over hen allen danken en zegenen zij en zeggen: “Kom, laten wij neervallen en knielen, laten wij zegenen voor JHWH, onze Maker” (Psalm 95:3).",
+          "notes": [],
+          "uncertainties": [
+            "het woord voor ‘stokken’ in deze aanroep is onzeker; de aanroep is een onzekere weergave. De bron verwijst naar Psalm 95:3, maar de geciteerde woorden staan in Psalm 95:6."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "De draken gaan naar binnen (variant: naar boven) en blijven daar staan; dit zijn de gezegenden, zoals gezegd: “En God zegende hen” (Genesis 1:28). Deze heersen over alle andere vissen, zoals geschreven staat: “en vervul de wateren in de zeeën”. En daarom staat geschreven: “Hoe talrijk zijn Uw werken, JHWH, alles hebt Gij met wijsheid gemaakt” (Psalm 104:14).",
+          "notes": [],
+          "uncertainties": [
+            "de bron geeft Psalm 104:14; de geciteerde woorden staan in Psalm 104:24."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כז ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“Een tros henna is mij mijn Liefste” (Hooglied 1:14): ‘tros’ is hier de hoge Moeder. Zoals een tros zich versiert met veel bladeren en veel ranken voor Israël die ervan eten, zo versiert zich de hoge Sjechina met veel sieraden: met de acht vaten, met vele offers, met vele soorten sieraden waarmee zij haar kinderen verzoent; en zij staat daarin voor de Koning. En direct (Genesis 9:16): “En Ik zal het zien om te gedenken het eeuwige verbond.” Zij gaf (variant: haar verzoeken) hem haar verzoeken, met deze zegeningen die de rabbijnen in het gebed hebben ingesteld om voor de Koning te vragen.",
+          "notes": [],
+          "uncertainties": [
+            "‘de acht vaten’ en ‘verzoening’ zijn niet met zekerheid vertaald."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "תוספתא דף כז ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Tosefta"
+        },
+        {
+          "id": "9",
+          "nl": "Op dat moment keren alle oordelen van de lagere Sjechina, die Havaja Adonaj is, om in barmhartigheid. Op dezelfde wijze JHWH, die bevestigt: “Al zijn uw zonden als karmozijn, zij zullen wit worden als sneeuw” (Jesaja 1:18), (JHWH); “al zijn zij rood als scharlaken”, (Havaja); “als wol zullen zij zijn”, (JHWH).",
+          "notes": [
+            "Havaja is de transcriptie van de geschreven naam (de letters hé, vav, hé, jod), de naam die de Sjechina aanduidt."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "תוספתא דף כז ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Alle deze oordelen (variant: van dit ene) worden door de hoge Sjechina witgemaakt, en zij is de Sjechina Havaja: “het vlammende zwaard dat zich keert, om de weg naar de boom des levens te bewaken” (Genesis 3:24). De rabbijnen legden uit dat het zich soms keert naar barmhartigheid, soms naar oordeel, soms als mannen, soms als vrouwen: soms oordeel, zo is Havaja; soms barmhartigheid, zo is JHWH. Want van de zijde van de boom des levens keren alle oordelen om in barmhartigheid, en van de zijde van de boom der kennis van goed en kwaad keren alle barmhartigheden om in oordeel, om hen te oordelen die de woorden der Tora overtreden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "תוספתא דף כז ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "11",
+          "nl": "En deze boom in de komende wereld, die begrip is, daarin keren alle namen van oordeel om in barmhartigheid (variant: tot oordeel). En daarom hebben de rabbijnen uitgelegd: “niet zoals deze wereld, de komende wereld.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "תוספתא דף כז ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "12",
+          "nl": "En daarom is begrip het “vlammende zwaard dat zich keert”, dat zich van oordeel naar barmhartigheid keert voor de rechtvaardigen, om hun loon te geven in de komende wereld. Heerschappij is het vlammende zwaard dat zich van barmhartigheid naar oordeel keert, om de goddelozen daarin te oordelen.",
+          "notes": [],
+          "uncertainties": [
+            "de bron heeft hier een verkorte zinsbouw; de vertaling volgt de bedoeling van de tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "תוספתא דף כז ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "28a",
+      "title": "II 28a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“Zeg tot Aäron: Neem uw staf.” Waarom is het de staf van Aäron en niet de staf van Mozes? Maar die van Mozes is heiliger; hij is gegraveerd in de hoge tuin met de heilige Naam. De Heilige, gezegend zij Hij, wilde hem niet onrein maken met de staven van de tovenaars. En niet alleen dat, maar om al degenen die van de linkerzijde komen te onderwerpen, want Aäron kwam van de rechterkant, en de linkerzijde wordt door de rechterzijde onderworpen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כח א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Chijja vroeg aan Rabbi Josi: Het is toch aan de Heilige, gezegend zij Hij, bekend dat de tovenaars draken zouden maken? Welke kracht is het om voor Farao draken te maken? Hij zei tegen hem: omdat daar het begin van de bezwering ligt, en vanaf het begin van de draak begint de heerschappij (variant: van de heerschappij begint de bezwering). Toen verheugden zich alle tovenaars, want het hoofd van hun wijsheid, hun slang, was zo. Onmiddellijk keerde die draak van Aäron terug tot een droog vuur en verslond hen. Daarom waren zij verbaasd, en zij wisten dat er een hoge heerser in het land is, want zij beschouwden dat hier beneden, behalve zij, niemand macht heeft om iets te doen (variant: boven). Toen verslond de staf van Aäron, precies de staf van Aäron, die tot vuur terugkeerde, hen. Daarom maakte Aäron twee tekens: één boven en één beneden. Eén boven, de hoge draak die heerst over de hunne; één beneden, het vuur dat heerst over hun draak. En Farao, de wijste van al zijn tovenaars, zag dat de hoge heerschappij over het land heerst, boven en beneden heerst.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כח א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Josi zei: Als je zegt dat de tovenaars alles wat zij deden slechts deden in het zicht van het oog, zoals het zo leek en niet meer, dan leert de tekst ons: “en het werd precies, en zij werden tot draken” (Exodus 7:12). Rabbi Josi zei: Zelfs hun draken keerden terug tot staven, en de staf van Aäron verslond hen. Er staat: “Zie, Ik ben tegen u, Farao, koning van Egypte, de grote draak die in het midden van zijn rivieren ligt” (Ezechiël 29:3). Vanaf daar begint hun heerschappij, maar hun wijsheid beneden is van alle graden de (zelfde). Zie: hun wijsheid in lagere graden dient om deze graden te onderwerpen aan hogere graden. De hoofden van hun heerschappij en hun wortel beneden zijn van die draak, en verspreid in de draak, want daar neemt de hogere graad haar kracht. Dat wordt bedoeld met wat geschreven staat: “die achter de molen is” (Exodus 11:5).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כח א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Chijja zat op een dag bij de deur van de poort van Usha. Hij zag Rabbi Elazar, en een vogel vloog bij hem. Hij zei tegen Rabbi Elazar: Het schijnt dat zelfs op uw weg alles u wil volgen. Rabbi Elazar hief zijn hoofd op en keek. Hij zei: Zeker, er is een boodschap bij hem, want de Heilige, gezegend zij Hij, voert Zijn boodschap uit door alles, en de Heilige, gezegend zij Hij, heeft vele boodschappers, zodat je niet moet zeggen dat alleen de woorden die geest hebben, maar ook die woorden die geen geest hebben. Hij begon en zei: “Want de steen zal uit de muur roepen, en het hout uit het gebinte zal antwoorden” (Habakuk 2:11). Hoeveel moet een mens zich wachten voor zijn zonden, opdat hij niet zondigt voor de Heilige, gezegend zij Hij. En als iemand zegt: wie zal getuigen? Zie, de stenen van zijn huis en het hout van zijn huis zullen tegen hem getuigen, en soms doet de Heilige, gezegend zij Hij, met hen Zijn boodschap. Zie, de staf van Aäron, dat dorre hout, daarmee verrichtte de Heilige, gezegend zij Hij, het begin van wonderen, en er werden twee boodschappen mee vervuld: één, het dorre hout dat hun draken verslond; en één die op dat moment tot geest terugkeerde en tot schepsel werd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כח א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Elazar zei: “Tapoeach …”",
+          "notes": [],
+          "uncertainties": [
+            "het woord ‘Tapoeach’ staat zonder context en de zin is in de bron afgebroken; hier vertaald als getranscribeerd woord."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "דף כח א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "… in deze wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "תוספתא דף כח א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Tosefta"
+        },
+        {
+          "id": "7",
+          "nl": "Maar van de boom der kennis van goed en kwaad, die gelijk is aan de staf, keren soms de vrouwen om tot velden en de mannen tot demonen. Daarom: “En Jakob vertelde aan Rachel” (Genesis 29:12). Daarom hebben de rabbijnen uitgelegd: een mens mag niet met zijn vrouw slapen voordat hij met haar heeft gesproken; anders wordt haar naam voor hem verwisseld met die van een demon (sjeda), want de vlam in de boom der kennis van goed en kwaad keert van goed naar kwaad.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "תוספתא דף כח א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Maar als je zegt dat de tovenaars van Farao, van wie geschreven staat: “en de tovenaars deden zo met hun bezweringen,” hun staven tot slangen maakten, en dat zij door middel van die slangen kunnen worden omgekeerd: tot hier de Tosefta.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261505,
+            "revision": 1097470,
+            "section": "תוספתא דף כח א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1136 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 1,
+  "chapters": [
+    {
+      "id": "128b",
+      "title": "I 128b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Sara, zijn vrouw. Wat betekent “en daarna”? Nadat Abraham dit woord had aangenomen, ging Adam zijn plaats binnen, maar Eva ging niet binnen, totdat Abraham haar naderbij bracht en haar bij Adam voegde, en hij haar om zijnentwil aanvaardde. Daarom staat geschreven: “En daarna begroef Abraham Sara, zijn vrouw.” Bij Sara staat niet “Sara, zijn vrouw”, maar alleen “Sara”, om Eva te vergroten. Toen kwamen zij op hun plaats tot rust, zoals het hoort. Zo staat geschreven: “Dit zijn de geslachten van de hemel en de aarde, toen zij geschapen werden” (Genesis 2:4). Wij hebben geleerd bij Abraham: “de geslachten van de hemel en de aarde” zijn Adam en Eva. Er staat niet “deze hemel en aarde”, maar “de geslachten van de hemel en de aarde”, en niet “de geslachten van de mens”. Zij werden door Abraham in stand gehouden. En waaruit weten wij dat zij door Abraham in stand werden gehouden? Omdat geschreven staat: “Het veld en de spelonk die daarin is, werden aan Abraham vastgesteld” (Genesis 23:17). Totdat Abraham kwam, bleven Adam en Eva in die wereld niet op hun plaats.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Elazar vroeg aan Rabbi Sjimon, zijn vader: “Is deze spelonk niet de dubbele? Want er staat: ‘de spelonk van Machpela’, en de Schrift noemt haar later ‘de spelonk van het veld Machpela’. Noemt men het veld dan Machpela?” Hij zei tegen hem: “Zo noemt men haar: de spelonk van Machpela, zoals gezegd: ‘Geef mij de spelonk van Machpela’ (Genesis 23:9). Maar zeker, mijn zoon: de spelonk is niet Machpela, en het veld wordt niet Machpela genoemd. Dit veld en deze spelonk zijn naar Machpela genoemd. Het veld Machpela is zeker, niet de spelonk, want de spelonk ligt in het veld, en dat veld staat op een andere grondslag.”",
+          "notes": [],
+          "uncertainties": [
+            "De laatste zin is mystiek bedoeld; letterlijk staat er ‘staat op een ander woord’."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kom en zie: Jeruzalem. Het hele land Israël is eronder dubbel gemaakt. Zij bestaat boven en beneden op dezelfde wijze: het Jeruzalem boven en het Jeruzalem beneden. Het Jeruzalem boven is aan twee zijden verbonden, boven en beneden (het Jeruzalem beneden is aan twee zijden verbonden, boven en beneden). Daarom is zij dubbel, en daarom is dit veld van die dubbele, waarin zij woont. Zo staat geschreven: “als de geur van een veld dat JHWH gezegend heeft” (Genesis 27:27), naar boven…",
+          "notes": [],
+          "uncertainties": [
+            "Het slot breekt af; het woord ‘naar boven’ staat zo in de bron en de zin loopt door in de volgende alinea’s."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Laat mij toch even drinken, een weinig water uit uw kruik. Vertel mij het geheim van de wijsheid, de kennis van uw Schepper, door wat gij bedreef in de wereld waaruit gij zijt uitgegaan. Rabbi Abba zei: Zoals wij uitgelegd hebben.",
+          "notes": [
+            "De aanspraak is ontleend aan het verhaal van de knecht bij de put (Genesis 24:17)."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Midrasj ha-Ne’elam"
+        },
+        {
+          "id": "5",
+          "nl": "Wat staat daarna geschreven? “En ik legde de ring op haar neus en de armbanden op haar handen.” Rabbi Abba zei: Die beenderen die hierheen en daarheen verspreid waren, voegt hij samen en weegt ze tegen elkaar, zoals gezegd: “En uw beenderen zal hij krachtig maken” (Jesaja 58:11). Rabbi Abba zei: Op dat uur staat dat lichaam in het land Israël, en daar gaat de ziel erin. Rabbi Jochanan vroeg: Wie brengt het lichaam naar het land Israël? Rabbi Zera zei: De Heilige, gezegend zij Hij, maakt gangen onder de aarde, en zij rollen en gaan naar het land Israël, zoals gezegd: “En het land der schaduwen werpt hij neer” (Job 26:19). Rabbi Jitschak zei: Gabriël leidt hen naar het land Israël. Waaruit weten wij dat? Omdat geschreven staat: “Wilt gij met deze man gaan?” (Genesis 24:58), en daar staat: “de man Gabriël” (Daniël 9:21).",
+          "notes": [
+            "De eerste zin is een citaat zonder verwijzing in de bron; het is Genesis 24:47."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Josi zei: Wat staat geschreven: “En Rebekka had een broer, wiens naam Laban was” (Genesis 24:29)? Rabbi Jitschak zei: De boze aanleg wordt in de wereld niet tenietgedaan. Hoewel hij geheel verwijderd zal zijn, wordt hij niet geheel teruggevonden; een deel ervan wordt gevonden. Kom en zie: In het begin, toen hij in deze wereld neergeworpen was, werd hij Lot genoemd. In de komende wereld wordt hij van de wereld afgescheiden (variant: tenietgedaan), maar niet geheel in de toekomst. Dan wordt hij Laban genoemd, niet langer bevlekt zoals eerst, maar als iemand die zijn vlek afwast. Waarvoor is ‘wit’ (laban) nodig? Rabbi Sjimon zei: Om vruchtbaarheid en vermenigvuldiging tot stand te brengen is het nodig, want Rabbi Sjimon zei: Als de boze aanleg niet bestaat, bestaat vruchtbaarheid en vermenigvuldiging niet. Kom en hoor: Zodra het lichaam gebouwd is en in zijn bestand staat, wat staat er geschreven? “En zij zonden Rebekka, hun zuster, en haar voedster” (Genesis 24:59). Wat is ‘haar voedster’? Dit is de kracht van de beweging. Rabbi Jitschak zei: Dit is de kracht van het lichaam.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Abahoe opende met dit vers: “Kom van de Libanon, bruid, kom van de Libanon, kom” (Hooglied 4:8). Rabbi Abahoe zei: Zodra het lichaam gebouwd is op zijn bestendigheid, en men het naar het land Israël brengt om zijn ziel te ontvangen, komt de ziel het tegemoet en gaat zij naar buiten, zoals gezegd: “En Isaak ging uit om te peinzen in het veld” (Genesis 24:63). Dat is het vers: “Kom van de Libanon, bruid.” Dit is de ziel, en het woord ‘tesjoeri’ hier…",
+          "notes": [],
+          "uncertainties": [
+            "De zin breekt af bij een woord dat in de bron onduidelijk is; de vertaling eindigt daarom met een puntenreeks."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "129a",
+      "title": "I 129a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…en onder. Daarom is het veld Machpela zeker, en niet een dubbel veld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Verder het geheim van het woord: het veld Machpela is zeker. Wie is Machpela? De hee (ה) van de heilige Naam, die dubbel is en waarin alles als één bestaat. Daarom zei men op verborgen wijze: “de hee Machpela”, want in de heilige Naam is geen andere letter dubbel behalve zij. Ook al was de spelonk zeker dubbel, een spelonk in een spelonk, toch wordt zij om een andere reden “de spelonk van het veld Machpela” genoemd, zoals gezegd is. Abraham wist dat, en toen hij tot de Chittieten sprak en het woord verborg, zei hij: “Hij gaf mij de spelonk van Machpela” (Genesis 23:9), vanwege het feit dat zij een dubbele spelonk is. De Tora noemt haar alleen “de spelonk van het veld Machpela”, zoals het hoort. De Heilige, gezegend zij Hij, heeft alles zo gemaakt dat deze wereld gelijkt op de wereld boven, en dat het één met het ander verbonden is, zodat Zijn heerlijkheid boven en beneden zou zijn. Gelukkig is het lot van de rechtvaardigen, die de Heilige, gezegend zij Hij, in deze wereld en in de komende wereld heeft uitverkoren.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Abraham was oud, hij kwam in de dagen; en JHWH zegende Abraham met alles” (Genesis 24:1). Rabbi Jehoeda opende met het vers: “Gelukkig is hij die Gij uitkiest en nabij brengt, dat hij in uw voorhoven woont” (Psalm 65:5). Dit vers is over hem gezegd, gelukkig is de mens wiens wegen voor de Heilige, gezegend zij Hij, recht zijn, en Hij hem uitverkiest om hem tot Zich te brengen. Kom en zie: Abraham werd tot Hem genaderd. Zijn verlangen was de hele dag daarop gericht. Abraham werd niet op één dag of op één tijd genaderd, maar zijn daden brachten hem dag na dag, trede na trede, totdat hij, toen hij oud was, in zijn treden opklom en in de hoge treden binnenging, zoals het hoort. Want geschreven staat: “Abraham, oud”, en dan “hij kwam in de dagen”: in die hoge dagen, in die bekende dagen van het geheim van het geloof. “En JHWH zegende Abraham met alles”, want van daar stromen alle zegeningen en al het goede voort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Gelukkig zijn de meesters van berouw, want op één uur, op één dag, in één ogenblik…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "…van de top van Amana. Dat wil zeggen wat geschreven staat: “En hij hief zijn ogen op en zag.” Rabbi Jehoeda zei: Als dat de ziel is, dan klopt het voor Abraham zoals wij gezegd hebben, maar hoe zit het met Isaak? Rabbi Abahoe zei: Hebben de vrienden niet gezegd dat hij nu Isaak wordt genoemd, vanwege de grote vreugde in de wereld? Rabbi Abahoe zei: In het begin wordt de ziel Abraham genoemd en het lichaam Sara; nu wordt de ziel Isaak genoemd en het lichaam Rebekka.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Midrasj ha-Ne’elam"
+        },
+        {
+          "id": "6",
+          "nl": "Wij hebben geleerd in de Misjna. Rabbi Sjimon zei: Veertig jaar vóór het bestaan van het lichaam wordt de ziel in het land Israël aan het lichaam geschonken. Op welke plaats? Op de plaats van de Tempel. Rabbi Abahoe zei: Kom en zie: “En hij nam Rebekka, en zij werd zijn vrouw, en hij had haar lief, en Isaak vond troost na zijn moeder” (Genesis 24:67). Hij houdt van dat lichaam en vindt troost bij dat lichaam, en het is de tijd van lachen en vreugde in de wereld. Rabbi Jehoeda zei: Dit hele stuk is ons nu duidelijk geworden. Maar ik kan niet begrijpen wat het betekent: “En Abraham voegde erbij en nam een vrouw, en haar naam was Ketura” (Genesis 25:1). Om de bedoeling van het verstand te bevatten, moet dit hele stuk verborgen blijven. Toen Rav Dimi kwam, zei hij: “Dit stuk heb ik gehoord, maar ik heb het niet onthouden. Men zei dat de hoge machten niet toestaan het te onthullen, en wat zullen wij zeggen?” Rabbi Jehoeda stond op en zei: “Uit het leerhuis van onze vrienden, de meesters van de Misjna, is het verhaal duidelijk geworden.” Hij stond op en ging, samen met Rabbi Jisa en Rabbi Chijja. Zij vonden Rabbi Elazar, zoon van Rabbi Sjimon, die de geheimen van de tefillien aan het onthullen was. Zij traden voor hem en zeiden: “Waarmee houdt de meester zich bezig?” Hij zei tot hen: “Ik spreek over de reden van de tefillien, want gelukkig is de mens die tefillien legt en de reden ervan kent.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Zij zeiden: “Als het de meester behaagt, vertel ons dan één ding. Wij hebben van uw vader gehoord dat de Heilige, gezegend zij Hij, uit grote liefde voor Israël tegen hen zei dat zij Hem een heiligdom moesten maken, naar het voorbeeld van de hogere wagen, zodat Hij met hen zou komen wonen, zoals geschreven staat: ‘En zij zullen Mij een heiligdom maken, opdat Ik in hun midden woon’ (Exodus 25:8). En wij hebben van uw vader gehoord dat hier de reden van de tefillien verborgen ligt, in dit…”",
+          "notes": [],
+          "uncertainties": [
+            "De alinea breekt af midden in een zin."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "129b",
+      "title": "I 129b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…zijn nabij de Heilige, gezegend zij Hij, wat niet zo was, zelfs niet voor volmaakte rechtvaardigen, die in vele jaren tot Hem genaderd werden. Abraham ging in die hoge dagen niet binnen totdat hij oud was, zoals gezegd is, en zo ook David, van wie geschreven staat: “En koning David was oud, hij kwam in de dagen” (1 Koningen 1:1). Maar de meester van berouw treedt meteen binnen en hecht zich aan de Heilige, gezegend zij Hij.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Josi zei: Wij hebben geleerd: er is een plaats waar de meesters van berouw in die wereld staan. De volmaakte rechtvaardigen mogen daar niet staan, omdat zij meer dan allen tot de Koning genaderd zijn, en omdat zij meer dan anderen door de verlangens van het hart worden getrokken en grote kracht hebben om de Koning te naderen. Kom en zie hoeveel plaatsen er in die wereld voor de Heilige, gezegend zij Hij, bereid zijn. In al die huizen zet men de rechtvaardigen, ieder naar zijn trede, zoals het hoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Geschreven staat: “Gelukkig is hij die Gij uitkiest en nabij brengt, dat hij in uw voorhoven woont” (Psalm 65:5). De Heilige, gezegend zij Hij, brengt hen tot Zich: de zielen stijgen van beneden naar boven om zich te verenigen met hun erfdeel, dat voor hen bereid is. “Dat hij in uw voorhoven woont”: deze plaatsen en treden liggen buiten. Wie zijn zij? Zoals gezegd: “En Ik zal u wandelaars geven tussen deze staanden” (Zacharia 3:7). Dit is de trede tussen de hoge heiligen. Wie die trede verdient, is een gezant van de Heer der wereld, zoals de engelen. Zij voeren de opdracht voortdurend uit naar de wil van hun Heer, omdat zij voortdurend in heiligheid blijven en niet onrein worden. Zo is het ook met wie in deze wereld onrein wordt: op hem rust een onreine geest, en wanneer zijn ziel uit hem gaat, maken de onreine geesten hem nog onreiner. Zijn woonplaats is tussen die onreinen, en zij zijn de schadegeesten van de wereld (mazikin). Zoals een mens zichzelf in deze wereld naar zich toe trekt, zo is zijn woonplaats en zijn lot in die wereld. Die onreine geesten maken hem onrein en voeren hem naar de Gehinnom.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: wie zichzelf heiligt en in deze wereld bewaart zodat hij niet onrein wordt, zijn woonplaats in die wereld is tussen de heiligen en…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "…het vers. Hij zei tot hen: Kom en zie: naar het hogere voorbeeld wordt een heiligdom gemaakt van uw heilige wagens, en daarna zal de Heilige, gezegend zij Hij, zijn woonplaats onder hen vestigen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Midrasj ha-Ne’elam"
+        },
+        {
+          "id": "6",
+          "nl": "Naar aanleiding van deze zaak en van dit voorbeeld hebben de vrienden, de meesters van de Misjna, het onderwerp van de reden van de tefillien besproken, zodat die mens een beeld zou zijn van de hogere wagens: de lagere wagen en de hogere wagen. Zo zou zijn koningschap komen en zou zijn woonplaats op hem rusten. Wij hebben geleerd: er zijn daarin hoge geheimen en hun beelden. Er zijn daarin drie wagens, naar het beeld van de hoge heiligen, de geheimen van de drie tekens van de heilige Namen van de wereld: drie wagens, drie tekens. De vier paragrafen heersen over de vier. Daarom is er het geheim van de sjin met drie kronen en de sjin met vier kronen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Drie koningen heersen over het lichaam. De tefillin rust erop, en de Heilige, gezegend zij Hij, is daarboven. Dit zijn de tefillin van het hoofd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "8",
+          "nl": "De tefillin van de arm bevatten vier paragrafen; het hart is de berijder naar het voorbeeld van de lagere wagen, en wat lager is, wordt berijd. Verder hebben wij geleerd: dit is de berijder van de arm, beneden, en het hart is de berijder naar het voorbeeld van wat beneden is, en in zijn hand zijn alle hemelse machten overgegeven om hen te besturen. Zo is het hart de berijder van beneden, en in zijn hand zijn alle leden van het lichaam overgegeven. Boven hem zijn de vier paragrafen op de hersenen van het hoofd. Maar de Heilige, gezegend zij Hij, is de hoogste koning boven alles.",
+          "notes": [],
+          "uncertainties": [
+            "Het werkwoord bij ‘besturen’ is in de bron onzeker; de betekenis is hier afgeleid uit de context."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "9",
+          "nl": "(En de geest) en het geheim van deze wijsheid zijn als het heiligdom, zoals geschreven staat: “En gij zult één cherub maken aan het ene uiteinde en één cherub aan het andere uiteinde” (Exodus 25:19). Daarboven is de woonplaats van de koning in de vier letters, twee wagens. Zo is het ook met het hart en de hersenen: het hart hier, de hersenen daar. En daarboven is de woonplaats van de Heilige, gezegend zij Hij, in de vier paragrafen. (Een andere lezing: vier.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Rabbi Elazar zei: Van hier af gelden de geheimen van de kronen en de paragrafen zelf. Hun riemen zijn de wet die aan Mozes op de Sinaï is gegeven, hun teken is onthuld, en de reden van alles ligt in de dertien maten van barmhartigheid. Rabbi Jehoeda zei: Als ik alleen maar gekomen was voor dit geheim, zou dat genoeg zijn. Zij zeiden tot hem: “Gelukkig is uw deel in de komende wereld, want geen enkel geheim zal u worden onthouden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Zij zeiden tot hem: “Ik ben gekomen…”",
+          "notes": [],
+          "uncertainties": [
+            "De alinea is kort en breekt af; de zin is in de bron onvolledig."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קכט ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "130a",
+      "title": "I 130a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…hogere dienaren, die voortdurend hun opdracht uitvoeren. Zij staan in het voorhof, zoals gezegd: “het voorhof van de tabernakel” (Exodus 27:9). Er zijn andere die dieper binnen zijn, niet in het voorhof maar in het huis, zoals gezegd: “Wij zullen verzadigd worden van het goede van uw huis” (Psalm 65:5). Daarbij vraagt men: als David zei “uw voorhoven”, waarom staat er dan “wij zullen verzadigd worden van het goede van uw huis”, en niet “hij zal verzadigd worden”? Zo staat geschreven “ישכון” (zal wonen). Maar wij hebben geleerd: er is geen zitplaats in het voorhof dan alleen voor de koningen van het huis van David, zij alleen.",
+          "notes": [
+            "Het Hebreeuwse werkwoord in Psalm 65:5 kan “verzadigd worden” en “zweren” betekenen; de Zohar speelt daarmee."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Er is een plaats voor de hoogste vromen die naar binnen gaan. Wie zijn dat? Zoals geschreven staat: “En die voor de tabernakel kamperen, voor de tent van ontmoeting, naar het oosten: Mozes, en Aäron, en zijn zonen, enzovoort” (Numeri 3:38). Er zijn vele woningen boven woningen en lichten boven lichten, die in die wereld onderscheiden worden. Ieder wordt overstraald door het licht van zijn metgezel, zoals de daden in deze wereld onderscheiden worden. Zo worden ook de plaatsen en lichten in die wereld onderscheiden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kom en zie: Het is al gezegd dat zelfs in deze wereld, wanneer de mens op zijn bed slaapt, de zielen de wereld moeten doorkruisen en uit het lichaam gaan. Niet elke ziel stijgt op om de glans van het gelaat van de Oude van dagen te aanschouwen; zij stijgt op naar gelang zij voortdurend getrokken wordt en naar gelang haar daden. Als hij onrein is, slaapt hij en gaat de ziel uit, en alle onreine geesten grijpen haar. Zij hecht zich aan hen, in die lagere treden die door de wereld zwerven, en zij vertellen haar dingen die in de wereld gaan komen. Soms vertellen zij haar leugens en lachen haar uit, zoals reeds verklaard is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Als de mens rechtvaardig is, gaat zijn ziel uit wanneer hij slaapt en stijgt op. Zij gaat en breekt door tussen die onreine geesten, en allen roepen en zeggen: “Maak plaats, maak plaats, dit is niet van onze kant!” Zij stijgt op tussen die heiligen, en zij krijgt een waarheid te horen. Wanneer zij terugkeert, verzamelen alle geesten zich en willen zij zich bij haar voegen om dat woord te leren, en zij vertellen haar andere dingen. Dat woord dat zij onder de heiligen heeft gehoord, nemen de heiligen…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "…voor de Meester, om het geheim van dit vers te kennen: “En Abraham voegde erbij en nam een vrouw, en haar naam was Ketura” (Genesis 25:1). De uitleg van dit vers is zoals onze vrienden, de meesters van de Misjna, hebben onthuld: wanneer de ziel naar dat heilige lichaam van haar terugkeert, zijn er straffen over de schuldigen, zodat zij zich oprichten en goede daden verrichten. Hij geeft hen van zijn heerlijke licht, zodat zij weten en terugkeren en volmaakte verdienste verwerven. Toen Salomo dit zag, was hij verbaasd (variant: verwonderd) en zei: “En zo zag ik de goddelozen begraven, en zij kwamen; en van de heilige plaats gingen zij heen” (Prediker 8:10).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קל א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Midrasj ha-Ne’elam"
+        },
+        {
+          "id": "6",
+          "nl": "Wij hebben geleerd: Rabbi Abba zei, Rabbi Jochanan zei: Er staat geschreven: “Kan de Moor zijn huid veranderen of de luipaard zijn vlekken?” (Jeremia 13:23). Zo zullen de goddelozen die in deze wereld niet zijn teruggekeerd en hun goede daden niet hebben laten opbloeien, in de komende wereld nooit goede daden opbrengen. Zie wat geschreven staat: “En Abraham voegde erbij en nam een vrouw.” Hij wil hun een ziel voor hun lichaam geven en hen door berouw naderbij brengen, zoals gezegd: “En de zielen die zij in Haran tot stand hadden gebracht” (Genesis 12:5).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קל א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Elazar zei: Kom en zie wat geschreven staat: “En zij baarde hem Zimran en Jokschan” (Genesis 25:2). Veel slechte daden, totdat zij uit de wereld verdreven worden, zoals geschreven staat: “En hij zond hen weg van Isaak, zijn zoon” (Genesis 25:6). Over hen wordt gezegd: “En velen van hen die slapen in het stof der aarde zullen ontwaken” (Daniël 12:2), en over de anderen wordt gezegd: “En de verstandigen zullen glanzen als de glans van het uitspansel” (Daniël 12:3). Rabbi Jehoeda zei: Dit slaat op deze passage: die tijd heeft de naam van de ziel Abraham gemaakt (variant: verloren), en in zijn plaats wordt zij Isaak genoemd, zoals gezegd. Zo staat geschreven: “En het geschiedde na de dood van Abraham, dat God Isaak, zijn zoon, zegende, en Isaak woonde bij de Beër-Lachaj-Roï” (Genesis 25:11). Met de kennis van de Levende, die de Levende der werelden is, om te weten en te begrijpen wat hij in deze wereld niet begreep, zoals geschreven staat: “Want de aarde zal vol zijn van de kennis van JHWH” (Jesaja 11:9).",
+          "notes": [],
+          "uncertainties": [
+            "De zin over de naam die “gemaakt” of “verloren” is, heeft een variant in de bron; beide lezingen zijn hier gegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קל א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "130b",
+      "title": "I 130b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…de anderen. Zij is als een vrucht in de baarmoeder. Degene die het meest verdienstelijk is, is hij die verdienstelijk is terwijl hij staat en de ziel nog in deze wereld is.",
+          "notes": [],
+          "uncertainties": [
+            "Het Hebreeuwse woord voor ‘baarmoeder’ kan ook ‘kist’ of ‘ark’ betekenen; hier is ‘baarmoeder’ gekozen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Zo gaan, wanneer de zielen uit het lichaam in deze wereld vertrekken en willen opstijgen, er vele verborgen poorten open. Als zij van hun kant zijn, grijpen zij allen die zielen, en leveren hen over in de hand van Doema, om hen de hel binnen te brengen. Daarna stijgen zij weer op en grijpen hen opnieuw. Zij nemen hen en roepen over hen uit: “Dit zijn zij die de geboden van hun Heer overtreden hebben.” Zo zwerven zij over de hele wereld. Daarna brengen zij hen terug naar de hel, en zo gaat het twaalf maanden lang. Na twaalf maanden wordt het stil op de plaats die hun is aangewezen. De zielen die verdienstelijk waren, stijgen op, zoals gezegd, en zij blijven op hun plaatsen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kom en zie: gelukkig zijn de rechtvaardigen, voor wie in die wereld veel goeds verborgen is. Er is geen innerlijker plaats onder allen dan die van hen die het geheim van hun Heer kennen en zich dagelijks aan Hem hechten. Hierover staat geschreven: “Het oog heeft niet gezien, o God, behalve U, die handelt voor wie op Hem wacht” (Jesaja 64:3). Wat betekent “voor wie op Hem wacht”? Zoals gezegd: “Elihu wachtte op Job met woorden” (Job 32:4). Dit zijn zij die het woord van de wijsheid aandringen, het nauwkeurig onderzoeken en er lang op wachten om de klaarheid van het woord te kennen, zodat zij hun Heer leren kennen. Dit zijn zij over wie hun Heer zich dagelijks roemt. Dit zijn zij die binnentreden tussen de hoge heiligen, en zij gaan door alle poorten van boven. Niemand kan hen tegenhouden. Gelukkig is hun deel in deze wereld en in de komende wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: Abraham ging binnen om zijn Heer te kennen en zich op de juiste wijze aan Hem te hechten, nadat hij eerst zijn daden had voorafgegaan. Hij verdiende die hoge dagen en werd gezegend vanaf de plaats waar alle zegeningen vandaan komen, zoals geschreven staat: “En JHWH zegende Abraham met alles” (Genesis 24:1). Wat is “met alles”? De plaats van de rivier wier water nooit ophoudt, voor eeuwig.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Chijja zei: Kom en zie dat Abraham niet wilde vermengen met de vrouwen van de wereld, en zich niet wilde hechten aan de andere heidense volken. De vrouwen van de heidense volken zijn onrein voor hun mannen en voor wie zich aan hen hecht. Want toen Abraham de wijsheid kende, kende hij de wortel en de oorsprong, en de plaats vanwaar de onreine geesten uitgaan en door de wereld zwerven. Daarom liet hij zijn dienaar zweren dat hij voor zijn zoon geen vrouw zou nemen uit de andere volken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "[Hier volgt het Midrasj ha-Ne’elam.]",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Jitschak opende en zei: “En het stof keert terug tot de aarde, zoals het was, en de geest keert terug tot God, die hem gegeven heeft” (Prediker 12:7). Kom en zie: toen de Heilige, gezegend zij Hij, de mens schiep, nam Hij zijn stof van de plaats van het heiligdom en bouwde zijn lichaam uit de vier zijden van de wereld, die allen hem kracht gaven. Daarna blies Hij de geest van het leven in hem, zoals gezegd: “En Hij blies in zijn neusgaten de adem des levens” (Genesis 2:7). Daarna stond hij op en wist dat hij van boven en van beneden was. Toen hechtte hij zich aan en kende hij de hoge wijsheid.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Zo is ieder mens in de wereld samengesteld uit boven en beneden. Allen die weten zich op de juiste wijze in deze wereld te heiligen, rust, wanneer zij kinderen baren, de heilige geest op, van de plaats waaruit alle heiligheid voortkomt. Zij worden “zonen van de Heilige, gezegend zij Hij” genoemd, omdat het lichaam op de juiste wijze heilig is gemaakt. Zo geven zij hem ook de hoge heilige geest op de juiste wijze, zoals reeds gezegd is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Kom en zie: op het moment dat de mens van plan is de rekening van zijn daden af te leggen voordat hij uit de wereld gaat, is die dag de dag van de rekening. Het lichaam en de ziel leggen rekening af. Daarna wordt de ziel van hem gescheiden, en het lichaam keert terug naar de aarde. Alles keert terug naar de plaats waar het vandaan genomen werd, zoals reeds verklaard is. Totdat de Heilige, gezegend zij Hij, de tijd bepaalt om de doden te doen herleven. Alles ligt verborgen voor Hem. Dan zal de Heilige, gezegend zij Hij, dat lichaam zelf en diezelfde ziel zelf naar de wereld laten terugkeren, zoals tevoren, en het aangezicht van de wereld vernieuwen. Hierover staat geschreven: “Uw doden zullen leven, mijn dode lichamen zullen opstaan” (Jesaja 26:19). Diezelfde ziel is voor de Heilige, gezegend zij Hij, verborgen. Zij keert naar haar plaats terug, naar haar weg, zoals gezegd: “En de geest keert terug tot God, die hem gegeven heeft.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Op de tijd dat de Heilige, gezegend zij Hij, de doden zal doen herleven, zal Hij dauw van Zijn hoofd op hen doen neerdalen, en door die dauw zullen allen uit het stof opstaan. Hierover staat geschreven: “Want uw dauw is een dauw van licht” (Jesaja 26:19). Wat is “dauw van licht”? Het zijn lichten zelf, van de lichten van boven, waarmee Hij op het punt staat leven naar de wereld te laten neerdalen, omdat de boom…",
+          "notes": [],
+          "uncertainties": [
+            "Het woord ‘boom’ slaat op de levensboom; de zin loopt door in de volgende alinea."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קל ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "131a",
+      "title": "I 131a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…van het leven stroomt levenswater uit dat in de eeuwigheid nooit ophoudt. Maar nu houdt het op, omdat de kwade slang heerst en de maan verduisterd is. Daarom houdt het water als het ware op te stromen, en het leven heerst niet in de wereld zoals het hoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "In die tijd zal de boze aanleg, die de kwade slang is, uit de wereld verdwijnen, en de Heilige, gezegend zij Hij, zal hem wegvoeren, zoals gezegd: “En de geest der onreinheid zal Ik uit het land wegdoen” (Zacharia 13:2). Nadat hij uit de wereld is weggevoerd, zal de maan niet langer verduisterd worden, en de bron die vloeit en uitgaat, zal haar fonteinen niet afsnijden. Dan staat geschreven: “En het licht van de maan zal zijn als het licht van de zon, en het licht van de zon zal zevenvoudig zijn, als het licht van zeven dagen” (Jesaja 30:26).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Chizkia zei: Als u zegt dat alle lichamen van de wereld uit het stof zullen opstaan en ontwaken, wat zal dan het lot zijn van die lichamen die aan één en dezelfde ziel verbonden waren? Rabbi Josi zei: Die lichamen die niet verdienstelijk waren en niet slaagden, die zijn er zoals zij waren, een dorre boom in die wereld. Zo ook op die tijd. Het laatste lichaam dat geplant werd en slaagde en zijn wortels naar behoren heeft geplant, zal opstaan. Daarover staat geschreven: “En hij zal zijn als een boom geplant aan het water… en zijn blad zal groen zijn…” (Jeremia 17:8). Hij maakte vruchten en plantte wortels en slaagde naar behoren. Maar over dat eerste lichaam, dat geen vruchten maakte en geen wortels plantte, dat niet verdienstelijk was en niet slaagde, staat geschreven: “En hij zal zijn als een struik in de steppe, en hij zal niet zien dat het goede komt…” (Jeremia 17:6). “Dat het goede komt” is de opstanding der doden, en dat is het licht dat zal schijnen, bestemd om de rechtvaardigen te verlichten. Dat licht was voor Hem verborgen vanaf de dag dat de wereld geschapen werd, zoals geschreven staat: “En God zag het licht, dat het goed was” (Genesis 1:4). Dan zal de Heilige, gezegend zij Hij, de doden doen opstaan. Er staat geschreven: “Maar voor u die mijn Naam vreest, zal de zon der gerechtigheid opgaan” (Maleachi 3:2). Dan zal het goede in de wereld sterk worden, en wat kwaad genoemd wordt, zal uit de wereld verdwijnen, zoals gezegd. Dan zullen die eerste lichamen er zijn zoals zij waren.",
+          "notes": [],
+          "uncertainties": [
+            "De bron citeert hier “Maleachi 3:2”; de passage zelf staat in Maleachi 3:20 (in het Hebreeuws 4:2). De vertaling volgt de tekst die er staat."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Jitschak zei: De Heilige, gezegend zij Hij, zal op die lichamen andere geesten doen neerdalen. Als zij verdienstelijk zijn, zullen zij op de juiste wijze in de wereld opstaan. Zo niet, dan zullen zij stof onder de voeten van de rechtvaardigen zijn, zoals geschreven staat: “En velen van hen die slapen in het stof der aarde zullen ontwaken” (Daniël 12:2). Alles wordt geordend en opgesteld voor de Heilige, gezegend zij Hij, en allen waren naar getal, zoals gezegd: “Die hun heir naar getal uitleidt” (Jesaja 40:26).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie: het is al gezegd dat alle doden die in het land Israël zijn, het eerst zullen opstaan, omdat de Heilige, gezegend zij Hij, over hen zal ontwaken en hen rechtop zal zetten. Over hen staat geschreven: “Uw doden zullen leven” (Jesaja 26:19). Dit zijn zij die in het land Israël zijn. “Mijn dode lichamen zullen opstaan”: dit zijn zij die in andere landen zijn, van wie niet geschreven staat dat zij zullen leven, alleen dat zij zullen opstaan, want de geest des levens rust alleen in het heilige land Israël. Daarom staat geschreven: “Uw doden zullen leven.” Degenen buiten het land zullen, wanneer hun lichamen zonder geest geschapen zijn, opstaan, en daarna zullen zij onder het stof rollen totdat zij het land Israël bereiken. Daar zullen zij de ziel ontvangen, niet op een ander gebied, zodat zij op de juiste wijze in de wereld kunnen bestaan.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Elazar en Rabbi Jisa zaten ’s nachts en bestudeerden de Tora. Rabbi Elazar zei: Kom en zie: op het moment dat de Heilige, gezegend zij Hij, de doden zal doen herleven, zullen alle zielen die voor Hem ontwaken, allemaal in hun beeld voor Hem staan, in het precieze beeld zoals zij in deze wereld waren. De Heilige, gezegend zij Hij, zal naar hen afdalen en hen bij hun namen roepen, zoals gezegd: “Hij roept hen allen bij naam” (Jesaja 40:26). Elke ziel gaat naar haar plaats en zal op de juiste wijze in de wereld standhouden. Dan zal de wereld volmaakt zijn. Op die tijd staat geschreven: “En de smaad van zijn volk zal Hij wegnemen” (Jesaja 25:8). Wat betekent “de smaad van zijn volk zal Hij wegnemen”? Dit is de boze aanleg, die het gezicht van de schepselen verduistert en over hen heerst.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Jisa zei: Zien wij niet dat de mens, zolang hij in deze geest is, niet onrein is? Wanneer zijn ziel uit hem gaat, is hij onrein. Rabbi Elazar zei tegen hem: Zeker is het zo, en zo is het gezegd. Want wanneer die boze aanleg de geest van de mens neemt, maakt hij hem onrein, en het lichaam blijft onrein. En de andere heidense volken, wanneer zij in hun leven zijn, zijn onrein, want van de onreine kant hebben zij zielen. Wanneer die onreinheid van hen wordt afgeschud, blijft het lichaam helemaal zonder onreinheid.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "…Daarom…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "131b",
+      "title": "I 131b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Wie zich hecht aan een vrouw van de andere heidense volken, wordt onrein, en de zoon die uit haar geboren wordt, ontvangt een onreine geest. Als u zegt: hij komt van de kant van zijn vader uit Israël, waarom zou hij dan een onreine geest ontvangen? Kom en zie: eerst werd de vader onrein, toen hij zich hechtte aan die vrouw die onrein is. Als de vader onrein is door die onreine vrouw, hoeveel te meer zal de zoon die uit haar geboren wordt een onreine geest ontvangen. En niet alleen dat: hij overtreedt ook de Tora, zoals geschreven staat: “Want gij zult u voor geen andere god neerbuigen, want JHWH, wiens Naam Jaloers is, is een jaloerse God” (Exodus 34:14), omdat Hij over dit heilige verbond jaloers is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Elazar zei: Kom en zie: er is al gezegd dat toen Abraham, onze vader, de wijsheid kende, hij zich wilde afscheiden van alle andere volken en zich niet met hen wilde verbinden. Daarom staat geschreven:",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Ik zal u zweren bij JHWH, de God van de hemel en de God van de aarde, dat gij geen vrouw voor mijn zoon zult nemen uit de dochters van de Kanaänieten…” (Genesis 24:3). Wat is het geheim van “de dochters van de Kanaänieten”? Zoals gezegd: “En wie de dochter van een vreemde god huwt, …” (Maleachi 2:11). Hier staat “die ik”, precies ik, in wier midden ik woon. Daar staat ook: “Ik heb de aarde gemaakt” (Jesaja 45:12). Dit alles is opdat men daardoor niet onrein wordt.",
+          "notes": [
+            "De Zohar leest het voornaamwoord “ik” in Maleachi 2:11 als een precieze aanduiding; de vertaling volgt die lezing."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: wie dit heilige verbond inbrengt bij een vrouw van de andere heidense volken, maakt dat een andere plaats onrein wordt. Daarom staat geschreven: “Onder drie beeft de aarde” (Spreuken 30:21). En ook al droeg hij hem op met dit verbond, Abraham vertrouwde hem niet, totdat hij voor de Heilige, gezegend zij Hij, zijn gebed had gebeden en gezegd had: “JHWH, God van de hemel, enzovoort, Hij zal zijn engel zenden” (Genesis 24:7). Dit is zeker de engel van het verbond, opdat dit verbond bewaard wordt en tussen die volken niet ontheiligd wordt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Alleen mijn zoon moet je daar niet laten terugkeren” (Genesis 24:6). Wat is de reden? Omdat Abraham wist dat er onder al die volken niemand was die de Heilige, gezegend zij Hij, kende, behalve Hij alleen. Hij wilde niet dat de woonplaats van Isaak tussen hen zou zijn, maar dat zijn woonplaats bij Hem zou zijn. Isaak zou altijd van Hem zijn wegen leren zonder af te wijken naar rechts of links. Daarom wilde Abraham niet dat de woonplaats van Isaak daar zou zijn. Rabbi Jisa zei: Zeker, de verdienste van Abraham kwam de knecht tegemoet. Die dag ging hij uit, en die dag kwam hij bij de waterbron, zoals geschreven staat: “En ik kwam vandaag bij de bron” (Genesis 24:42). Dit is al uitgelegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Elazar opende en zei: “Open mijn ogen, opdat ik de wonderen van uw Tora aanschouw” (Psalm 119:18). Wat zijn de mensen toch dwaas, die niet weten en niet zien om zich met de Tora bezig te houden! Want de Tora is alle leven, al het genot en al het goede in deze wereld en in de komende wereld. (Dat genot van deze wereld en van de komende wereld is het.) (Variant: dat genot van de komende wereld is leven in deze wereld.) Zij zijn leven in deze wereld, zodat zij volle dagen in deze wereld zullen beleven, zoals gezegd: “Het getal uwer dagen zal Ik vervullen” (Exodus 23:26), en lange dagen in de komende wereld. Want dat zijn volkomen levens, levens van vreugde, leven zonder verdriet, levens die werkelijk leven zijn. De vrijheid in deze wereld is de vrijheid van alles: wie zich met de Tora bezighoudt, over hem kunnen alle volken van de wereld niet heersen. En als u zegt dat zij “kinderen van de vervolging” zijn, een decreet van boven, zoals Rabbi Akiva en zijn metgezellen, dan is de vrijheid van de engel des doods, die er niet over kan heersen. Zo is het zeker: als een mens zich zou hechten aan de levensboom, dat is de Tora, zou hij niet de dood veroorzaken, voor zichzelf en voor de hele wereld. Daarom: toen de Heilige, gezegend zij Hij, de Tora aan Israël gaf, wat staat er daarin geschreven? “Gegraveerd op de tafelen” (Exodus 32:16), en dat is al uitgelegd. Als zij niet gezondigd hadden en de levensboom hadden laten staan, zouden zij de dood niet naar de wereld hebben gebracht, zoals tevoren. De Heilige, gezegend zij Hij, zei: “Ik zei: gij zijt goden, en allen zonen van de Allerhoogste; maar gij zult sterven als mensen” (Psalm 82:6–7). Zij hebben zichzelf verwoest. Daarom kan ieder die zich met de Tora bezighoudt, niet heersen over die kwade slang die de wereld heeft verduisterd.",
+          "notes": [],
+          "uncertainties": [
+            "De uitdrukking “kinderen van de vervolging” (of: van de afvalligheid) is in de bron onduidelijk; de vertaling volgt de meest voor de hand liggende lezing."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Jisa zei: Als dat zo is, waarom stierf Mozes dan? Want als dat zo is, dan zou hij, omdat hij niet zondigde, niet moeten sterven. Waarom stierf hij dan? Hij zei tegen hem: Zeker stierf hij, maar wij zeggen niet dat hij door de dood overwonnen werd, maar dat hij niet door zijn hand stierf, en niet door hem onrein werd, en niet stierf…",
+          "notes": [],
+          "uncertainties": [
+            "De zin breekt af; de volgende alinea zet de redenering voort."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלא ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "132a",
+      "title": "I 132a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…zeker, maar hij hechtte zich aan de Sjechina en ging over naar het leven van de komende wereld. Die wordt “de levende” genoemd, zoals wij hebben uitgelegd, zoals geschreven staat: “En Benaja, zoon van Jehojada, zoon van een levende man…” (2 Samuël 23:20). Daarom: wie zich met de Tora bezighoudt, heeft vrijheid boven allen. In deze wereld is hij vrij van de dienstbaarheid aan de andere heidense volken, en in de komende wereld is hij vrij, zodat men van hem in die wereld geen oordeel eist. Kom en zie hoeveel hoge verborgen geheimen er in de Tora zijn. Daarom staat geschreven: “Zij is kostbaarder dan robijnen” (Spreuken 3:15). Hoeveel verborgen schatten zijn erin! Daarom, toen David met de geest van de wijsheid keek en zag hoeveel wonderen uit de Tora voortkomen, sprak hij en zei: “Open mijn ogen, opdat ik de wonderen van uw Tora aanschouw” (Psalm 119:18).",
+          "notes": [
+            "De Zohar leest “een man van leven” (ish chai) als “een levende man”; de gangbare vertaling van de passage is “een dappere man”."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie: “En het gebeurde, hij had nog niet uitgesproken, of zie, Rebekka kwam naar buiten” (Genesis 24:15). Zij “komt naar buiten”, zij komt te voorschijn. Wat betekent “naar buiten”? De Heilige, gezegend zij Hij, bracht haar naar buiten uit al die inwoners van de stad, die allemaal schuldig waren, en zij kwam uit hun midden tevoorschijn. En de bron verscheen, en er staat geschreven “de bron” met de hee (ה), het geheim: daar was men de bron van Mirjam tegengekomen. Daarom staat geschreven “de bron” met de hee, en het water steeg voor haar op.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Een andere uitleg: “En zie, Rebekka kwam naar buiten,” zoals geschreven staat: “…die naar buiten gaan om water te putten.” Waarom staat er “naar buiten gaan” en niet “gaan” en niet “komen”? Omdat zij altijd verborgen waren. Maar op dat uur gingen zij naar buiten om water te putten. En zij nam het teken in de hand. Kom en zie: toen de knecht in Haran kwam en Rebekka vond, was het aan de avond, de tijd van het middaggebed. Op dat moment kwam Isaak om het middaggebed te bidden, en op dat moment kwam de knecht bij Rebekka. En op het moment dat Isaak het middaggebed bad, zoals eerder, kwam Rebekka naar hem toe. Zo bevond alles zich op zijn juiste plaats, zoals het hoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En alles kwam uit bij het geheim van de wijsheid. Daarom kwam die knecht naar de waterbron, het geheim waarvan geschreven staat: “Een bron van tuinen, een put van levend water, en stromen uit de Libanon” (Hooglied 4:15). Wij hebben uitgelegd dat alles een geheim is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Sjimon ging naar Tiberias, en Rabbi Abba was bij hem. Rabbi Sjimon zei tot Rabbi Abba: Laten wij gaan, want wij zien dat een mens nu naar ons toe komt, met nieuwe woorden in zijn mond, en het zijn woorden van de Tora. Rabbi Abba zei: Ik weet dat waar onze meester ook heengaat, de Heilige, gezegend zij Hij, hem engelen met vleugels zendt om met hem te spelen. Terwijl zij gingen, hief Rabbi Sjimon zijn ogen op en zag een man die liep en rende. Zij gingen zitten, en toen hij bij hen kwam, zei Rabbi Sjimon tot hem: Wie bent u? Hij zei: Ik ben een Judeeër en ik kom uit Kappadocië, en ik ga naar de plaats van Bar Jochai. De vrienden, die bekend staan om hun woorden, hebben mij naar hem gestuurd. Hij zei tot hem: Zoon, zeg het. Hij vroeg: U bent Bar Jochai? Hij zei: Ik ben Bar Jochai.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Hij zei tot hem: Dat hebben wij al uitgelegd: een mens mag tijdens zijn gebed geen muur tussen zich en zijn gebed laten staan, zoals geschreven staat: “Toen wendde Hizkia zijn aangezicht naar de muur” (Jesaja 38:2). En wie bidt, moet vier ellen vooruit kijken. Zij hebben die vier ellen aan iedere zijde vastgesteld, behalve voor hem. En zij hebben vastgesteld dat men niet achter zijn meester bidt, enzovoort. In al deze zaken zijn zij vastgesteld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Hij opende en zei: “Hoor mijn gebed, JHWH, en mijn smeekbede, luister naar mijn tranen; zwijg niet” (Psalm 39:13). Wat is de reden dat er “hoor” (in de vrouwelijke vorm) staat en niet “hoor” (in de mannelijke vorm)? Op de ene plaats staat: “JHWH hoorde, en Hij was mij genadig” (Psalm 30:11), op een andere plaats: “Hij hoorde.” Maar overal hoort soms de mannelijke en soms de vrouwelijke: zoals gezegd: “Hoor, JHWH, de gerechtigheid” (Psalm 17:1), “hoor, JHWH, en wees mij genadig” (Psalm 30:11), “Hoor, mijn zoon” (Spreuken 1:8), “Zwijg en hoor” (Deuteronomium 27:9). En hier: “Hoor mijn gebed, JHWH.” Want dit is de trede die alle gebeden van de wereld ontvangt. Wij hebben geleerd: zij maken er een kroon van en zetten die op het hoofd van de rechtvaardige, de levende voor de eeuwen, zoals geschreven staat: “Zegeningen rusten op het hoofd van de rechtvaardige” (Spreuken 10:6). Daarom: “Hoor mijn gebed, JHWH.”",
+          "notes": [
+            "De Hebreeuwse werkwoordsvorm voor “hoor” wisselt tussen mannelijk en vrouwelijk; de Zohar kent daaraan een betekenis toe."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“Hoor mijn gebed, JHWH”: dit is het gebed dat in fluistering wordt uitgesproken. “En luister naar mijn smeekbede”: dit is het gebed waarbij de mens zijn stem verheft in zijn nood, zoals gezegd: “En hun geschrei steeg op tot God” (Exodus 2:23). Wat is “hun geschrei”? Dat hij in zijn gebed zijn stem verheft en zijn ogen opheft naar boven, zoals gezegd: “En hij riep naar de berg” (Jesaja 22:5). En dit gebed…",
+          "notes": [],
+          "uncertainties": [
+            "De zin breekt af; de volgende alinea zet de tekst voort."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "132b",
+      "title": "I 132b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…breekt de poorten en klopt, om ze te dwingen zijn gebed binnen te laten. “Luister naar mijn tranen”: dit brengt het gebed voor de Koning, en er is geen poort die voor Hem staat. Tranen keren nooit leeg terug.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Hier staan ook drie trappen geschreven: gebed, smeekbede, tranen. Daartegenover staan drie andere: “Want vreemdeling ben ik bij u” (Psalm 39:13), daarna “een inwoner”, daarna “zoals al mijn vaderen” (Psalm 39:13). Kom en zie: het gebed van de mens wordt staande gebeden, want er zijn twee gebeden, het ene zittend en het andere staand. Die twee staan tegenover de twee trappen: het gebed van de hand en het gebed van het hoofd, voor dag en nacht, en het is alles één. Ook hier staat het zittende gebed tegenover het gebed van de hand, om het te ordenen, zoals men een bruid versiert en tooit om haar onder de huwelijksbaldakijn te brengen. Zo versieren zij haar ook met het geheim van de wagen en de dienaren: “Vormer van de dienaren, en zijn dienaren, en de wezens, de heilige levende schepselen” (vgl. Ezechiël 1). Daarom is het zittende gebed, wanneer het binnentreedt bij de hoge Koning en Hij het ontvangt, dan staan wij voor de hoge Koning, want dan wordt het mannelijke met het vrouwelijke verenigd. Daarom scheidt men niet tussen verlossing en gebed. Verlossing en gebed zijn twee trappen, het geheim van de rechtvaardige en de rechtvaardigheid, Jozef en Rachel.",
+          "notes": [],
+          "uncertainties": [
+            "Deze alinea is in de bron sterk verdicht en de terminologie is onzeker; de vertaling is een letterlijke weergave."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Omdat de mens voor de hoge Koning staat, neemt hij vier ellen voor zijn gebed. Er is vastgesteld dat deze maat dezelfde is als de maat van de lijn van de Schepper van alles. Alles wat aan de mannelijke zijde komt, moet de mens op zijn plaats en in zijn houding bewaren, en hij moet zich oprichten. Zoals hij bij “Gezegend” buigt en bij “Naam” weer oprijst, zo toont hij de lof van het mannelijke boven het vrouwelijke.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: er is vastgesteld dat men niet achter zijn meester bidt. Er staat geschreven: “JHWH, uw God, zult gij vrezen” (Deuteronomium 6:13). Het woord “gij” (et) omvat dat men ook voor zijn meester moet vrezen, met het ontzag van de Sjechina. De vrees van de leerling is de vrees van zijn meester. Daarom mag tijdens het gebed niet de vrees voor iets anders in het zicht staan, maar alleen de vrees voor de Heilige, gezegend zij Hij, en geen andere vrees.",
+          "notes": [
+            "Het voornaamwoord “gij” (et) in Deuteronomium 6:13 wordt hier als insluitend gelezen: ook de meester valt eronder."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie: het middaggebed heeft Isaak zeker ingesteld, zoals Abraham het ochtendgebed had ingesteld, tegenover de trap waaraan hij zich hechtte. Zo heeft Isaak het middaggebed ingesteld tegenover de trap waaraan hij zich hechtte. Daarom begint het middaggebed op het moment dat de zon begint te dalen naar het westen. Want voordat de zon naar het westen neigt, heet het nog dag, van de ochtend tot het moment waarvan geschreven staat: “De goedertierenheid van God is de gehele dag” (Psalm 52:3).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "En als u zegt: tot de avond. Kom en zie: er staat geschreven: “Wee ons, want de dag is geneigd, want de schaduwen van de avond worden lang” (Jeremia 6:4). “De dag is geneigd” staat tegenover het ochtendgebed, want er staat: “De goedertierenheid van God is de gehele dag.” Dan staat de zon in het oosten. Zodra de zon neigt en naar het westen afdaalt, is het de tijd van het middaggebed. “De dag is geneigd en de schaduwen van de avond komen”: dan wordt het strenge oordeel in de wereld opgewekt. “De dag is geneigd” is de trap van de goedertierenheid, en “de schaduwen van de avond worden lang” is de trap van het strenge oordeel. Toen werd mijn Tempel verwoest en het paleis verbrand. Daarom hebben wij geleerd dat de mens voorzichtig moet zijn met het middaggebed, want dat is het uur waarop het strenge oordeel in de wereld rust. Jakob stelde het avondgebed in, want hij stelde het in en voedde het met alles wat nodig was. De vav (ו) stelde de hee (ה) in, en de hee wordt door de vav gevoed, want zij heeft van zichzelf helemaal geen licht. Daarom is het avondgebed vrijwillig, want het is in het dagelijkse gebed opgenomen om verlicht te worden, en nu is het niet de tijd. Wij hebben uitgelegd dat het daglicht het niet verlicht, en zij heerst in de duisternis tot het moment van middernacht, wanneer de Heilige, gezegend zij Hij, zich vermaakt met de rechtvaardigen in de tuin van Eden. Dan is het de tijd voor de mens om zich te verlustigen in de Tora, zoals reeds gezegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Kom en zie: David kwam en zei: “Avond en morgen en middag” (Psalm 55:18). Dat zijn er drie, maar hij bad er maar twee, want er staat geschreven: “Ik klaag en zucht, maar niet meer” (Psalm 55:18). Dit is voor het ochtendgebed en dit is voor het middaggebed. Daarom staat er precies “ik klaag”, in de ochtend, het uur van de goedertierenheid, dat genoeg goedertierenheid heeft in het klagen. In het middaggebed, het uur van het strenge oordeel, moet men zuchten. Daarom staat er “en zucht”. Daarna, toen de nacht in tweeën was gedeeld, stond hij op met gezang en lof, zoals het hoort…",
+          "notes": [],
+          "uncertainties": [
+            "De slotzin breekt af in de bron; de vertaling sluit met een puntenreeks."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלב ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    }
+  ]
+}

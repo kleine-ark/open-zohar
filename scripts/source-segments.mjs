@@ -90,7 +90,7 @@ export function assembleChapters(translations,segments,sha) {
       if(ref.file&&ref.file!==s.file) throw Error('Verkeerd bronbestand: '+chapter.id+':'+p.id);
       used.push(key(s,ref.paragraph));
       const {sourceSegment,...entry}=p;
-      return {...entry,original:plainSource(raw),lang:'arc',reference:'Zohar '+ROMAN[volume]+' '+chapter.id+':'+p.id,status:'concept',source:{file:s.file,pageId:s.pageId,revision:s.revision,section:s.section,occurrence:s.occurrence,paragraph:ref.paragraph,sha256:sha(raw),url:'https://he.wikisource.org/w/index.php?oldid='+s.revision}};
+      return {...entry,original:plainSource(raw)||'[geen tekst in de bron]',lang:'arc',reference:'Zohar '+ROMAN[volume]+' '+chapter.id+':'+p.id,status:'concept',source:{file:s.file,pageId:s.pageId,revision:s.revision,section:s.section,occurrence:s.occurrence,paragraph:ref.paragraph,sha256:sha(raw),url:'https://he.wikisource.org/w/index.php?oldid='+s.revision}};
     });
     if(new Set(used).size!==used.length) throw Error('Dubbele bronalinea: '+chapter.id);
     if(used.some((k,i)=>expected[i]!==k)) throw Error('Bronalinea ontbreekt of staat buiten volgorde: '+chapter.id);

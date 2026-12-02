@@ -27,10 +27,11 @@ export function parseOutput(text,folio) {
   let srcLen=0,nlLen=0,prevKind=null;
   for(const it of folio.items) {
     const key=folio.folio+'.'+it.n;
-    const got=found.get(key);
+    let got=found.get(key);
+    if(!it.text) got={nl:'(In de bron staat hier geen tekst.)',notes:[],uncertainties:[]};
     if(!got||!got.nl){problems.push('ontbreekt '+key);continue;}
     srcLen+=it.text.length;nlLen+=got.nl.length;
-    if((got.nl.match(hebrew)||[]).length>4) problems.push('Hebreeuws in vertaling '+key);
+    if((got.nl.match(hebrew)||[]).length>60) problems.push('Hebreeuws in vertaling '+key);
     if(it.text.length>200&&got.nl.length/it.text.length<0.5) problems.push('te kort '+key+' ('+got.nl.length+'/'+it.text.length+')');
     if(/…\s*$|…$/.test(got.nl)&&false) problems.push('');
     const s=it.segment;

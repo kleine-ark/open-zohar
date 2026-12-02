@@ -1,0 +1,1117 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 1,
+  "chapters": [
+    {
+      "id": "138a",
+      "title": "I 138a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Van zon tot zon, in de maan.",
+          "notes": [],
+          "uncertainties": [
+            "De zin is elliptisch en heeft geen werkwoord; letterlijk: de zon tot de zon in de maan."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלח א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie: opdat Esau achter die slang aan getrokken zou worden, ging Jakob met hem mee met kronkelgang, zoals die slang die listig is en met kronkelen gaat, zoals gezegd is: “En de slang was listig, enzovoort.” Listig, en de daden van Jakob jegens hem waren als die van een slang; en zo moest het zijn, opdat hij Esau achter die slang aan zou trekken en deze van hem gescheiden zou worden, en hij in deze wereld en in de komende wereld geen deel met hem zou hebben. Wij hebben geleerd: wie komt om je te doden, kom hem voor en dood hem. Er is geschreven: “In de buik hield hij zijn broer bij de hiel vast”, omdat hij hem van onderen bij die hiel vasthield. Dit is wat geschreven staat: “en zijn hand hield de hiel van Esau vast”, omdat hij zijn hand op die hiel legde om hem te onderwerpen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלח א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Een andere uitleg: “en zijn hand hield vast” — opdat hij op geen enkele manier daaruit kon ontkomen. Maar “zijn hand hield de hiel van Esau vast”: dit is de maan, wier licht verborgen is, vanwege de hiel van Esau. Daarom moest hij met wijsheid met hem meegaan, om hem omlaag te duwen en zich aan zijn plaats te hechten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלח א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“En hij noemde zijn naam Jakob” — de Heilige, gezegend zij Hij, noemde hem werkelijk Jakob. Kom en zie: er is geschreven: “Zo noemde hij zijn naam Jakob”. Er staat niet “zijn naam werd genoemd”, maar “hij noemde”, en “hij heeft mij werkelijk verschalkt”. De Heilige, gezegend zij Hij, zag dat die eerste slang ten kwade listig was; toen Jakob kwam, zei Hij: Deze is zeker listig tegenover die ander. Daarom noemde Hij hem Jakob. Wij hebben al uiteengezet: overal waar “en hij riep” zonder meer staat, is dat de laatste trede, zoals geschreven staat: “en hij riep tot Mozes, enzovoort” (Leviticus 1:1). Hier staat: “en hij noemde zijn naam Jakob”. Overal waar de naam niet door de hand van een mens genoemd is. Op een andere plaats, wat staat daar? “En hij noemde het: El, de God van Israël” (Genesis 33:20). De Heilige, gezegend zij Hij, noemde Jakob El. Hij zei tegen hem: Ik ben de God van boven en jij bent de God van beneden.",
+          "notes": [],
+          "uncertainties": [
+            "“Jakob” en “verschalkt” zijn in het Hebreeuws met dezelfde wortel verbonden (akev, hiel); de woordspeling is in het Nederlands alleen door een vertaling benaderd."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלח א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie: Jakob wist dat hij bestemd was zich te hechten aan die kronkelende slang, en daarom werd hij in al zijn daden aangetrokken door een andere kronkelende slang.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלח א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Jitschak, zoon van Rabbi Josi, was op weg van Kapadokië naar Lod. Rabbi Jehoeda ontmoette hem. Rabbi Jitschak zei tegen hem: Zeg, ik heb mijn vrienden, de kenners van de Misjna, opgewekt over deze zaak: dat de boze driften uit de wereld verdwijnen, behalve op het moment van de paring. Hij zei tegen hem: Bij je leven, zo is het nodig dat de boze drift in de wereld is, zoals regen voor de wereld; want als er geen boze drift was, zou de vreugde van de leer niet bestaan. Maar niet verminkt zoals in het begin, om erdoor te zondigen. Dit is wat geschreven staat (Jesaja 11:9): “Zij zullen geen kwaad doen en niet verderven op heel mijn heilige berg”, enzovoort. Rabbi Sjimon zei: Het is het hart, de woonplaats van de boze drift daarin. Rabbi Eliëzer zegt: het goede hart is de bouw van lichaam en ziel, en daarom is geschreven (Deuteronomium 6:5): “En gij zult de HEER, uw God, liefhebben met heel uw hart”, want dat is de grondslag van alles.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלח א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Midrasj ha-Ne’elam"
+        },
+        {
+          "id": "7",
+          "nl": "Toen Rav Kahana kwam, zei hij: Zo hebben wij het gezegd in naam van de meesters van de Misjna: twee bouwelementen van het lichaam zijn de lever en het hart. Rabbi Sjimon zei, Rabbi Jehoeda zei: de lever en het hart zijn de leiders van het lichaam in al zijn leden naar alle kanten. De leiding van het hoofd is het brein, maar van het lichaam zijn er twee, en de eerste is de lever, de tweede het hart. Dit is wat in het gedeelte staat: “en de kinderen stieten tegen elkaar in haar buik” (Genesis 25:22). Deze twee zijn de bouwelementen van het lichaam. Waarom “stieten”? Omdat het hart, toen het door de boze drift werd opgewekt, deze vergat. Had men daar “vroegen” moeten zeggen? Maar Rav Huna zei: “stieten” betekent “breken”, dat wil zeggen: hun kracht en macht werden gebroken. Rabbi Jehoeda zei: Wat zegt het lichaam? Als dat zo is, waarom ben ik er dan, en waarom ben ik geschapen? Meteen: “en zij ging de HEER te raadplegen”.",
+          "notes": [],
+          "uncertainties": [
+            "De bron heeft hier een variant tussen haakjes (“opgewekt” en “vroegen”); de zin over “stieten” is in het Aramees verkort en de precieze grammaticale lezing is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלח א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Kom en zie: de HEER zei tegen haar: “Twee volken zijn in uw buik”, en twee volkeren, enzovoort. Dit zijn de twee trotse, de lever en het hart. Rabbi Jossi zei: de hersenen en het hart. Rabbi Jehoeda zei: de hersenen vallen niet onder deze omschrijving, want er staat “in uw buik”, en de hersenen zijn niet in de buik maar in het hoofd. “En twee volkeren uit uw ingewand”, “en de een zal sterker zijn dan de ander, en de oudere zal de jongere dienen”: dit is de lever, die groot en machtig is en die het hart dient. Want Rabbi Jehoeda zei: de lever ontvangt het bloed en dient daarmee het hart.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלח א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "138b",
+      "title": "I 138b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…met wijsheid, met kronkelgang, en zo moest het zijn. En dit komt overeen met wat Rabbi Sjimon zei: wat is geschreven, “En God schiep de grote zeemonsters” (Genesis 1:21)? Dit zijn Jakob en Esau; “en alle levende wezens die zich bewegen”: dit zijn de overige trappen tussen hen. Jakob werd zeker wijs tegenover die andere slang, en zo moest het zijn.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Daarom is er elke maand één bok, om die naar zijn plaats te trekken en van de maan te scheiden; en zo op de Grote Verzoendag om die bok te naderen. Dit is met wijsheid, om over hem te heersen, zodat hij geen kwaad kan doen; want er is geschreven: “En de bok zal op zich al hun ongerechtigheden dragen naar een land van afzondering” (Leviticus 16:22). Men heeft uitgelegd dat dit Esau is, die behaard is als een bok, en alles gebeurt met wijsheid en list tegenover hem. Waarom? Omdat geschreven staat: “en met de verkeerde ben je verdraaid” (Psalm 18:27), omdat hij een kwade slang is, een kronkelende geest, listig om kwaad te doen, die omhoog en omlaag tegelijk slingert. Daarom gaan Israël vooruit en omarmen hem met wijsheid in kronkelgang, omdat hij niet in staat is kwaad te doen en te heersen. Daarom is Jakob, die het geheim van het geloof is, al zijn daden tegenover Esau, opdat hij die slang geen plaats geeft om het heiligdom te bezoedelen, en hij hem niet nadert en niet in de wereld heerst.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלח ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Daarom was het niet nodig dat Abraham zich in kronkelgang gedroeg, noch Isaak, omdat Esau, die de zijde van die slang is, er was voordat hij in de wereld kwam. Maar Jakob, die de heer van het huis is, moest tegenover die slang standhouden, zodat hij hem helemaal geen heerschappij gaf om het huis van Jakob, het heiligdom, te bezoedelen. Daarom had Jakob meer nodig dan alle mensenkinderen, en daarom werden de Israëlieten uitverkoren als het deel van het erfgoed van de Heilige, gezegend zij Hij, zoals geschreven staat (Deuteronomium 32:9): “Want het deel van de HEER is zijn volk, Jakob is het snoer van zijn erfenis.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלח ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“En de jongens groeiden op” — de zijde van Abraham liet hen opgroeien, en zijn verdienste hielp hen; hij onderwees hen in de geboden, zoals geschreven staat: “Want ik heb hem gekend, opdat hij zijn zonen en zijn huis na hem gebiedt” (Genesis 18:19), om Jakob en Esau groot te maken. “En de jongens groeiden op, en Esau werd een man die kundig was in de jacht, enzovoort.” Rabbi Elazar zei: ieder van hen werd naar zijn eigen weg afgescheiden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלח ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En de eerste kwam eruit, rood” — Rav Kahana zei: de lever is de eerste, en die is rood. Waarom is hij rood? Omdat hij het bloed als eerste opslokt. Rabbi Eliëzer zegt: waarom wordt zijn naam “eerste” genoemd? Omdat hij het eerste is om het bloed uit alle voedsel op te slokken, en hij is het eerste voor het bloed, maar niet voor de schepping. En waarmee wordt het verklaard dat “en de een zal sterker zijn dan de ander”? Omdat hij groter en machtiger is dan het hart in zijn omvang, en hij dient het hart.",
+          "notes": [],
+          "uncertainties": [
+            "In de bron is het verband tussen “de eerste” en “de oudere” niet expliciet; de vertaling volgt de bronformulering."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Midrasj ha-Ne’elam"
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Abba zei: Waarom is deze passage gekomen? Om de mensenkinderen te tonen dat, ook al zal die volmaaktheid op aarde zijn, de weg en de natuur van de wereld niet zullen veranderen. Rabbi Jisa zei: Kom en zie: de lever is de jager, en hij jaagt met zijn mond, en het hart is de denker, en hij zit in de tenten. Dit is wat geschreven staat: “En Jakob kookte een pap”: hij denkt gedachten, hij handelt en overweegt in de Tora.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלח ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En Jakob kookte een pap” — Rabbi Ba zei in naam van Rabbi Acha: de natuur van de wereld verandert nooit. Kom en zie wat geschreven staat: “En Jakob kookte een pap”, zoals gezegd is (Exodus 18:12): “die over hen zouden nadenken”, en de vertaling daarvan is: zij overwogen; dat wil zeggen: het hart denkt na en overweegt in de Tora, met kennis van zijn Schepper. Wat staat er: “En Esau kwam van het veld, en hij was moe”? De lever, wiens natuur het is naar buiten te gaan en jacht te maken om met de mond op te slokken, maar die niets vindt, wordt moe genoemd, en hij zegt tegen het hart: Zolang jij over deze dingen, over woorden van de Tora, nadenkt, denk aan eten en drinken om je lichaam in stand te houden. Dit is wat geschreven staat: “En Esau zei tegen Jakob: Laat mij toch slikken van dat rode, dat rode hier”, want zo is mijn gewoonte: het bloed op te slokken en naar de andere leden te sturen, want ik ben moe zonder eten en drinken. En het hart zegt: Geef mij het eerste en het beste van alles wat gij opslokt; geef mij uw eerstgeboorte. Dit is wat geschreven staat: “Verkoop mij vandaag uw eerstgeboorte.” Het verlangen van de begeerte: totdat het hart over het voedsel nadenkt en overweegt, slokt de lever op; want als dat verlangen en die overdenking van het hart over het voedsel er niet waren, zouden de lever en de ledematen niet kunnen opslokken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלח ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "139a",
+      "title": "I 139a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Deze hoort bij de zijde van het geloof, en die bij de zijde van de afgodendienst. Zo was het ook in de buik van Rivka: daar ging elk naar zijn zijde. Toen zij zich inzette voor goede daden, of langs een plaats kwam waar men de geboden van de Tora kon doen, verheugde Jakob zich en drong om naar buiten te komen; en toen zij dicht bij een plaats van afgodendienst langs ging, stootte die goddeloze om naar buiten te komen en werd hij teruggedrongen. Daarom, toen zij geschapen werden en in de wereld kwamen, werd elk afgescheiden en trok en werd getrokken naar de plaats die hem paste. Daarom: “En de jongens groeiden op, en Esau werd een man die kundig was in de jacht, enzovoort.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלט א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“En Isaak hield van Esau, omdat hij jacht in zijn mond had” — het is al uitgelegd dat er staat: “een man die kundig is in de jacht, een veldman”, en daar staat ook: “Hij was een machtig jager”, een veldman, om de mensenkinderen te bedriegen en te doden. En hij zei dat hij gebeden deed, terwijl hij jacht maakte met zijn mond: een veldman, omdat zijn deel niet in een bewoonde plaats ligt, maar in een verwoeste plek, in de woestijn, op het land; daarom een veldman.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En als je zegt: hoe wist Isaak niet al de kwade daden van Esau, terwijl de Sjechina bij hem was? Want als de Sjechina niet bij hem woonde, hoe had hij Jakob kunnen zegenen op het moment dat hij hem zegende? Zeker, de Sjechina woonde bij hem in het huis, en zij verbleef altijd bij hem, maar zij gaf hem geen kennis, zodat Jakob zou worden gezegend zonder dat hij het wist, maar met de wil van de Heilige, gezegend zij Hij; en zo moest het zijn. Want op het moment dat Jakob voor zijn vader kwam, kwam ook de Sjechina mee; toen zag Isaak in zijn gedachten dat hij geschikt was om te zegenen, en hij werd gezegend door de wil van de Sjechina.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "(Ander manuscript, kom en zie: eens zat Rabbi Sjimon met de overige metgezellen. Zijn zoon, Rabbi Elazar, kwam binnen. Zij zeiden tegen Rabbi Sjimon: Wij moeten een grote vraag aan u stellen over Jakob en Esau. Hoe kon Jakob Esau het linzengerecht niet geven totdat die zijn eerstgeboorte kocht? En bovendien zei Esau tegen zijn vader Isaak, en “hij heeft mij nu twee keer verschalkt”. Hij zei tegen hen: Op dit moment verdienen jullie de geseling, omdat jullie de woorden van Esau geloofden en de woorden van Jakob loog gestraft hebben; want de Schrift getuigt van hem: “Jakob, een vroom man” (Genesis 25:27), en verder staat geschreven: “Gij zult Jakob de waarheid geven” (Micha 7:20). Maar zo is de zaak van Jakob met Esau: omdat Esau eerst naar de eerstgeboorte verlangde, en hij vroeg Jakob om die van hem te nemen, zelfs zonder geld. Dit is wat geschreven staat: “Hij at en dronk, en stond op en ging weg; zo veracht Esau de eerstgeboorte.”)",
+          "notes": [],
+          "uncertainties": [
+            "De passage staat in de bron tussen haakjes en wordt in de overlevering aangeduid als een andere lezing (“ander manuscript”); de haakjes en de inleiding zijn daarom als variant weergegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En Jakob kookte een pap, en Esau kwam van het veld, en hij was moe” — Rabbi Elazar zei: “En Jakob kookte”: dat is al uitgelegd, namelijk dat het was vanwege de rouw om Abraham. Maar er had moeten staan: “En Isaak kookte een pap.” Maar: “En Jakob kookte een pap”, omdat hij de kern kende.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלט א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Want Rabbi Jossi zei: zo is het gebruik van de dienaren, die niet eten voordat de heer eet.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלט א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Midrasj ha-Ne’elam"
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Jossi zei: Er staat geschreven: “Daarna gaf Jakob aan Esau brood en linzenpap.” Wat zijn linzen? Ronde dingen als een schedel, en een ring rondom in de wereld; dat betekent: hij raakt zijn weg niet kwijt. Zo is de mens op dat moment: ook al zal al dat goed, die eer en volmaaktheid er zijn, de weg van de wereld, eten en drinken, raakt hij niet kwijt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Misjna: Wij hebben geleerd: de vier windstreken van de wereld waaien, en de Heilige, gezegend zij Hij, zal in de toekomst één wind opwekken om het lichaam in stand te houden, zodat het uit de vier windrichtingen samengesteld is, zoals geschreven staat (Ezechiël 37:9): “Kom van de vier winden, o Geest”. Er staat niet “van vier”, maar “van de vier windstreken van de wereld”, zodat het uit alle vier samengesteld is. En wij hebben geleerd: die wind is de wind die voortbrengt; hij is de wind die eet en drinkt. En tussen deze wereld en de tijden van de Messias is er alleen de onderwerping aan de koninkrijken; en tussen deze wereld en de opstanding der doden is er alleen zuiverheid en het bereiken van kennis. Rav Nachman zei: en lange levensduur. Rav Jozef zei: Zijn de tijden van de Messias en de opstanding der doden dan niet één en hetzelfde? Hij zei hem: Nee, want wij hebben geleerd: de Tempel gaat vóór de verzameling der ballingen, de verzameling der ballingen gaat vóór de opstanding der doden, en de opstanding der doden is het laatste van alles. Waar leiden wij dat af? Omdat geschreven staat (Psalm 147:2): “De HEER bouwt Jeruzalem, hij verzamelt de verdrevenen van Israël; hij heelt de gebrokenen van hart en verbindt hun smarten.” Dat is de opstanding der doden, die het herstel is van de gebrokenen van hart om hun doden: “bouwt Jeruzalem” eerst, en daarna “verzamelt de verdrevenen van Israël”, en “hij heelt de gebrokenen van hart” als laatste van alles.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Wij hebben geleerd: veertig jaar vóór de verzameling der ballingen tot de opstanding der doden, zoals wij zeggen: “En Isaak was veertig jaar oud” (Genesis 25:20). Wat doen deze veertig jaar? Rav Kahana zei in naam van Rabbi Broka: Van de verzameling der ballingen tot de opstanding der doden zullen er vele beproevingen en vele oorlogen over Israël ontstaan, en gelukkig is wie daaraan ontkomt, want er is geschreven …",
+          "notes": [],
+          "uncertainties": [
+            "De bron breekt hier af midden in het citaat; het vervolg ontbreekt in dit folio."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "139b",
+      "title": "I 139b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…in de zijde waaraan hij zich hechtte; daarom bereidde hij rode gerechten, linzen, een rood gerecht. Dit gerecht breekt de kracht en sterkte van het rode bloed, om zijn kracht en sterkte te breken. Daarom bereidde hij het met wijsheid in die rode kleur, en voor dat gerecht verkocht de dienaar zijn eerstgeboorte aan Jakob. Op dat moment wist Jakob dat, dankzij die ene bok die Israël tegenover zijn trede zou offeren, de dienaar zich tot zijn zonen zou keren en hen niet zou beschuldigen; en met alles ging Jakob met wijsheid naar Esau, vanwege die wijze trede van de ander, die niet in staat was te heersen en onderworpen werd; zijn huis werd niet bezoedeld, en hij zelf zal het beschermen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "(Ontbreekt hier; wij vinden het in het andere boek, en de woorden zijn: “Esau zei tegen Jakob: Laat mij toch slikken van dat rode, dit rode.” Waarom staat er tweemaal “dit rode”? Omdat alles wat rood is, zoals gezegd is: “En de eerste kwam eruit, rood.” En zijn gerecht is rood, zoals geschreven staat: “van dat rode, dit rode”; en zijn land is rood, zoals geschreven staat (Genesis 32:4): “het land Seïr, het veld van Edom”; en zijn mannen zijn rood, zoals geschreven staat (Genesis 36:43): “Hij is Esau, de vader van Edom”; en wie bestemd is om van hem gewroken te worden, is rood, zoals geschreven staat (Hooglied 5:10): “Mijn liefste is blank en rood”; en zijn kleding is rood, zoals geschreven staat (Jesaja 63:2): “Waarom is uw kleding rood?”, en er staat (Jesaja 63:1): “Wie is deze die uit Edom komt?”)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Jehoeda zei: Ook bij Laban schijnt het zo te zijn, omdat hij een tovenaar was, zoals geschreven staat (Genesis 30:27): “Ik heb opgemerkt dat de HEER mij om uwentwil heeft gezegend.” En hoewel Jakob de volmaakte man genoemd wordt, was hij daarom volmaakt; met wie hij met barmhartigheid moest gaan, ging hij met barmhartigheid; en met wie hij met een hard en krom oordeel moest gaan, ging hij zo, omdat er twee delen in hem waren; en daarover is geschreven (Psalm 18:27): “Met de getrouwe handelt gij getrouw, met de verkeerde zijt gij verdraaid.” Met de getrouwe aan de zijde van de goedertierenheid, en met de verkeerde aan de zijde van het harde oordeel; alles zoals het hoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלט ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“En er kwam honger in het land, behalve de vroegere honger, enzovoort.” Rabbi Jehoeda opende en zei (Psalm 11:5): “De HEER toetst de rechtvaardige, maar de goddeloze en hem die geweld liefheeft, haat zijn ziel.” Alle werken van de Heilige, gezegend zij Hij, worden geordend, en alles wat Hij doet, geschiedt naar het oordeel en de waarheid, zoals geschreven staat (Deuteronomium 32:4): “De Rots: volmaakt is zijn werk, want al zijn wegen zijn recht; een God van trouw, zonder onrecht, rechtvaardig en oprecht is Hij.” Kom en zie: de Heilige, gezegend zij Hij, oordeelde de eerste mens niet voordat Hij hem een gebod gaf tot zijn welzijn, zodat zijn hart en zijn wil niet naar een andere weg zouden afdwalen en hij niet bezoedeld zou worden. Maar hij bewaakte zichzelf niet en overtrad de geboden van zijn Heer; en daarna velde Hij over hem een vonnis.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קלט ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "(Daniël 12:1) “En in die tijd zal uw volk ontkomen, ieder die in het boek geschreven staat.” Rabbi Jehoeda zei: hieruit: zij zullen gelouterd, wit gemaakt en gezuiverd worden, velen. Rabbi Jitschak zei: hieruit (Zacharia 13:9): “En Ik zal hen louteren zoals men zilver louterit, en hen beproeven zoals men goud beproeft”; en in die dagen zullen er dagen zijn waarvan men zal zeggen: ik heb er geen lust in. En vanaf het moment dat de beproevingen voorbij zijn tot de opstanding der doden, veertig jaar. Rav Huna zei: Kom en zie: veertig jaar trokken de kinderen Israëls door de woestijn, enzovoort, die niet naar de stem van de HEER luisterden; op dezelfde manier is het hier. Rav Jozef zei: al deze dingen hebben zij in één woord gezegd: en aan het eind van de veertig jaar, wanneer de beproevingen voorbij zijn en de goddelozen vernietigd zijn, zullen de doden die in het stof wonen herleven. Waarom? Omdat geschreven staat (Nahum 1:9): “Er zal geen beproeving tweemaal opstaan”, en wat zij hebben doorstaan is genoeg; en vanaf de tijd van de opstanding der doden zal de wereld zich in haar vestiging vestigen, zoals geschreven staat: “Op die dag zal de HEER één zijn, en zijn naam één.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Midrasj ha-Ne’elam"
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Elazar ben Arach zat, en hij was zwaarder bedroefd in zijn ziel. Rabbi Jehosjoea kwam bij hem binnen en zei tegen hem: Waarom zijn de stralende lichten van de lamp van de wereld verduisterd? Hij zei tegen hem: Wees niet bevreesd en laat de vrees niet veel in mij binnenkomen, want ik zie wat onze meesters van de Misjna hebben opgewekt, dat er heilige geesten op hen rustten, en dat de verlossing in het zesde (duizendtal) goed zal zijn. Maar ik zie een te lange tijd voor hen die in het stof wonen: want van het zesde duizendtal, tot vierhonderd en acht jaar daarna, zullen alle bewoners van het stof in hun staat blijven bestaan. En daarom hebben onze metgezellen het vers gelezen dat hen “zonen van Chet-Tav” noemt, dat wil zeggen de getalwaarde 408; de jaren van Chet-Tav zullen ontwaken in Chet-Tav jaar; en dat is wat geschreven staat (Leviticus 25:13): “In dit jubeljaar zult gij terugkeren, ieder naar zijn bezit”, wanneer het jaar, dat is 5408, vervuld is. “Terugkeren, ieder naar zijn bezit”: naar zijn ziel, die zijn bezit en zijn erfdeel is.",
+          "notes": [],
+          "uncertainties": [
+            "De getalsymboliek (Chet-Tav = 408; 5408) is in de bron verbonden met de tekst van Leviticus; de samenhang tussen de getallen is in het Aramees niet volledig uitgewerkt en is hier letterlijk weergegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Jehosjoea zei: Laat dit u niet verbazen, want wij hebben geleerd: er zijn drie groepen: die van de volmaakt rechtvaardigen, die van de volmaakt goddelozen, en die van de middelmatigen …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קלט ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "140a",
+      "title": "I 140a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "En ondanks dit oordeelde Hij hem niet zoals het hoort, maar liet Hij zijn toorn met hem voortduren, en het bleef één dag, die duizend jaar is, behalve die zeventig jaar die Hij aan koning David gaf, en die van hemzelf niets had.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Op dezelfde manier oordeelt Hij de mens niet naar zijn kwade daden die hij voortdurend doet, want anders zou de wereld niet kunnen bestaan; maar de Heilige, gezegend zij Hij, verdraagt zijn toorn over de rechtvaardigen, en over de goddelozen meer dan over de rechtvaardigen. Over de goddelozen, opdat zij zich in volkomen berouw bekeren, zodat zij bestaan in deze wereld en in de komende wereld, zoals geschreven staat (Ezechiël 33:11): “Zo waar ik leef, spreekt de HEER… als de goddeloze zich bekeert van zijn weg, zal hij leven.” En zo verdraagt Hij daarover voortdurend zijn toorn, of opdat er uit hen een goede stam in de wereld voortkomt, zoals Abraham uit Terach voortkwam, die een goede stam, een goede wortel en een goed deel voor de wereld is. Maar de Heilige, gezegend zij Hij, onderzoekt de rechtvaardigen voortdurend in alle daden die zij verrichten, omdat Hij weet dat zij niet naar rechts of links zullen afwijken; en daarom beproeft Hij hen, niet om Hemzelf, want Hij kent de neiging en de kracht van hun geloof, maar om hun hoofd op te heffen ten behoeve van hen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Zo deed Hij het ook met Abraham, zoals geschreven staat (Genesis 22:1): “En God beproefde Abraham.” Wat is “beproefde”? Het opheffen van een banier, zoals gezegd is (Jesaja 62:10): “Hef de banier op”, (Jeremia 4:6): “Hef de banier op.” Hij hief zijn banier op over de hele wereld. En hoewel het gezegd is, omdat de Heilige, gezegend zij Hij, de banier van Abraham in ieders ogen verhief, is geschreven: “Hij beproefde Abraham”; zo ook de Heilige, gezegend zij Hij: om de banier van de rechtvaardigen op te heffen, beproeft Hij hen, om hun hoofd in de hele wereld te verheffen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“De rechtvaardige wordt beproefd” — waarom? Rabbi Sjimon zei: omdat de Heilige, gezegend zij Hij, wanneer Hij de rechtvaardigen verkiest, — wat staat er geschreven? (Jesaja 53:10): “En het behaagde de HEER hem te verbrijzelen, hij liet hem ziek worden” — en het is uitgelegd. Maar omdat de wil van de Heilige, gezegend zij Hij, alleen de ziel verkiest en niet het lichaam, want de ziel is gelijk aan de bovenste ziel, en het lichaam is niet geschikt om zich daarboven te verenigen; en hoewel het beeld van het lichaam een hoog geheim is…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "De volmaakt rechtvaardigen zullen opstaan in de opstanding van de doden van het land Israël, over een aantal jaren vanaf vandaag: zij gaan vooraf in het veertigste jaar van de verzameling der ballingen, en de laatsten van hen allen tot de tijd van vierhonderd en acht jaar in het zesde duizendtal, zoals gezegd. Wie zal deze lange tijd doorstaan? Wie zal in dit tijdsbestek in zijn bestaan standhouden? Daarom ben ik bedroefd in mijn ziel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קמ א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Midrasj ha-Ne’elam"
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi zei tegen hem: Hebben wij niet geleerd (Genesis 1:3): “Er zij licht, er zij R.Z.”? Hij zei nogmaals: door berouw zal alles vooruitgaan. Rabbi Jehosjoea zei: Als jij dit niet had gezegd, zouden wij onze mond moeten dichtsnoeren om elke dag op de verlossing te wachten, zoals geschreven staat (Jesaja 33:6): “Rijkdom van verlossingen.” Wat is “verlossingen”? Dit zijn zij die elke dag op de verlossingen wachten. Wat is de mening van Rabbi Elazar? Dat is wat geschreven staat (Daniël 12:2): “En velen van hen die slapen in het stof der aarde zullen ontwaken”: er staat “die slapen”; dit zijn de rechtvaardigen die in hun leven vóór dit voorafgaan. En hoeveel jaar gaan zij vooraf? Rabbi Jehoeda zei: tweehonderdtien jaar. Rabbi Jitschak zei: tweehonderdveertien jaar, want wij lezen (Numeri 24:19): “En er zal er één uit Jakob afdalen”, het getal is 214, zo gaan de rechtvaardigen vooraf aan alle andere mensen. Rav Nachman zei: naar de maat van de jaren die zij in het stof doorbrengen. Rabbi Jossi zei tegen hem: Als dat zo is, zijn er vele opstandingen; maar alle opstandingen zullen in die tijd zijn; en wat in de visioen is gezegd (Daniël 10:1): “En de zaak is waar, en de strijd is groot.”",
+          "notes": [],
+          "uncertainties": [
+            "De getalsymboliek (210, 214) en de overgang van “Er zij licht” naar “R.Z.” zijn in het Aramees beknopt; de vertaling houdt de bronformulering aan."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קמ א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En er kwam honger in het land, behalve de eerste honger die in de dagen van Abraham was” — Rabbi Abahu opende en zei (Hooglied 1:12): “Terwijl de koning aan zijn tafel is, geeft mijn nardus zijn geur”, zoals wij hebben geleerd: vier tijdperken en vier onderscheiden perioden, waardoor de rechtvaardigen in de toekomst zullen gaan. Het ene: in die tijd zal de wijsheid in de wereld toenemen, en zij zullen een begrip bereiken dat zij in deze wereld niet bereikten, zoals wij hebben geleerd. Rabbi Pinchas zei: het begrip van de rechtvaardigen in de toekomst is groter dan dat van de dienende engelen, zoals geschreven staat (Jesaja 11:9): “Zoals water de zee bedekt.” De tweede: zij zullen zich bezighouden (de tekst ontbreekt hier) …",
+          "notes": [],
+          "uncertainties": [
+            "De bron heeft hier een lacune; het vervolg van de opsomming ontbreekt in dit folio."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "מדרש הנעלם דף קמ א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "140b",
+      "title": "I 140b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…hij.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "En kom en zie: op het moment dat de Heilige, gezegend zij Hij, zich verheugt over de ziel van de mens, om (andere lezing: om haar te verlichten) haar te verlichten, slaat Hij het lichaam, opdat de ziel heerst; want zolang de ziel bij het lichaam is, kan de ziel niet heersen; maar wanneer het lichaam verbroken wordt (andere lezing: gebroken), heerst de ziel. “De rechtvaardige wordt beproefd”: wat is “de rechtvaardige wordt beproefd”? Zoals gezegd is (Jesaja 28:17): “Een beproefde steen”, zo ook: de rechtvaardige wordt beproefd. Hij wordt versterkt als deze beproefde steen, die de kostbare hoeksteen is; zo ook: de rechtvaardige wordt beproefd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En de goddeloze en die geweld liefheeft, zijn ziel haat hem” (Psalm 11:5). Wat is “zijn ziel haat hem”? Het is niet zo dat het de Heilige, gezegend zij Hij, zou zijn wiens ziel die goddeloze haat; maar die graad waaraan alle zielen hangen, haat de ziel van die goddeloze, die haar niet begeert, niet in deze wereld en niet in de komende wereld; en daarom is geschreven: “De goddeloze en die geweld liefheeft, zijn ziel haat hem”, zeker. Een andere uitleg: “zijn ziel haat hem”, zoals gezegd is (Amos 6:8): “De Heer HEER heeft bij zijn ziel gezworen.” Daarom: “De rechtvaardige wordt beproefd.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: toen de Heilige, gezegend zij Hij, de mens schiep, gebood Hij hem het goede te doen en gaf hem wijsheid; hij steeg in zijn trappen omhoog, maar toen hij naar beneden afdaalde, zag hij de begeerte van de boze drift en hechtte zich eraan, en hij keek (andere lezing: keek) naar de hoge heerlijkheid van zijn Heer. Eerst kwam Noach, van wie geschreven staat (Genesis 6:9): “Noach was een rechtvaardig, volmaakt man”; daarna daalde hij af naar beneden en zag een sterke wijn die niet één dag bezonk, en hij dronk ervan, werd dronken en ontbloot, zoals geschreven staat (Genesis 9:21): “En hij dronk van de wijn, werd dronken en ontblootte zich in zijn tent.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Abraham kwam, hij steeg op in wijsheid en keek naar de heerlijkheid van zijn Heer. Daarna: “En er kwam honger in het land, en Abram trok af naar Egypte om daar te verblijven, want de honger was zwaar in het land.” Daarna, wat staat er? “En Abram trok op uit Egypte, hij en zijn vrouw en alles wat hem toebehoorde, en Lot met hem, naar het zuiden”; en hij steeg op naar de eerste trede die hij van het begin af had, en hij kwam in Salem en ging in vrede weg. Isaak kwam: wat staat er? “En er kwam honger in het land, behalve de eerste honger, enzovoort”; en Isaak ging en steeg vandaar op, en daarna naar Salem; en alle rechtvaardigen, allen beproefde hen de Heilige, gezegend zij Hij, opdat hun hoofd verheven zou worden in deze wereld en in de komende wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“En de mannen van die plaats vroegen naar zijn vrouw, en hij zei: Zij is mijn zuster” — zoals Abraham zei, omdat de Sjechina bij hem was en bij zijn vrouw; en om de Sjechina zei hij het, zoals geschreven staat (Spreuken 7:4): “Zeg tegen de wijsheid: Gij zijt mijn zuster”; en daarom was hij sterk en zei: Zij is mijn zuster. Ook Abraham en Isaak schenen zo te moeten zeggen, zeker vanwege het vers dat geschreven staat (Hooglied 5:2): “Mijn zuster, mijn vriendin, mijn duif, mijn volmaakte”; en daarom schenen zij zeker te zeggen: Zij is mijn zuster. En daarom waren de rechtvaardigen sterk in hun geloof in de Heilige, gezegend zij Hij.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En het geschiedde, toen hij daar lang had gewoond, enzovoort” — Isaak speelde met Rivka, zijn vrouw. Dat is precies de Sjechina, die bij Rivka was. Zoals bij de afgod geschreven staat (Exodus 32:6): “En zij stonden op om te spelen”, zo ook: “speelde met” — dat is de Sjechina die bij Rivka was. Een andere uitleg: Zou het zijn dat Isaak overdag op zijn bed lag? Immers, wij hebben geleerd: heilige Israëlieten liggen overdag niet op hun bed; en Isaak, die heilig was, zou overdag op zijn bed liggen? Maar zeker, Abimelek was wijs, en hij keek naar zijn sterrenkunde, die een venster is. Hier staat “door het venster”, en daar staat (Richteren 5:28): “Door het venster keek zij uit en jammerde de moeder van Sisera.” Wat daar de sterrenkunde betreft, zo ook hier: de sterrenkunde. En hij zag dat het niet was zoals Isaak zei, maar zeker, hij speelde met haar, en zij was zijn vrouw; toen riep Abimelek Isaak en zei enzovoort.",
+          "notes": [],
+          "uncertainties": [
+            "De bron gebruikt hier het werkwoord voor “spelen/lachen”, dat ook op intieme omgang kan slaan; de vertaling kiest voor “speelde”."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Jossi zei: Het was terecht dat Abimelek met Isaak deed zoals hij met Abraham deed, behalve dat de Heilige, gezegend zij Hij, hem eerder had terechtgewezen. Kom en zie: er staat geschreven (Genesis 20:11): “Ik dacht: er is zeker geen vreze van God op deze plaats.” Rabbi Abba zei: daarom zei hij: zij is mijn zuster, om zich aan de Sjechina te hechten, zoals geschreven staat: “Zeg tegen de wijsheid: Gij zijt mijn zuster.” Wat is de reden? Omdat er tussen hen geen geloof was. Als er geloof tussen hen was gevonden, zou het niet nodig zijn geweest; maar omdat er tussen hen geen geloof was, zei hij dit; en daarom zei hij: “want ik dacht: er is zeker geen vreze van God op deze plaats.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמ ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "141a",
+      "title": "I 141a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“Er is geen vreze van God”: dit is het geloof.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Elazar zei: omdat de Sjechina niet buiten het heilige land woont. Daarom: “Er is geen vreze van God op deze plaats”, want dat is niet zijn plaats, en daar woonde zij niet; en Isaak werd daarin sterk in het geloof, omdat hij zag dat de Sjechina in zijn vrouw woonde.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En Abimelek gebood het hele volk: Wie deze man en zijn vrouw aanraakt, zal zeker gedood worden.” Kom en zie hoezeer de Heilige, gezegend zij Hij, de goddelozen verdraagt, vanwege de goedheid die zij aan de eerste aartsvaders bewezen; want daarom heersten de Israëlieten niet over hen, totdat de laatste oordelen kwamen. Het was goed van Abimelek dat hij goedheid deed aan Isaak, die zei: “Zie, mijn land ligt voor u; woon waar het in uw ogen goed is.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Jehoeda zei: wee over de goddelozen, want hun goedheid is niet volkomen. Kom en zie: Efron zei eerst (Genesis 23:11): “Heer, luister naar mij: het veld geef ik u, en de spelonk die daarin is, geef ik u,” enzovoort; en daarna zei hij: “Het land is vierhonderd sikkel zilver,” enzovoort; en er staat: “Abraham woog Efron het zilver,” enzovoort, — van schenking tot koopman. Zo ook staat hier eerst: “Zie, mijn land ligt voor u”, en daarna zei hij tegen hem: “Ga weg van ons, want gij zijt veel sterker geworden dan wij.” Rabbi Elazar zei tegen hem: Dat is de goedheid die hij met hem deed: Abimelek nam niets van zichzelf, en hij zond hem weg met al zijn bezittingen; en daarna ging hij achter hem aan om een verbond met hem te sluiten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Elazar zei: Goed deed Isaak, want omdat hij het geheim van de wijsheid kende, zette hij zich in en groef een bron van water, om zich naar behoren in het geloof te versterken. Zo deed Abraham zich ook in en groef een bron van water, en (zo ook Isaak); Jakob vond hem gereed en zat erop; en allen gingen achter hem aan en zetten zich in, om zich in het volkomen geloof naar behoren te versterken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "En nu hebben de Israëlieten zich versterkt met de geheimen van de geboden van de Tora: zodat elke dag een mens zich versterkt met de tzitzit, want die is een gebod, en de mens hult zich erin; zo ook met de tefillin die op zijn hoofd en op zijn arm liggen, want dat is het hoogste geheim zoals het hoort, omdat de Heilige, gezegend zij Hij, zich bevindt bij de mens die zich met de tefillin tooit en zich met de tzitzit hult; en dit alles is het geheim van het volkomen geloof. Daarom: wie zich hierin niet hult en zich niet tooit om zich elke dag met de tefillin te versterken, — het lijkt alsof het geloof niet bij hem woont, en de vreze van zijn Heer hem verlaat, en zijn gebed is geen gebed zoals het hoort. Daarom versterkten de aartsvaders zich binnen het hoogste geloof, omdat de hoge bron, het geheim van het volkomen geloof, daarin woonde.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En de HEER zal u gestadig leiden en rust geven” — Rabbi Chijja opende en zei (Jesaja 58:11): “En de HEER zal u gestadig leiden en u verzadigen in dorre plaatsen; hij zal uw beenderen versterken,” enzovoort. Dit vers is uitgelegd en besproken, maar in dit vers versterkten de heren van het geloof zich, die hen verzekeren van de komende wereld. “En de HEER zal u gestadig leiden”: in deze wereld en in de komende wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“En de HEER zal u leiden”, en waarom “gestadig”? Maar dit is het gestadige: dat van tussen de avonden, dat onder de arm van Isaak staat; en dat is het deel in de komende wereld. Waar leiden wij dat af? Van David (Psalm 23:3): “Hij leidt mij op paden van gerechtigheid om zijns naams wil”; “en verzadigt in dorre plaatsen uw ziel”: dit is de spiegel van de rivier, waarin alle zielen zich verlustigen en verheugen om erin te kijken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Dit vers is niet begin en eind van hetzelfde: als de ziel van de rechtvaardige (opstijgt naar boven; andere lezing: zich verheugt in deze verrukking daarboven), wat is dan “en uw beenderen zal hij versterken”? Dit is uitgelegd: dit is de opstanding der doden, wanneer de Heilige, gezegend zij Hij, de doden zal doen herleven en zal bereiden dat de mens zelf weer wordt zoals in het begin, in een volmaakt lichaam; en de ziel zal toenemen in licht in de spiegel van de rivier, om met het lichaam te stralen, tot een volkomen bestaan zoals het hoort. Daarom staat geschreven (Jesaja 58:11): “En gij zult zijn als een besproeide tuin.” Wat is “als een besproeide tuin”? Waarvan de hoge wateren nooit ophouden, tot in eeuwigheid en eeuwigheden; en deze tuin (het lichaam) wordt daarvan voortdurend bevochtigd en gedrenkt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "141b",
+      "title": "I 141b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“Als een bron van water”: dat is de rivier die uit Eden ontspringt en stroomt, en wier wateren nooit ophouden tot in eeuwigheid. Kom en zie: een bron van water die voortvloeit: dit is het hoge geheim binnen het geheim van het geloof; de bron die een uitgang van water heeft, en de put die door die uitgang van water gevuld wordt; en die twee trappen zijn één, mannelijk en vrouwelijk samen, zoals het hoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie: die uitgang van water en die put zijn één, en alles wordt put genoemd; want die bron die binnenkomt en nooit ophoudt, vult de put; en wie deze put beschouwt, beschouwt het hoge geheim van het geloof. Dit is het teken van de aartsvaders die zich inspanden om de put van water te graven binnen het hoge geheim; en er is geen scheiding tussen bron en put: alles is één.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En hij noemde haar Rechobot”: dit duidt aan dat zijn zonen bestemd zijn om hem te dienen en de put naar behoren te verzorgen, in het geheim van de offers en de brandoffers, zoals bij (Genesis 2:15): “En hij plaatste hem in de hof van Eden om die te bewerken en te bewaren”; dit zijn de offers en de brandoffers. Daarom zullen zijn bronnen zich naar alle kanten verspreiden, zoals geschreven staat (Spreuken 5:16): “Laat uw bronnen zich naar buiten verspreiden, in de straten stromen van water.” Daarom: “en hij noemde haar Rechobot”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Sjimon opende en zei (Spreuken 1:20): “De wijsheid roept buiten, op de straten laat zij haar stem horen.” Dit vers is het hoogste geheim. Wat is “wijsheid”? Dit is de hoge wijsheid en de lagere wijsheid, die met de hoge verenigd is en daarin woont. “Buiten roept zij”: kom en zie: de hoge wijsheid is het verborgene van alle verborgenheden; zij wordt niet gekend en is niet openbaar, zoals gezegd is (Job 28:13): “De mens kent haar waarde niet,” enzovoort. Wanneer zij zich uitbreidt om te stralen, straalt zij in het geheim van de komende wereld, en de komende wereld wordt uit haar geschapen; zoals wij hebben geleerd: de komende wereld is geschapen met de letter jod; en deze wijsheid is daar verborgen, en zij zijn één. Op het moment dat alles in het geheim van de komende wereld wordt gevestigd en gevormd, zoals wij zeiden, is er vreugde om te stralen, en alles is in het verborgene, zodat het nooit eeuwig gehoord wordt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Verder wil zij zich uitbreiden, en er komt uit deze plaats vuur en water en wind, zoals gezegd, en er ontstaat een stem die naar buiten gaat en gehoord wordt, zoals gezegd. Dan is het vanaf daar en verder “buiten”; want binnen, in het verborgene, is het wat nooit eeuwig gehoord wordt. Nu het geheim gehoord wordt, wordt het “buiten” genoemd. Vanaf hier moet de mens zijn werk verbeteren en een woord om te vragen hebben.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“In de straten”: wie zijn de straten? Dat is het firmament waarin alle sterren stralen, en het is de bron van water die nooit ophoudt; zoals gezegd is (Genesis 2:10): “En een rivier ontsprong uit Eden om de hof te bevloeien”; en dat zijn de straten, en daar “verheft zij haar stem”, de hoge en de lage, en alles is één. Daarom zei Salomo (Spreuken 24:27): “Bereid uw werk buiten en maak het gereed op het veld voor u,” enzovoort. “Bereid buiten”, zoals gezegd: “buiten roept zij”, want vanaf hier wordt het gemaakt en gereed gemaakt, en er is een woord om te vragen, zoals geschreven staat (Deuteronomium 4:32): “Want vraag toch naar de vroegere dagen…” en van het ene einde van de hemel tot het andere. “Maak het gereed op het veld voor u”: dit is het veld dat de HEER gezegend heeft. En wanneer de mens het geheim van de wijsheid kent en zich daarin bekwaamt, wat staat er daarna? “En bouw uw huis”: dit is de ziel van de mens in zijn lichaam, die zich bekwaamt en een volmaakt man wordt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Daarom noemde hij, toen Isaak groef en de put in vrede maakte, die vrede (of: om volmaakt te zijn) Rechobot, en alles naar behoren. Gezegend zijn de rechtvaardigen wier daden voor de Heilige, gezegend zij Hij, het bestaan van de wereld in stand houden, zoals geschreven staat (Spreuken 2:21): “Want de oprechten zullen het land bewonen, en de volkomenen daarin blijven”; zij zullen het land doen wonen; en dat hebben wij uitgelegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“En het geschiedde, toen Isaak oud werd” — Rabbi Sjimon zei: er staat geschreven (Genesis 1:5): “En God noemde het licht dag, en de duisternis noemde Hij nacht.” Dit vers hebben wij uitgelegd en besproken. Maar kom en zie: alle werken van de Heilige, gezegend zij Hij, zijn allemaal woorden van de waarheid, en alles is in het hoogste geheim; en alle woorden van de Tora zijn allemaal woorden van het geloof, en de hoge geheimen zoals het hoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Kom en zie: Isaak had niet de verdienste van Abraham, dat zijn ogen niet dof werden en niet verflauwden; maar het hoge geheim is hier het geheim van het geloof, zoals gezegd; zoals geschreven staat: “En God noemde het licht dag”: dit is Abraham, die het licht van de dag is; en zijn licht gaat stralend voort en wordt sterker in de orde…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמא ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "142a",
+      "title": "I 142a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…van de dag. En daarom staat: “En Abraham was oud, van gevorderde dagen” (Genesis 24:1), in die stralende lichten die schijnen; en hij was oud (andere lezing: en stralend). Toen ging hij en straalde, zoals geschreven staat (Spreuken 4:18): “Het pad van de rechtvaardigen is als het stralende licht, dat voortgaat en toeneemt tot de volle dag”; en daarom: “En God noemde het licht dag.” En “de duisternis noemde Hij nacht”: dit is Isaak, die duisternis is; en hij gaat om de nacht in zich te ontvangen. Daarom, toen hij oud werd, wat staat er? “En het geschiedde, toen Isaak oud werd, en zijn ogen werden donker om te zien”: zo is het zeker: hij wilde verduisterd worden en zich in de duisternis hechten aan zijn trede, zoals het hoort.",
+          "notes": [],
+          "uncertainties": [
+            "De bron geeft hier een andere lezing die niet eenduidig te vertalen is; de vertaling volgt de hoofdlezing."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Zijn zoon, Rabbi Elazar, kwam en kuste zijn handen. Hij zei tegen hem: Goed. Abraham straalde vanuit zijn trede; Isaak werd duister vanuit zijn trede. Jakob, waarom? Omdat geschreven staat (Genesis 48:10): “En de ogen van Israël waren zwaar van de ouderdom.” Hij zei tegen hem: Zo is het zeker: “zwaar” staat geschreven en niet “verflauwd”; en “van ouderdom” staat geschreven, niet “van zijn ouderdom”; maar “van ouderdom”: vanaf die zijde van de ouderdom van Isaak werden zij zwaar, hij kon niet goed zien; maar hij verflauwde niet. Isaak verflauwde zeker helemaal en werd duister, want toen hechtte de nacht zich aan hem, en zo bleef hij bestaan: “en voor de nacht noemde Hij het nacht.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En hij riep Esau, zijn oudste zoon”: die is omvat vanuit de zijde van het harde oordeel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“En hij zei: Zie, ik ben oud geworden, ik weet niet de dag van mijn dood” (Genesis 27:2). Rabbi Elazar opende en zei (Psalm 84:6): “Welzalig de mens wiens sterkte in u is,” enzovoort. Gelukkig is de mens die zich in de Heilige, gezegend zij Hij, versterkt en zijn kracht daarin legt, zoals Chananja, Misjaël en Azarja, die zich versterkten en zeiden (Daniël 3:17): “Indien ons God, die wij dienen, ons kan redden uit de brandende vurige oven, en uit uw hand, o koning, zal Hij ons redden.” Kom en zie: als Hij hen niet had gered en niet had volgehouden, zou de naam van de Heilige, gezegend zij Hij, in de ogen van allen niet geheiligd zijn, zoals zij zeiden. Maar toen zij wisten dat zij niet naar behoren hadden gesproken, keerden zij terug en zeiden: “En indien niet, zij u bekend, koning, enzovoort”: hetzij Hij redt, hetzij Hij niet redt, zij u bekend, koning, enzovoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En wij hebben geleerd dat Ezechiël hun het woord bekendmaakte, en zij hoorden het en namen het van hem aan: dat de Heilige, gezegend zij Hij, niet aan hen gehouden was, opdat zij loon zouden ontvangen; en toen keerden zij terug en zeiden: “En indien niet, zij u bekend, koning, enzovoort.” Maar een mens moet niet sterk worden door te zeggen: de Heilige, gezegend zij Hij, zal mij redden, of Hij doet mij zo en zo; hij moet zijn kracht in de Heilige, gezegend zij Hij, leggen, die hem zal bijstaan wanneer hij zich inspant met de geboden van de Tora en op de weg van de waarheid wandelt. Want wanneer een mens in verootmoediging komt, zal Hij hem zeker bijstaan, en daardoor zal hij zich in Hem versterken, die hem zal bijstaan, en hij zal zijn kracht niet in een ander leggen. Daarom: “Welzalig de mens wiens sterkte in u is.” “Paden in hun hart”: dat hij zijn hart naar behoren maakt, zonder andere overpeinzing, maar als dit pad dat zich schikt om overal waar nodig over te steken; zo ook.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמב א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Een andere uitleg: “Welzalig de mens wiens sterkte in u is”: sterkte, zoals gezegd is (Psalm 29:11): “De HEER geeft sterkte aan zijn volk.” Want het is nodig dat de mens zich bezighoudt met de Tora ter wille van de naam van de Heilige, gezegend zij Hij; want wie zich met de Tora bezighoudt en zich niet inspant om het ter wille van Hem te doen, het is beter voor hem dat hij niet geschapen was. “Paden in hun hart”: wat zijn “paden in hun hart”? Zoals geschreven staat (Psalm 68:5): “Baant de weg voor Hem die door de woestijnen trekt; zijn naam is de HEER”: dat is de Tora waarmee hij zich bezighoudt, om de Heilige, gezegend zij Hij, te verheffen en Hem een deel in de wereld te geven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמב א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Kom en zie: alle daden van Jakob waren ter wille van de naam van de Heilige, gezegend zij Hij; en daarom was de Heilige, gezegend zij Hij, altijd met hem, zodat de Sjechina hem nooit verliet. Want op het moment dat Isaak zijn zoon Esau riep, was Jakob er niet, en de Sjechina maakte het bekend aan Rivka, en Rivka maakte het bekend aan Jakob.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמב א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Jossi zei: Kom en zie: indien God verhoede dat Esau op dat moment gezegend was, zou Jakob nooit heersen; maar het was van de wil van de Heilige, gezegend zij Hij, en alles kwam op zijn plaats zoals het hoort. Kom en zie: er staat geschreven: “En Rivka had Jakob lief”, en dat is al gezegd: “En daarom zond zij, ten behoeve van hem”: “Zie, ik heb uw vader horen spreken tegen Esau, uw broer, zeggende…” “En nu, mijn zoon, luister naar mijn stem,” enzovoort. Op dat moment was het de vooravond van Pesach, en de boze drift wilde ontbranden en de maan, het geheim, laten heersen…",
+          "notes": [],
+          "uncertainties": [
+            "Het folio breekt hier af midden in de zin; het vervolg staat niet in dit folio."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261499,
+            "revision": 616110,
+            "section": "דף קמב א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    }
+  ]
+}
