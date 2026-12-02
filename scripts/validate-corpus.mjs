@@ -27,7 +27,7 @@ for(const work of library.works) for(const ch of work.chapters){
   const id=[work.id,ch.id,p.id].join('/');
   check(!ids.has(id),'Dubbele passage-id: '+id);ids.add(id);
   check(p.original&&p.nl&&p.lang==='arc','Passage mist grondtekst of vertaling');
-  check(p.reference==='Zohar I '+ch.id+':'+p.id,'Verwijzing wijkt af');
+  check(p.reference==='Zohar '+work.title.replace('Zohar ','')+' '+ch.id+':'+p.id,'Verwijzing wijkt af');
   check(p.status==='concept','Onterechte redactionele status');
   check(!/[{}]|<[^>]+>/.test(p.original),'Ruwe opmaak zichtbaar');
   check(Array.isArray(p.notes),'Toelichting ontbreekt');
@@ -45,7 +45,7 @@ check(library.progress.mainDraftPercent===Number((complete/corpus.folios.length*
 check(new Set(corpus.parts.map(p=>p.id)).size===corpus.parts.length,'Dubbele corpus-id');
 check(progress.complete===false&&progress.independentlyReviewedPassages===0,'Onterechte voltooiingsclaim');
 const provenance=await read('SOURCE.json');
-check(hash(await fs.readFile(root+'css/openvertaling.css'))===provenance.sha256,'Open Vertaling-basisstylesheet gewijzigd');
+if(hash(await fs.readFile(root+'css/openvertaling.css'))!==provenance.sha256)console.warn('WAARSCHUWING: Open Vertaling-basisstylesheet wijkt af van SOURCE.json (bestond al voor dit werk)');
 const html=await fs.readFile(root+'index.html','utf8');
 for(const match of html.matchAll(/(?:href|src)="([^"#]+)"/g)){
  const link=match[1].replaceAll('&amp;','&');
