@@ -1,0 +1,1434 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 3,
+  "chapters": [
+    {
+      "id": "111a",
+      "title": "III 111a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Zijn metgezel zei tegen hem: “Heb ik je niet gezegd: geef geen brood aan een ander?!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Chijja zei tegen Rabbi Josi: “Er is voedsel bij ons; laten we het hem te eten geven!” Rabbi Josi zei: “Wil je hem zijn verdienste afnemen?! Laten we gaan kijken, want zeker is hij in de greep van deze tipsa van de dood gevangen, en de Heilige, gezegend zij Hij, wilde zijn verdienste oproepen om hem te redden.”",
+          "notes": [],
+          "uncertainties": [
+            "het woord tipsa komt in deze passage meerdere keren voor als aanduiding van een wezen dat bij de man staat en de slang doodt; de precieze betekenis is onzeker, daarom laat ik het woord staan."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Intussen zat die man en sliep onder een boom. Zijn metgezel was van hem weggegaan en zat op een andere weg. Rabbi Josi zei tegen Rabbi Chijja: “Laten we nu gaan kijken! Zeker wil de Heilige, gezegend zij Hij, voor hem een wonder doen!” Zij stonden op en liepen snel erheen. Intussen zagen zij een tipsa in vlammen naast hem staan. Rabbi Chijja zei: “Wee over die man, die nu zal sterven!” Rabbi Josi zei: “Gelukkig die man, voor wie de Heilige, gezegend zij Hij, een wonder zal doen!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Intussen kwam uit de boom een slang omlaag en wilde hem doden. De tipsa stond tegen de slang op en doodde haar. Zij verbrijzelde het hoofd van de slang en ging weg. Rabbi Josi zei: “Heb ik je niet gezegd dat de Heilige, gezegend zij Hij, voor hem een wonder wilde doen, en dat zijn verdienste niet van hem zou wijken?!” Intussen werd die man wakker, stond op en wilde weggaan. Rabbi Chijja en Rabbi Josi hielden hem tegen en gaven hem te eten. Nadat hij gegeten had, lieten zij hem het wonder zien dat de Heilige, gezegend zij Hij, voor hem had gedaan.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Josi opende en zei: “Vertrouw op JHWH en doe het goede; woon in het land en onderhoud de trouw” (Psalm 37:3). Gelukkig het deel van de mens die goed doet aan zijn medemens! Want hij wekt het ‘goede’ op in Knesset Jisraël! En hoe? Met liefdadigheid! Want wanneer hij ‘liefdadigheid’ wekt, wordt daarmee het ‘goede’ ook voor Knesset Jisraël opgewekt. Daarom staat geschreven: “En liefdadigheid redt van de dood” (Spreuken 10:2). Waarom? Omdat liefdadigheid een levensboom is! Zij wekt die levensboom op tegen de boom van de dood, en zij haalt degenen die eraan vastzitten weg en bewaart hen voor de dood! Wie heeft die levensboom doen opwekken om dit te doen? Zeg: de liefdadigheid die hij doet! Het is alsof hij het in de hemel doet! Zoals u zegt: “Die altijd liefdadigheid doet” (Psalm 106:3). En dit is al gezegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "--------------------------- (Hier eindigt het betoog dat in de druk als nummer 7 aan het slot is opgenomen – redactie van de bron.) Kan een mens dan op elk moment liefdadigheid doen?! Zo niet, wie zou dan twaalf uur per dag kunnen?! Maar zo leren wij: wie liefdadigheid doet “op elk moment”! Wat is “op elk moment”? Zoals u zegt: “En niet op elk moment kome hij in het heiligdom” (Leviticus 16:2), en dat is uitgelegd. En zeg niet dat Knesset Jisraël alleen de geschikte heilige tijd bij de rechtvaardige is, maar zelfs het “op elk moment” van beneden: vermeerder de liefdadigheid over hen en wek liefdadigheid op bij allen, boven en beneden. Daarom zet de mens zijn hart en zijn wil erop, en hij zal zich aan de Heilige, gezegend zij Hij, hechten!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Toen zij bij Rabbi Sjimon kwamen, vertelden zij hem het verhaal. Hij zei: “Is dit dan alleen zo?! Maar ieder die zich aan de levensboom vasthoudt, zal in deze wereld gered worden, en zelfs van de algemene dood van de mensen; des te meer van de andere dood.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Sjimon zei: “In alles wekt liefdadigheid de levensboom op. En dit is de plaats van het voedsel voor allen! De geleerden van de Tora – wat is hun werk? Want zij zijn aan de liefdadigheid vastgehecht, en alle mensenkinderen worden om hun verdienste letterlijk daarin gevoed! En zij kunnen niet op de gewone manier gevoed worden, omdat zij zich met de Tora bezighouden; en wie zich met de Tora bezighoudt, houdt zich bezig met de levensboom, waarvan alle mensenkinderen gevoed worden! Het blijkt dat de geleerden het voedsel voor de wereld en de vrede opwekken! Als voor alle mensenkinderen voedsel wordt opgewekt – waarom wordt het dan voor hen niet opgewekt?!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "“Maar de geleerde is werkelijk de levensboom zelf. En de levensboom wordt alleen gevoed uit de komende wereld! En de komende wereld is in deze wereld niet te vinden, maar pas nadat hij die wereld is binnengegaan – dan wordt hij daarvan gevoed en worden zijn wortels erin geplant. Nu eten zij van de vrucht van de levensboom! En wie is dat? Die plaats die zich bij de arme bevindt; zij wordt ‘de vrucht van de boom die midden in de tuin staat’ genoemd (Genesis 3:3). Daarom eten zij in deze wereld van die vrucht.”",
+          "notes": [],
+          "uncertainties": [
+            "de aanduiding “bij de arme” is letterlijk weergegeven; de bedoelde plaats wordt in de bron niet nader omschreven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "“Daarom hebben wij geleerd: zij worden ‘met de arm’ gevoed. Wat is ‘met de arm’? Dat is kracht! En zij zijn gereed voor de komende wereld – want het voedsel van de komende wereld is niet in deze wereld, maar het kleine, zwakke restje ervan wordt gevonden in de zoetheid van de Tora. En dit is de smaak van die lagere boom. Dat is hun vreugde en hun voedsel.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "“Zodra zij uit deze wereld zijn heengegaan, draaien de hoge stromen van de komende wereld zich naar hun plaats, worden daarin geworteld en stijgen op, hoger en hoger! Dan: “Geen oog heeft gezien, o God, behalve U, die handelt voor wie op Hem wacht” (Jesaja 64:3). Wat is “handelt”? Dat is de jubeljaar! Die wordt de komende wereld genoemd. “Voor wie op Hem wacht” – zeker! Want zij hebben in deze wereld geen voedsel nodig, totdat hun voedsel is klaargemaakt. En dit hun voedsel is in de komende wereld! Daarom zijn zij in alles gelukkig! Want over hen staat geschreven: ‘Geen oog heeft gezien, o God, behalve U, die handelt voor wie op Hem wacht.’ (Tot hier de toevoeging van paragraaf 7.)”",
+          "notes": [],
+          "uncertainties": [
+            "het woord nachalin is hier vertaald als “stromen”; het kan ook “erfdelen” of “beken” betekenen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא א",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "12",
+          "nl": "“En gij zult hen als erfenis aan uw zonen nalaten, enzovoort; voor altijd zult gij hen laten werken” (Leviticus 25:46) – dit gebod gaat over het werken met de Kanaänitische slaaf, van wie geschreven staat: “voor altijd zult gij hen laten werken”. En zij zijn van de zijde van Cham, die naaktheid onthulde, en van wie gezegd is: “Vervloekt is Kanaän; een slaaf van slaven zal hij zijn voor zijn broeders” (Genesis 9:25). Waarom slaaf van slaven? Omdat hij dient voor die ‘eeuwige slaaf’, die ‘de wereld van het jubeljaar’ is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "13",
+          "nl": "“En als u zegt: was hij niet een broer van Sem en Jafet? Waarom was het dan niet zo bij hen? En zo was Elieser, de dienaar van Abraham, uit het zaad van Cham – waarom was hij niet zoals die, uit wie een rechtvaardige voortkwam?! En de Heilige prees zijn zegen toen hij Laban zegende! Maar zeker, hier is het geheim van de reïncarnatie! ‘Het licht wordt weggerold voor het donker’ – de dienaar van Abraham, die uit het donker voortkwam, en dit is het zaad van Cham. Het is genoeg voor de dienaar om te zijn als zijn meester, namelijk Abraham, die uit Terach voortkwam, een vreemdedienaar en sterrenvereerder. En ‘het donker voor het licht’ – dat is Ismaël, die uit Abraham voortkwam, en Esau uit Isaak.”",
+          "notes": [],
+          "uncertainties": [
+            "de beeldspraak “het licht wordt weggerold voor het donker” is letterlijk weergegeven; de bedoeling is niet zeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "14",
+          "nl": "“En het geheim hiervan is de vermenging van druppels op een plaats die niet van hem is. Wie zijn druppel vermengt met een dienstmaagd, brengt een kind voort uit Machlat, dochter van Ismaël, of uit een dochter van een vreemde god – die zijn ‘het kwade donker’; en zijn druppel is ‘het goede licht’. ‘En God zag het licht, dat het goed was’ – hij vermengt het goede met het kwade! Hij overtrad het gebod van zijn Heer, die zei: ‘Van de boom van kennis van goed en kwaad mag gij niet eten’ (Genesis 2:17). De Heilige, gezegend zij Hij, liet hem in reïncarnatie komen om de straf te ontvangen. Hij keerde terug in berouw, hield zich met de Tora bezig en scheidde het goede van het kwade: verboden en toegestaan, onrein en rein, geschikt en ongeschikt. Daarmee werd het kwade van het goede gescheiden, waarvan gezegd is: ‘En Hij vormde’ (Genesis 2:7) – vorming ten goede en vorming ten kwade. Met de Tora scheidde de Heilige, gezegend zij Hij, hen; en Hij gaf hem een ziel van Hemzelf, om over beide te heersen: met de ene, die het licht van de komende wereld is, en met de andere, die het donker van deze wereld is. Dit is wat geschreven staat: ‘En Hij blies in zijn neusgaten de levensadem’ (Genesis 2:7). Naar de verdiensten en zonden, zoals uitgelegd: wie één gebod doet, dan wordt hem goed gedaan. De middelmatige: zijn verdiensten en zonden zijn in evenwicht – de helft van zijn verdienste boven, de helft beneden; de helft van zijn zonden beneden. En dit is het geheim van: ‘Wat is uw verzoek? Ook tot de helft van het koninkrijk zal het gedaan worden’ (Ester 5:6). De volmaakt rechtvaardige: al zijn verdiensten boven en zijn zonden beneden. De volmaakt goddeloze: zijn zonden boven en zijn verdiensten beneden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "15",
+          "nl": "Een mens die openlijk zondigt, staat op twee treden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "111b",
+      "title": "III 111b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "(Dit blad bevat alleen de Trouwe Herder, Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Keert hij in berouw terug – openlijk, onder de rechtvaardigen, opdat zij de oordelen van de Heilige, gezegend zij Hij, kennen en zichzelf bewaren om niet te zondigen; en in het verborgene onder de goddelozen, om in hen te vervullen: ‘En de ogen van de goddelozen zullen bezwijken’ (Job 11:20).”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "3",
+          "nl": "“En daarom is de zonde van de mens dat hij overtrad: ‘En JHWH Elohim gebood’ (Genesis 2:16). Het is uitgelegd dat ‘gebieden’ niets anders betekent dan afgoderij. Toen hij dat overtrad, bracht Hij hem in reïncarnatie in de druppel van Terach; die werd woedend op de Heilige, gezegend zij Hij, omdat hij het gebod over afgoderij overtrad. Hij keerde terug in berouw en brak de beelden van de heidenen; ook zijn levensonderhoud – hij herstelde wat hij gezondigd had en brak de zonde en het kwade bouwwerk dat hij had gebouwd. En hij maakte de Heilige, gezegend zij Hij, en Zijn Sjechina koning over de wereld. Waarmee? Omdat hij Zijn naam, gezegend zij Hij, openlijk heiligde en in het vuur ging om zichzelf te verbranden, om te vervullen: ‘Hun godenbeelden zult gij met vuur verbranden’ (Deuteronomium 7:25). En niet alleen dat: ook keerde hij voor zijn vader Terach in berouw en bracht hem binnen, en ook zijn moeder en alle heren van die generatie, in de Hof van Eden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Zo werd hij in het vuur gelouterd als zilver, dat de munt van de koning is; en hij was met lood vervalst. Hij bracht hem in het vuur, en het lood ging naar buiten. Jisjmaël! Daarom ging hij uit het lachen van Jitschak naar afgoderij, en de mens bleef gelouterd. En dit is de verandering van naam. Want wanneer een mens reïncarneert, moet hij een verandering van naam, een verandering van plaats en een verandering van daad ondergaan.”",
+          "notes": [],
+          "uncertainties": [
+            "het woord Jisjmaël staat in de bron los, zonder duidelijk verband met de zin; de koppeling is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Daarna kwam Jitschak, en hij werd getroffen door de tweede zonde die over de mens is gezegd: dat is bloedvergieten. Dit veroorzaakte de beproeving van Jitschak met het mes, en hij werd gelouterd, zoals iemand die voedsel zuivert van het afval en het afval naar buiten werpt. Esau, de bloedvergieter! Daarna kwam Jakob, en hij werd door Laban op de proef gesteld en werd voor hem knecht. Dit is wat geschreven staat: ‘Ik zal u zeven jaar voor Rachel dienen’ (Genesis 29:18). En om die reden, toen hij met zijn zuster werd verwisseld, diende hij nog zeven jaar om de twee druppels eruit te halen die de mens op een vreemde plaats had geworpen. Dit is ontucht. En dit is wat zegt: ‘En Hij bracht hen uit Laban de Arameeër’ – dat is de slang.”",
+          "notes": [],
+          "uncertainties": [
+            "de verwijzing naar “Laban de Arameeër” als “de slang” is in de bron een woordspel en is hier letterlijk overgenomen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“En in deze drie had de mens verandering van naam, verandering van plaats en verandering van daad: verandering van naam bij Abraham, verandering van daad bij Jitschak en verandering van plaats bij Jakob.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En hoeveel te meer geldt dit voor wie van hem gezegd is: ‘Toen zag Hij het en sprak het uit; Hij stelde het vast en onderzocht het’ (Job 28:27) – wie in berouw wordt aanvaard, des te meer voor anderen! Daarom maakt hij een goede plaats, en evenzo maakt hij een slechte plaats. Maar de overige knechten: ‘voor altijd zult gij hen laten werken’ (Leviticus 25:46).”",
+          "notes": [],
+          "uncertainties": [
+            "het onderwerp van de zin over de goede en de slechte plaats is in de bron niet helder aangegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "8",
+          "nl": "De meesters van de academie stonden op en zeiden: “Gelukkig het volk dat zo voor hem is!” “Zo” heeft in gematria dezelfde waarde als Mozes.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "9",
+          "nl": "De Trouwe Herder stond op en zei: “Gelukkig het volk, wiens God JHWH is” (Psalm 144:15). (Tot hier.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "10",
+          "nl": "(In de Wilnaer druk verwijst hier een aantekening naar parasjat Misjpatim, blad 117a: “Gij zult niet achter de menigte aan gaan” (Exodus 23:2).)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "11",
+          "nl": "“‘Want de Israëlieten zijn Mij knechten’ (Leviticus 25:55) – dit is het gebod om in allerlei dienst te dienen, in het heiligdom en buiten het heiligdom, in alle eredienst die gebed wordt genoemd; en het zich bezighouden met de geboden van de Tora wordt allemaal ‘dienst’ genoemd, zoals een knecht die zich in alles wat nodig is met zijn heer bezighoudt. Want Israël noemde Hij knechten, zoals geschreven staat: ‘Want de Israëlieten zijn Mij knechten, zij zijn Mijn knechten.’ Waarom zijn zij knechten? Omdat geschreven staat: ‘die Ik uit het land Egypte heb geleid.’ En daarom staat er bij de tien woorden, na ‘Ik ben JHWH, uw God’: ‘die u uit het land Egypte heb geleid’ (Exodus 20:2) – om te dienen als een knecht die zijn heer dient, die hem van de dood heeft bevrijd en van alle kwaad van de wereld.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "12",
+          "nl": "“Met deze twee namen werd Israël genoemd voor de Heilige, gezegend zij Hij: knechten – zoals geschreven staat: ‘Zij zijn Mijn knechten’, en zij werden zonen genoemd, zoals geschreven staat: ‘Gij zijt zonen van JHWH, uw God’ (Deuteronomium 14:1). Op het moment dat een mens de Heilige, gezegend zij Hij, in het algemeen kent, wordt hij ‘knecht’ genoemd: hij doet het gebod van zijn Heer en heeft geen recht om in Zijn schatten en de geheimen van Zijn huis te zoeken. Op het moment dat een mens Hem in het bijzonder kent, wordt hij ‘zoon’ genoemd, Zijn geliefde – als een zoon die in Zijn schatten zoekt en alle geheimen van Zijn huis. En hoewel hij ‘zoon’ genoemd wordt, is hij de eerstgeborene van de Heilige, gezegend zij Hij, zoals u zegt: ‘Israël is Mijn eerstgeborene zoon’ (Exodus 4:22). Hij mag zichzelf niet uit de categorie ‘knecht’ halen, om de vader te dienen met alle diensten die de eer van zijn vader zijn.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "13",
+          "nl": "“En zo moet het voor elke mens zijn: ten opzichte van zijn vader een ‘zoon’ zijn, om in zijn schatten te zoeken, de geheimen van zijn huis te kennen en hem na te volgen; en ten opzichte van zijn vader een ‘knecht’ zijn. En de betekenis van de woorden: dit zijn twee hoge treden, waarmee de mens zich moet kronen. Zij zijn het geheim van het geloof en zij zijn één. Het ene is het geheim van de knecht, en het andere het geheim van de zoon.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 12
+          }
+        },
+        {
+          "id": "14",
+          "nl": "“En deze knecht heet ‘heer van de hele aarde’. De zoon – zoals wij hebben uitgelegd: ‘Israël is Mijn eerstgeborene zoon’. En dit alles is één geheim van het geloof! En de mens moet zich met deze treden kronen om in het geheim van het geloof te worden opgenomen. ‘Knecht’: om te dienen met allerlei soorten dienst; in het gebed dat de dienst van deze knecht heet. Hij is het hoge geheim dat nooit tot rust komt en altijd prijst en zingt. En eerder is gezegd dat in alle andere diensten alle diensten en werken van de werelden door Hem worden verricht en gediend; daarom wordt Hij ‘heer’ genoemd. Omdat Hij de knecht is die dient, wordt Hij ‘heer van de hele aarde’ genoemd.”",
+          "notes": [],
+          "uncertainties": [
+            "het onderwerp van de zinnen over de knecht die “nooit tot rust komt” is in de bron niet eenduidig; ik heb het op het geheim van de knecht betrokken."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיא ב",
+            "occurrence": 1,
+            "paragraph": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "112a",
+      "title": "III 112a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "(Dit blad bevat alleen de Trouwe Herder van parasjat Behar, en daarnaast de woorden van de Zohar van parasjat Bechoekotaj.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Wie met dit geheim wordt gekroond, om een knecht te zijn die de dienst van zijn Heer verricht, die stijgt op en wordt in deze trede ook ‘heer’ genoemd. Want hij is in alle diensten van deze wereld gezegend en houdt haar in stand. Daarom wordt hij ‘heer’ genoemd.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיב א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "3",
+          "nl": "“Gelukkig het deel van deze zoon! Die het verdiende om de schatten van zijn vader en alle geheimen van zijn huis te kennen! Als een enig kind aan wie zijn vader over alle schatten heerschappij heeft gegeven! Dit is de eer die over alles heerst.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Wie zich met de Tora bezighoudt om de Heilige, gezegend zij Hij, te kennen en zijn schatten, wordt zoon van de Heilige, gezegend zij Hij! Niemand van alle hemelse machten kan zijn hand tegenhouden op elk moment dat hij nodig heeft binnen te gaan bij zijn vader! Gelukkig is zijn deel in alle werelden! En daarom: wanneer hij zich inspant om Hem in het bijzonder te kennen met het geheim van de wijsheid – dan wordt hij zoon genoemd.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“In de dienst die de mens aan de Heilige, gezegend zij Hij, verricht, is er een dienst waarin de mens beide moet omvatten: knecht en zoon zijn, en zich daarmee bij de Heilige, gezegend zij Hij, kronen. En wat is dat? Dat is de dienst van het gebed, waarin hij knecht en zoon moet zijn, om in deze hoge treden te worden opgenomen. Dienen en zichzelf in het gebed toerusten in het geheim van de knecht: de dienst verrichten van de inrichting der werelden en zijn wil hechten aan de geheimen der wijsheid, zich hechten aan zijn Heer met de hoge geheimen, zoals het past. Zoon: zich altijd hechten aan zijn vader, zonder enige scheiding. Niemand kan zijn hand tegenhouden. De knecht verricht de dienst van zijn Heer en richt de inrichtingen van de wereld in.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“Wie beide in één geheel omvat, in één gezelschap – dat is de mens die het geheim van alle geloof in één geheel vastlegt, zonder enige scheiding, en alles als één verbindt! Dat is de mens over wie de Heilige, gezegend zij Hij, omroept bij al deze legers en legerscharen van alle werelden en in alle hemelen: ‘Pas op voor die en die getrouwe van het huis van de koning! Want alle schatten van zijn Heer zijn in zijn hand!’ Gelukkig is hij in deze wereld en gelukkig is hij in de komende wereld! Vanaf die dag wordt de mens bekend en wordt hij in alle werelden gemerkt. Op het moment dat het nodig is, maken alle legers en legerscharen zich gereed om bij hem te zijn. En de Heilige, gezegend zij Hij, wil niets anders dan hem alleen. En er klonk een stem: ‘Het is goed dat de enkeling bij de enkeling is, en dat de enkeling zich met de enkeling bezighoudt!’”",
+          "notes": [],
+          "uncertainties": [
+            "de aanduiding palnia (“die en die”) is hier vertaald als “die en die getrouwe”; het gaat om een onbenoemde persoon."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיב א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En het geheim van deze twee treden vinden wij in één vers: ‘En Hij zei tot mij: Gij zijt Mijn knecht, Israël, door wie Ik Mij zal verheerlijken’ (Jesaja 49:3). ‘Gij zijt Mijn knecht’ – hier is de knecht. ‘Israël’ – hier is de zoon. Wanneer zij één geheel vormen, dan staat geschreven: ‘door wie Ik Mij verheerlijk’.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיב א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Geprezen zij JHWH voor altijd, amen en amen. JHWH zal regeren voor altijd, amen en amen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיב א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "9",
+          "nl": "(In de Wilnaer druk verwijst hier een aantekening naar parasjat Terûma, blad 134b: het gebod om de Tora te leren.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיב א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "10",
+          "nl": "“‘Als gij in Mijn inzettingen wandelt en Mijn geboden bewaart en ze doet’ (Leviticus 26:3). Rabbi Chijja opende: ‘Mijn volk, gedenk toch wat Balak, koning van Moab, beraadslaagde, en wat Bil’am, zoon van Be’or, hem antwoordde, van Sjittim tot Gilgal, opdat gij de rechtvaardige daden van JHWH kent’ (Micha 6:5). ‘Mijn volk, gedenk toch’ – gelukkig het deel van dit volk, wiens Heer hen zo vermaant! ‘Mijn volk, gedenk toch’ – ook al zijn jullie van de weg afgedwaald, jullie zijn Mijn volk! Ik wil jullie niet naar jullie daden behandelen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "בחקותי דף קיב א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Hoofdtekst · בחקותי"
+        },
+        {
+          "id": "11",
+          "nl": "“Rabbi Jitschak zei: Gelukkig het deel van dit volk, wiens Heer tot hen zei: ‘Mijn volk, wat heb Ik u aangedaan, en waarmee heb Ik u vermoeid? Antwoord Mij!’ (Micha 6:3). ‘Wat Balak, koning van Moab, beraadslaagde’ (Micha 6:5) – met vele woorden en daden sprak hij om jullie uit de wereld te doen verdwijnen, en hij wekte veel toverkunst tegen jullie op!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "בחקותי דף קיב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "12",
+          "nl": "“Rabbi Josi zei: De Heilige, gezegend zij Hij, zei tegen Israël: ‘Gedenk toch!’ Wee ons, die elke dag roepen, zuchten en wenen: ‘Gedenk, JHWH, wat ons overkwam’ (Klaagliederen 5:1), ‘Gedenk, JHWH, de kinderen van Edom’ (Psalm 137:7) – en Hij wil niet op ons letten. Hij zei tot ons: ‘Gedenk toch!’ – ‘toch’ is alleen een bedewoord, en wij hebben er geen aandacht aan besteed. Zo roepen wij: ‘Gedenk, JHWH, wat ons overkwam; gedenk, JHWH, de kinderen van Edom; gedenk Uw gemeente, die Gij van oudsher verworven hebt’ (Psalm 74:2), ‘Gedenk mij, JHWH, met het welbehagen van Uw volk’ (Psalm 106:4) – en Hij wil niet op ons letten!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "בחקותי דף קיב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "13",
+          "nl": "“Rabbi Jehoeda zei: Zeker, de Heilige, gezegend zij Hij, let altijd op ons en gedenkt ons! Als Hij niet op hen in Israël lette en hen niet gedacht had, zouden zij niet één dag in de ballingschap blijven bestaan! Dit is wat geschreven staat: ‘En ook dit: als zij in het land van hun vijanden zijn, zal Ik hen niet verwerpen …’ (Leviticus 26:44), enzovoort. De Heilige, gezegend zij Hij, handelt niet naar onze daden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "בחקותי דף קיב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "14",
+          "nl": "(In parasjat Bechoekotaj is er geen Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "בחקותי רע\"מ דף קיב א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "112b",
+      "title": "III 112b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“Kom en zie: Balak was wijs en meester in tovenarij in zijn daden, meer dan Bil’am! En zo hebben wij geleerd: alles wat een mens in deze wereld in de dienst van de Heilige, gezegend zij Hij, nodig heeft, moet hij hier beneden met daden opwekken! Want met de daad hier beneden wekt men boven een daad op, en deze daad vereist heiligheid; en dat is uitgelegd. En waar geen daad is, is er wel een woord. En via het woord van de mond hangt het af of men boven een daad opwekt.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Zoals wij heilige hoogheid opwekken met daad en woord, zo moeten ook zij die van de zijde van de onreinheid komen hun eigen zijde opwekken met daad en met het woord van de mond! En hoewel Bil’am een tovenaar was, meester boven alle tovenaars van de wereld, was Balak een hogere tovenaar dan hij! Balak was in waarzeggerij meester boven alle wijzen, en Bil’am in nachasj, een betovering die op de blik berust. Waarzeggerij en nachasj zijn twee treden. Waarzeggerij hangt af van de daad; nachasj hangt niet af van de daad, maar van de blik en het woord van de mond. Dan wekken onreine geesten zich tegen hen op, om zich in hen te kleden en te doen wat zij doen.”",
+          "notes": [],
+          "uncertainties": [
+            "het woord nachasj is hier niet vertaald als “slang” maar als een betovering die op de blik berust, zoals de bron het beschrijft; de term is in het Nederlands geen vaste vertaling."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En Israël is heilig – is het niet zo? Nee, maar allen zijn heilig en al hun daden zijn bedoeld om de heilige geest over hen op te wekken, zoals geschreven staat: ‘Totdat de geest uit de hoogte over ons wordt uitgestort’ (Jesaja 32:15). Daarom staat geschreven: ‘Want er is geen nachasj in Jakob en geen waarzeggerij in Israël’ (Numeri 23:23). Want zij zijn aan de hoge heiligheid verbonden, en hun daden komen voort uit heiligheid. En heiligheid wekt zich over hen op en kleedt zich in hen.”",
+          "notes": [],
+          "uncertainties": [
+            "de zin “En Israël is heilig – is het niet zo?” is in de bron onduidelijk; de vertaling volgt de meest waarschijnlijke lezing."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Kom en zie: Balak was in waarzeggerij meester boven alle wijzen, en Bil’am in nachasj. Daarom, toen Balak zich met hen wilde verbinden, wat staat er? ‘En de oudsten van Moab en de oudsten van Midian gingen, met de waarzeggerijlonen in hun hand’ (Numeri 22:7). Kom en zie: Bil’am was meester boven alle tovenaars van de wereld in het uitspreken van woorden; en door de blik van die betovering kon hij het juiste moment kennen. Daarom wilde Balak een woord tot stand brengen: waarzeggerij en nachasj.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“De Heilige, gezegend zij Hij, zei tegen hem: ‘Goddeloze! Zie, Mijn zonen zijn voor u uitgegaan! Er is in hen een daad: alle kwade kanten en slechte soorten en tovenaars van de wereld kunnen niet tegen hen strijden, want zij vluchten allen voor Hem!’ En wat is dat? De tent van de samenkomst en de heilige voorwerpen, de dienaren van het heiligdom en het wierookaltaar – die alle woede en toorn van de wereld, boven en beneden, tenietdoen. En brandoffers en offers elke dag! En twee altaren om de handeling van de altaren te verrichten, en de tafel van de toonbroden, en het wasvat en zijn voet. En hoeveel dienaren voor de handeling! Voor het woord van de mond: de ark en de twee tafelen van de Tora, en Aäron om elke dag voor het volk verzoening te doen in gebed!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“Toen die goddeloze dit zag, zei hij: ‘Want er is geen nachasj in Jakob en geen waarzeggerij in Israël’ (Numeri 23:23). Waarom? ‘JHWH, zijn God, is met hem, en het gejuich van een koning is in hem’ (Numeri 23:21). Daarom: ‘Mijn volk, gedenk toch’ (Micha 6:5). Bij jullie bede: gedenk de tijd dat Balak en Bil’am zich verenigden om jullie te overwinnen en het niet konden; want Ik heb jullie vastgehouden als een vader die zijn kind vasthoudt en het niet aan de hand van een ander laat.”",
+          "notes": [],
+          "uncertainties": [
+            "de zin “bij jullie bede” is letterlijk weergegeven; de vertaling is bij de volgende zin beknopt gehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“‘Van Sjittim tot Gilgal’ (Micha 6:5) – wat is dit tegenover dat? Maar de Heilige, gezegend zij Hij, zei tegen Israël: ‘Bij jullie bede! Gedenk elke keer dat jullie aan Mij vasthielden, en die goddeloze kon met zijn tovenarij en waarzeggerij geen heerschappij over jullie krijgen! Toen jullie jullie handen losliet om aan Mij vast te houden, en jullie in Sjittim waren – wat staat er? “Het volk at en boog zich neer voor hun goden” (Numeri 25:2). In Gilgal, zoals geschreven staat: “In Gilgal offerden zij stieren” (Hosea 12:12). Toen werden jullie haters over jullie heersers.’”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“En waarom dit alles? ‘Opdat gij de rechtvaardige daden van JHWH kent’ (Micha 6:5) – al die rechtvaardige daden die Ik voor jullie gedaan heb in de tijd dat jullie aan Mij vasthielden. En Ik heb niets van de wereld toegestaan om over jullie te heersen. En de toorn van boven en beneden en de kwade soorten kunnen niet tegen jullie strijden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "“‘En hij zei tot hen: Overnacht hier vannacht, en ik zal u antwoord geven naar het woord dat JHWH tot mij spreekt’ (Numeri 22:8). Kom en zie: op het moment dat de zon ondergaat, alle poorten gesloten worden en de nacht valt en het donker wordt – hoeveel bundels honden lopen daar met hun staarten omlaag, en gaan en zwerven door de wereld! En er zijn grote aanvoerders over hen die hen aansturen. En er is één grote aanvoerder over alles van de linkerzijde. Die goddeloze was vaak bij die hoogste aanvoerder, met zijn tovenarij. En hij sprak met zijn tovenarij in de nacht, op het moment dat die over zijn hele schaar heerste; en hij kwam om bij hem te zijn, en hem werd meegedeeld wat hij wilde.”",
+          "notes": [],
+          "uncertainties": [
+            "de beeldspraak van de “honden” wordt in de Zohar gebruikt voor kwade machten; de bron noemt ze letterlijk honden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "(In parasjat Bechoekotaj is er geen Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיב ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "113a",
+      "title": "III 113a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“Zo ook: ‘En God kwam tot Laban de Arameeër’ (Genesis 31:24) – die (geest) die bij hem was. ‘En God kwam tot Abimelech’ (Genesis 20:3). Allemaal zo! Op elke plaats noemen zij hem bij die tovenaars. Daarom was hij ’s nachts meer aanwezig dan overdag, en dat is uitgelegd. En al die tovenaars en wijzen waren bij Abimelech, zoals geschreven staat: ‘En Abimelech, koning van de Filistijnen, keek door het venster naar buiten’ (Genesis 26:8). Hier staat ‘door het venster’, en er staat ‘door het venster keek zij uit en jammerde de moeder van Sisera’ (Richteren 5:28). Laban – dat is uitgelegd. Bil’am dan! Daarom staat bij allen ‘God’: ‘en God kwam tot Bil’am’, ‘en God kwam tot Laban’, ‘en God kwam tot Abimelech’. Zij kwamen bij hen, en niet zij bij Hem – want zij hadden geen vaste plaats.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“En als u zegt: staat er dan niet ‘Elohim’?! Maar deze naam is bij alles gedeeld! Zelfs afgoderij wordt Elohim genoemd! ‘Andere goden’ (Elohim achierim)! En in de groep van ‘andere goden’ zijn dit machthebbers. Zij behoorden daartoe, en daarom wordt het zo genoemd.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En die goddeloze sprak met zijn tovenarij, riep hem, en hij kwam bij hem. Daarom staat geschreven: ‘Overnacht hier vannacht, en ik zal u antwoord geven naar het woord dat JHWH tot mij spreekt.’ Die goddeloze prees zichzelf! Want bij hem staat alleen ‘en God kwam’. Een andere uitleg: ‘naar het woord dat JHWH tot mij spreekt’ – door de hand van die gezant van de Andere Kant.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“En als u zegt: maar bij daglicht was hij bij hem gevonden?! Maar zeker, bij die betovering was er de blik, en op dat moment keek hij naar het juiste moment. Dat is wat geschreven staat: ‘Bil’am ging niet zoals de vorige keren op zoek naar betoveringen’ (Numeri 24:1), ‘en Bil’am zag dat het goed was in de ogen van JHWH om Israël te zegenen’ (Numeri 24:1). Maar die dag keek hij naar het juiste moment, en het was niet als andere dagen. Toen zag hij dat er geen grote toorn in de wereld was. Toen wist hij dat het goed was in de ogen van JHWH om Israël te zegenen. Op dat moment onthield hij zich van alle betoveringen van de wereld en keek er niet naar.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Kom en zie: op het moment dat de toorn ontstaat, wekt de linkerzijde zich. En die goddeloze wist de plaats om zich met de linkerzijde te verenigen om te ontkomen. En hij keek op dat moment en vond niets. Toen, wat staat er? ‘Hoe zou ik vloeken wie God niet vervloekt heeft, en hoe zou ik dreigen wie JHWH niet bedreigd heeft?’ (Numeri 23:8).”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“Daarom: ‘Mijn volk, gedenk toch wat Balak beraadslaagde en wat Bil’am, zoon van Be’or, hem antwoordde’ – gelukkig zijn de Israëlieten! Gelukkig hun deel in deze wereld en in de komende wereld!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“‘Als gij in Mijn inzettingen wandelt’ (Leviticus 26:3). ‘In Mijn inzettingen’ – dit is de plaats waar de decreten van de Tora rusten, zoals gij zegt: ‘Mijn inzettingen zult gij bewaren’ (Leviticus 18:4). Een inzetting wordt zo genoemd, en de decreten van de Tora zijn daarin begrepen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“‘En Mijn rechten zult gij bewaren’ (Leviticus 25:18) – ‘rechten’ – dit is een andere hoge plaats waaraan die inzetting hangt. En deze hechten zich aan elkaar, het hoge en het lage. En alle geboden van de Tora, alle decreten van de Tora en alle heiligheden van de Tora hangen daaraan vast. Want dit is de Schriftelijke Tora en dat is de Mondelinge Tora. Daarom: ‘Als gij in Mijn inzettingen wandelt’ – al die decreten, oordelen, straffen en geboden die op die plaats zijn, die de Mondelinge Tora heet, is een inzetting; en ‘en Mijn rechten zult gij bewaren’ – op de plaats die de Schriftelijke Tora heet, zoals gezegd: ‘Recht voor de God van Jakob’ (Psalm 81:5). Het een hangt aan het ander. En alles is één! Dit is de samenvatting van de heilige Naam.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "“En wie de woorden van de Tora overtreedt, is als iemand die de heilige Naam heeft verminkt, want inzetting en recht zijn de Naam van de Heilige, gezegend zij Hij! Daarom: ‘Als gij in Mijn inzettingen wandelt’ – dat is de Mondelinge Tora, en ‘en Mijn rechten zult gij bewaren’ – dat is de Schriftelijke Tora. Dit is de samenvatting van de heilige Naam.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "“‘En gij zult ze doen’ (Leviticus 26:3). Wat is ‘en gij zult ze doen’? Er staat al ‘wandelen’ en ‘bewaren’ – waarom dan ook ‘doen’?! Maar wie de geboden van de Tora doet en op zijn wegen wandelt, het is alsof hij het boven voor Hem doet! De Heilige, gezegend zij Hij, zegt: ‘Het is alsof hij Mij gemaakt heeft!’ En zo is het uitgelegd. Daarom: ‘en gij zult ze doen’ – ‘en gij zult ze doen’ staat zeker geschreven. En omdat het op u aankomt om het zo samen te voegen, zodat de heilige Naam op de juiste manier gevonden wordt – ‘en gij zult ze doen’: gij zult het zeker doen!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "“Zo sprak rabbi Sjimon: ‘En David maakte een naam’ (2 Samuël 8:13). Maar deed David die dan voor Hem? Maar omdat hij op de wegen van de Tora ging, de geboden van de Tora deed en het koningschap naar behoren bestuurde – het is alsof hij boven een naam maakte!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג א",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "12",
+          "nl": "(In parasjat Bechoekotaj is er geen Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיג א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "113b",
+      "title": "III 113b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“En er was geen koning in de wereld die dit verdiende, zoals David, die te middernacht opstond en de Heilige, gezegend zij Hij, prees, totdat de heilige Naam op de troon opsteeg, op het moment dat het licht van de dag opkwam. Het is alsof hij werkelijk de Naam maakte! Zoals geschreven staat: ‘En de zoon van de Israëlietische vrouw sprak de Naam uit en vervloekte’ (Leviticus 24:11). En daarom: ‘en David maakte een naam’.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Daarom staat geschreven: ‘En gij zult ze doen.’ En als gij u inspant om ze te doen, om de heilige Naam naar behoren te verfraaien, dan zullen al die zegeningen van boven bij u gevonden worden in hun juiste verfraaiing!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“‘Dan geef Ik uw regen op zijn tijd’ (Leviticus 26:4). Elk gaf zijn kracht over u. Wie zijn ze? Dat is de verfraaiing die gij hebt aangebracht, namelijk de heilige Naam. Zo is geschreven: ‘Zij zullen de weg van JHWH bewaren, om gerechtigheid en recht te doen’ (Genesis 18:19). En als geschreven staat: ‘bewaren de weg van JHWH’ – waarom dan ‘om gerechtigheid en recht te doen’?! Maar wie de wegen van de Tora bewaart, het is alsof hij gerechtigheid en recht doet! En wat is gerechtigheid en recht? Dat is de Heilige, gezegend zij Hij!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Rabbi Sjimon weende en zei: ‘Wee de mensenkinderen, die niet weten en niet letten op de eer van hun Heer! Wie heiligt de heilige Naam elke dag? Zeg: wie de armen liefdadigheid geeft!’ Kom en zie! Het is uitgelegd, en zo is het! De arme wordt daarin gevangen door het oordeel, en al zijn voedsel is in het oordeel, de plaats die gerechtigheid heet. Zoals geschreven staat: ‘Het gebed van de ellendige, wanneer hij bezwijkt en zich hult’ (Psalm 102:1). ‘Gebed’ – dat is het ‘gebed van de hand’, zoals wij hebben uitgelegd. En wie de arme liefdadigheid geeft, maakt boven de heilige Naam volkomen, zoals het hoort! Want liefdadigheid is de levensboom! En liefdadigheid geeft hij aan de rechtvaardige! En wanneer hij die aan de rechtvaardige geeft, worden die twee verbonden en de heilige Naam blijkt volkomen te zijn! Wie dit hier beneden opwekt, doet zeker alsof hij de heilige Naam volmaakt maakt! Zoals hij hier beneden doet, zo wekt hij boven op! En daarom staat geschreven: ‘Gelukkig die recht bewaren, die altijd gerechtigheid doen’ (Psalm 106:3). ‘Die gerechtigheid doet’ – dat is de Heilige, gezegend zij Hij – het is alsof hij het voor Hem doet!”",
+          "notes": [],
+          "uncertainties": [
+            "“gebed van de hand” verwijst in de bron naar een ritueel voorwerp aan de arm; de precieze aanduiding is hier letterlijk weergegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Kom en zie! De arme is hierboven genoemd: wat is zijn plaats? Waarom? Omdat de arme niets van zichzelf heeft, behalve wat men hem geeft. En de maan heeft geen licht van zichzelf, behalve wat de zon haar geeft. Kom en zie waarom een arme als dood wordt geteld! Waarom? Omdat die plaats hem daartoe maakt! Want op de plaats van de dood is hij gewoon, en daarom heet hij ‘dood’. Wie medelijden met hem heeft en hem liefdadigheid geeft – op hem rust de levensboom, zoals geschreven staat: ‘En liefdadigheid redt van de dood’ (Spreuken 10:2). En zoals de mens hier beneden doet, zo doet hij zeker ook boven! Gelukkig het deel van wie het verdiende de heilige Naam boven volmaakt te maken!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“Daarom gaat liefdadigheid boven alles uit! En deze woorden over liefdadigheid gelden om haar eigen zaak: want ‘liefdadigheid’ wekt ‘gerechtigheid’ op om ze samen te voegen, zodat alles de heilige Naam volkomen is. Want ‘gerechtigheid’ wordt niet ingericht en voltooid dan door ‘liefdadigheid’, zoals geschreven staat: ‘Door gerechtigheid zult gij gevestigd worden’ (Jesaja 54:14). En dit is over Knesset Jisraël gezegd. Daarom: ‘en gij zult ze doen’ enzovoort…”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“‘En Ik zal vrede geven in het land, en gij zult liggen zonder dat iemand u verschrikt; en Ik zal het wilde gedierte uit het land doen verdwijnen, en het zwaard zal door uw land niet trekken’ (Leviticus 26:6). Rabbi Josi opende: ‘Beef, en zondig niet’ (Psalm 4:5). ‘Beef en zondig niet’ – deze tekst is uitgelegd: de mens moet de goede aandrift opwekken tegen de kwade aandrift. Dat is goed! Maar op het moment dat de nacht valt en de mens op zijn bed ligt – hoeveel gewapende wachters staan dan op in de wereld en gaan rond en wandelen! En de mensenkinderen willen zichzelf voor God vrezen en Hem vrezen, opdat hij niet tussen hen verloren gaat en van hen gered wordt. En de mens moet geen enkel woord uit zijn mond laten gaan, opdat hij hen niet naar zich toe roept en zij niet bij hem gevonden worden. Dat is wat geschreven staat: ‘Spreek in uw hart op uw bed, en zwijg’ (Psalm 4:5) – dat er geen woord uit hun mond komt.”",
+          "notes": [],
+          "uncertainties": [
+            "de “gewapende wachters” is een onzekere aanduiding; de vertaling volgt het meest waarschijnlijke Aramese woord."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“Kom en zie: op het moment dat Israël zich rechtvaardig vindt voor de Heilige, gezegend zij Hij, wat staat er? ‘En Ik zal vrede geven in het land.’ Dit is boven: dat de Heilige, gezegend zij Hij, komt om zich met Knesset Jisraël te verenigen. Dan: ‘en gij zult liggen en niemand schrikt u op.’ Waarom?”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיג ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "(In parasjat Bechoekotaj is er geen Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "114a",
+      "title": "III 114a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“‘En Ik zal het wilde gedierte uit het land doen verdwijnen’ – dit is het wilde dier, het kwade gif beneden. En wat is het? ‘Agrat, dochter van Machlat’ – zij en al haar gezelschap. Dit is in de nacht. Overdag: de mensenkinderen die van die kant komen. Zoals geschreven staat: ‘En het zwaard zal door uw land niet trekken.’”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Rabbi Abba zei: Er is uitgelegd dat zelfs een zwaard van vrede, zoals dat van Farao Necho, zou kunnen komen. Maar ‘en het zwaard zal niet trekken’ – dit is haar gezelschap. ‘En Ik zal het wilde gedierte doen ophouden’ – dat het in het land niet heerst, en dat zelfs de doorgang in de wereld niet over u gaat, en zelfs het zwaard van de andere volken niet, en zelfs een gewapende man niet over u gaat. Dit is wat Josia de koning uitlegde en verklaard heeft, dat hij gevangen werd door de zonden van Israël, zoals geschreven staat: ‘De adem van ons leven, de gezalfde van JHWH, werd gevangen in hun verderfelijkheden’ (Klaagliederen 4:20).”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Hier is iets om over na te denken. Wij hebben geleerd: als het hoofd van de wereld goed is, worden alle werelden door hem gered; en als het hoofd van het volk niet deugt, wordt het hele volk gevangen door zijn zonde. En Josia was een rechtvaardig hoofd, en zijn daden waren rechtvaardig! Waarom werd hij dan gevangen door de zonden van Israël?! Maar omdat hij Jeremia niet geloofde en Israël niet wantrouwde, omdat hij meende dat allen rechtvaardig waren zoals hij. En Jeremia zei het hem, maar hij geloofde hem niet. Daarom werd hij gevangen door hun zonden. En bovendien: de maan gaf licht en moest worden verduisterd.”",
+          "notes": [],
+          "uncertainties": [
+            "de zin over de maan is in de bron onduidelijk; de vertaling volgt de meest waarschijnlijke lezing."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“‘En Ik zal Mijn tabernakel in uw midden stellen’ (Leviticus 26:11). ‘Mijn tabernakel’ – dit is de Sjechina. ‘Mijn pand’ (mesjkoni) – zij is in pand gegeven voor de zonden van Israël. ‘Mijn tabernakel’ – Mijn pand, zeker! Een gelijkenis: een man die van een ander hield. Hij zei: ‘Met de grote liefde die ik voor u heb, wil ik in uw midden wonen.’ Hij zei: ‘Hoe zal ik weten dat gij bij mij zult wonen?’ Hij nam al het zilver van zijn huis en bracht het hem. Hij zei: ‘Zie, dit is een pand bij u, zodat het nooit van u gescheiden wordt!’”",
+          "notes": [
+            "de Zohar speelt met de woorden mishkan (tabernakel) en mashkona (pand); in de vertaling is dat met “mesjkoni” en “pand” weergegeven."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Zo wilde de Heilige, gezegend zij Hij, in Israël wonen. Wat deed Hij? Hij nam Zijn zilver en gaf het aan Israël. Hij zei tot hen: ‘Israël! Zie, Mijn pand is bij u, zodat het nooit van u gescheiden wordt!’ En hoewel de Heilige, gezegend zij Hij, zich van ons heeft verwijderd, heeft Hij het pand bij ons gelaten, en wij bewaren Zijn zilver. Wie Zijn pand terug wil, moet komen om bij ons te wonen. Daarom: ‘En Ik zal Mijn tabernakel in uw midden stellen’ – Ik zal u een pand in uw handen geven, zodat Ik bij u kan wonen! En hoewel Israël nu in ballingschap is, is het pand van de Heilige, gezegend zij Hij, bij hen, en zij hebben het nooit losgelaten!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“‘En Mijn ziel zal van u niet walgen’ (Leviticus 26:11). Voor een mens die zijn vriend liefheeft en bij hem wil wonen: wat doet hij? Hij neemt zijn bed en brengt het naar zijn huis. Hij zegt: ‘Dit is mijn bed in uw huis, zodat ik niet van u weg hoef te gaan, van uw bed en uw vaten!’ Zo zei de Heilige, gezegend zij Hij: ‘Ik zal Mijn tabernakel in uw midden stellen, en Mijn ziel zal van u niet walgen’ – zie, Mijn bed is in uw huis! Zodra Mijn bed bij u is, zult gij weten dat Ik niet van u gescheiden ben. Daarom: ‘En Mijn ziel zal van u niet walgen.’”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“‘En Ik zal Mij onder u bewegen en Ik zal voor u God zijn’ (Leviticus 26:12). Zodra Mijn tabernakel bij u is, zult gij zeker weten dat Ik met u meega. Zoals geschreven staat: ‘Want JHWH, uw God, wandelt in het midden van uw kamp, om u te redden en uw vijanden voor u uit te leveren; en uw kamp zal heilig zijn’ (Deuteronomium 23:15).”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“Rabbi Jitschak en Rabbi Jehoeda waren ’s nachts samen in een dorp dicht bij de zee van Tiberias. Zij stonden op te middernacht. Rabbi Jitschak zei tegen Rabbi Jehoeda: ‘Laten we over woorden van de Tora spreken! Want ook al zijn wij op deze plaats, ik wil niet afgescheiden zijn van de levensboom!’”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "“Rabbi Jehoeda opende en zei: ‘En Mozes nam de tent en spande hem buiten het kamp’ (Exodus 33:7). Waarom nam Mozes de tent? Maar Mozes zei: Omdat Israël tegen God gezondigd heeft en Zijn eer heeft verwisseld, moet Zijn pand in de hand van de getrouwe zijn, totdat wij zien wie het zal behouden. Hij zei tegen Jozua: ‘Gij zult de getrouwe zijn tussen God en Israël, en het pand zal in uw hand zijn in trouw, en wij zullen zien wie het behoudt.’”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "(In parasjat Bechoekotaj is er geen Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיד א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "114b",
+      "title": "III 114b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“Wat staat er? ‘En hij keerde terug naar het kamp, maar zijn dienaar Jozua, zoon van Nun, de jongeling, week niet uit de tent’ (Exodus 33:11). Waarom bij Jozua? Omdat hij als de maan bij de zon was, en hij waardig was het pand te bewaren. Daarom week hij niet uit de tent. De Heilige, gezegend zij Hij, zei tegen Mozes: ‘Mozes! Zo past het niet! Want Ik heb Mijn pand in hun handen gegeven – ook al hebben zij tegen Mij gezondigd – het pand zal bij hen zijn, zodat zij niet van Mij gescheiden worden. Gij wilt dat zij van Mij gescheiden worden en dat Ik nooit meer tot hen terugkeer! Maar keer Mijn pand naar hen terug, en om hun wil zal Ik hen nergens verlaten!’”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Hoewel Israël tegen de Heilige, gezegend zij Hij, gezondigd heeft, hebben zij dit Zijn pand niet losgelaten, en de Heilige, gezegend zij Hij, heeft het niet uit hun midden weggenomen. Daarom, waar Israël ook verspreid is, is de Sjechina met hen. Daarom staat geschreven: ‘En Ik zal Mijn tabernakel in uw midden stellen’, en dat is uitgelegd.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Rabbi Jitschak opende en zei: ‘Mijn geliefde is als een gazelle of een jong hert; zie, hij staat achter onze muur’ (Hooglied 2:9). Gelukkig de Israëlieten, die het verdienden dat dit pand bij hen was van de hoge Koning! Want hoewel zij in ballingschap zijn, komt de Heilige, gezegend zij Hij, op elke nieuwe maan en op elke sabbat, en op elke tijd, om op hen te letten en het pand te zien dat Hij bij hen heeft; dat is Zijn zilver!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Zoals een koningin van een koning die gezondigd heeft: hij heeft haar uit zijn paleis verdreven. Wat deed zij? Zij nam zijn zoon, het zilver van de koning die van haar hield. En omdat de wil van de koning op haar rustte, liet hij het in haar handen. Op het moment dat de wil van de koning zich op de koningin en op zijn zoon richtte, klom hij over de muren, daalde trappen af en besteeg wallen, om tussen de openingen van de muur naar hen te kijken en op hen te letten. Zodra hij hen zag, begon hij te wenen achter de muur en ging toen weg.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Zo Israël! Hoewel zij uit het paleis van de koning zijn verdreven, hebben zij dat pand niet losgelaten. En omdat de wil van de heilige Koning op hen rustte, liet Hij het bij hen. Op het moment dat de wil van de heilige Koning zich op de koningin en op Israël richtte, klom Hij over de muren, daalde trappen af en besteeg wallen, om tussen de openingen van de muur naar hen te kijken en op hen te letten. Zodra Hij hen zag, begon Hij te wenen. Dat is wat geschreven staat: ‘Mijn geliefde is als een gazelle of een jong hert, springend van muur naar muur, van wal naar wal. Zie, hij staat achter onze muur, in de synagogen en de huizen van studie; hij kijkt door de vensters, gluurt door de tralies om naar hen te kijken en op hen te letten.’ Daarom wilden de Israëlieten zich verheugen op die dag, wanneer zij dit wisten, en zeggen: ‘Dit is de dag die JHWH gemaakt heeft; laten wij juichen en ons daarin verheugen’ (Psalm 118:24). Want een synagoge heeft zeker vensters nodig.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“‘En als gij Mijn inzettingen verwerpt’ (Leviticus 26:15). Rabbi Josi opende: ‘Mijn zoon, verwerp de tucht van JHWH niet en verafschuw Zijn bestraffing niet’ (Spreuken 3:11). Hoe dierbaar zijn de Israëlieten voor de Heilige, gezegend zij Hij! Want de Heilige, gezegend zij Hij, wil hen bestraffen en op een rechte manier tot hen spreken, als een vader die zijn zoon liefheeft. Uit zijn liefde voor hem houdt hij altijd de roede in zijn hand, om hem op een rechte weg te leiden, zodat hij niet naar rechts of naar links afwijkt. Dat is wat geschreven staat: ‘Want wie JHWH liefheeft, bestraft Hij, zoals een vader de zoon die hij welgevallen heeft’ (Spreuken 3:12).”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En wie de Heilige, gezegend zij Hij, niet liefheeft en verwerpt – van hem trekt Hij de bestraffing terug! Hij trekt de roede terug! Er staat: ‘Ik heb u liefgehad, zegt JHWH’ (Maleachi 1:2). Uit Zijn liefde houdt hij altijd de roede in zijn hand om hem toe te spreken. En over Esau: ‘Maar Esau heb Ik gehaat’ – daarom trok Ik de roede van hem terug, Ik trok de bestraffing van hem terug, omdat Ik hem geen deel in Mij geef. Hij is ver van Mijn ziel! Maar gij – Ik heb u zeker liefgehad! Daarom: ‘Mijn zoon, verwerp de tucht van JHWH niet en verafschuw Zijn bestraffing niet.’”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“Wat is ‘en verafschuw niet’? Gij zult er niet van walgen. Zoals iemand die vlucht voor de putten, omdat die woorden als putten voor hem zelf zijn.”",
+          "notes": [],
+          "uncertainties": [
+            "het woord gubin, hier vertaald als “putten”, is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "“Kom en zie: op het moment dat het oordeel van Zijn gerechtigheid opwekt, komen er vele kanten van boven en van links en van rechts! Hoeveel roeden komen eruit voort! Roeden van vuur, roeden van gom, roeden van vlammen – allen komen tevoorschijn, wekken zich in de wereld en slaan de mensenkinderen. Onder hen zijn andere heersers, heersers van veertig min één, negenendertig – die lopen en dalen, slaan en stijgen, en nemen toestemming. Zij gaan binnen…”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "(In parasjat Bechoekotaj is er geen Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261520,
+            "revision": 3001329,
+            "section": "רע\"מ דף קיד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    }
+  ]
+}

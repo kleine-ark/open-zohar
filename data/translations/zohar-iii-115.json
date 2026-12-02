@@ -1,0 +1,944 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 3,
+  "chapters": [
+    {
+      "id": "82a",
+      "title": "III 82a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Verder: “mijn heiligdommen”, dat zijn zij die zichzelf op dat moment heiligen. Zo ook: “Begin bij mijn heiligdom” (Ezechiël 9:6). Lees niet “mimmiqdasi” (van mijn heiligdom), maar “mimmeqoedasjai” (van mijn geheiligden). Zoals daar “van mijn geheiligden” staat, zo ook hier “van mijn geheiligden”, namelijk Abba en Ima.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Ieder van u vreze zijn moeder en zijn vader.” Rabbi Sjimon zei: Er staat geschreven: “Maar gij, die aanhangt aan JHWH …” (Deuteronomium 4:4). Gezegend zijn de Israëlieten die zich aan Hem hechten, de Heilige, gezegend zij Hij. En omdat zij zich aan Hem hechten, hechten alle dingen zich aan elkaar. Kom en zie: wanneer een mens hier beneden zich heiligt, zoals de metgezellen, die zich van sabbat tot sabbat heiligen op het moment dat de hoge paring zich voordoet (want op dat moment verschijnt de Herder en komt de zegen tot stand), dan hechten zij zich allen als één: de ziel van de sabbat en het lichaam dat op de sabbat aanwezig is. Daarom staat geschreven: “Ieder van u vreze zijn moeder en zijn vader”, want die twee vormen op dat moment, wanneer het geheiligd wordt, één paring in het lichaam. “En mijn sabbatten zult gij onderhouden”: dit is de hoge sabbat en de lage sabbat, die de ziel in dat lichaam bereiden uit die hoge paring. Daarom: “en mijn sabbatten zult gij onderhouden”, twee. En alles hecht zich aan elkaar. Gezegend is het deel van Israël!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Een andere uitleg: “En mijn sabbatten zult gij onderhouden” is een waarschuwing aan hen die van sabbat tot sabbat op hun paring wachten. Dat hebben wij al vastgesteld, zoals er geschreven staat: “Aan de hovelingen die mijn sabbatten onderhouden” (Jesaja 56:4). Wie zijn de hovelingen? Dit zijn de metgezellen die zichzelf de overige dagen ontmannen om zich met de Tora bezig te houden, en die van sabbat tot sabbat wachten. Dit is wat er geschreven staat: “die mijn sabbatten onderhouden”, zoals gezegd wordt: “en zijn vader bewaarde de zaak.” Daarom: “en mijn sabbatten zult gij onderhouden.” “Ieder van u vreze zijn moeder en zijn vader” is het lichaam; “en mijn sabbatten zult gij onderhouden” is de ziel. En alles hecht zich aan elkaar. Gezegend is het deel van Israël!",
+          "notes": [],
+          "uncertainties": [
+            "de zin over “ontmannen” is een beeldspraak in de bron; ik heb die letterlijk gehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "…(dat Gij boven alle verhevenheid zijt) geef mij kracht om Uw wil te doen in Uw treden, namelijk die van Abba en Ima. Ik ben hun zoon. En Uw eenheid: die twee zijn één. Gij neemt de ontzag van Abba en Ima over als Uw eigen ontzag; sinds Gij in het midden staat, één en niet twee, zonder partner. Ook al zijn zij één met Uw deelname, toch zijt Gij één zonder een tweede. Daarom is van U gezegd: “En er is geen God naast Mij” (Deuteronomium 32:39).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "5",
+          "nl": "Geef mij kracht om Uw eer eerst op te wekken, en daarna de eer van mijn vader en moeder die in de hemel zijn. Van wie is gezegd: “Wie zijn vader of moeder berooft en zegt: Dat is geen overtreding, is een metgezel van de verderver” (Spreuken 28:24). De meesters van de Misjna hebben dit uitgelegd: zijn vader is alleen de Heilige, gezegend zij Hij, en zijn moeder is alleen de Knesset Jisraël. En Uw eer, Abba, is Chochma, die de tien sefirot van haar benedenkant tot boven omvat. Beiden zijn de troon en de voetbank onder Uw eer.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Zo is het ingesteld: de kleine eert de grote die boven hem is. Abba is Chochma: “Is niet één vader voor ons allen?” (Maleachi 2:10), zodat hij onder U dient. En U bent de hoogste kroon boven zijn hoofd. Er is geen kroon boven U en er is geen andere god. En Ima dient Abba, die onder haar is, zodat zij voor hem een troon vormt.",
+          "notes": [],
+          "uncertainties": [
+            "de zin over wie onder wie staat is in het Aramees dubbelzinnig; ik heb de lezing gevolgd die het beste aansluit bij de rest van de alinea."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En Hij sprak”: bij elk woord tot tweeëndertig toe, “Laat er zijn” en “en het was zo”. En het werk van Zijn woord was onmiddellijk. Omdat het werk van Zijn woord en Zijn gebod zonder enig uitstel geschiedde, via de tweeëndertig paden waarmee alles in de schepping is geschapen, werd dat werk “eer” genoemd. “En in Zijn tempel zegt alles: Eer!” (Psalm 29:9). “Gezegend zij de heerlijkheid van JHWH vanuit Zijn plaats” (Ezechiël 3:12). Waar is de plaats van Zijn eer, om Hem te verheffen?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "8",
+          "nl": "De targum van “de eer van zijn vader” (Jesaja 22:24, zie daar) luidt: “de eer van zijn vader.” En dit is “de Tora van JHWH is volmaakt” (Psalm 19:8). Hierover is gezegd: “Zij is kostbaarder dan parels” (Spreuken 3:15).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Israël, dat zonen genoemd wordt, omvat in het algemeen zoon en dochter, van de kant van Tifret en Malchut, die zoon en dochter zijn. De eer van hun vader en moeder bestaat erin hun gebod uit te voeren, en hun gebod zijn de geboden van doen. De meesters van de Misjna hebben dit uitgelegd: er is wie gebiedt en wie doet; daarom is er “wij zullen doen en horen” (Exodus 24:7). Dit is de eer van Abba en Ima: dat Hij zijn zoon gebiedt dit te doen, en dat hij het onmiddellijk doet, zonder enig uitstel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "10",
+          "nl": "En bovenal: ik wil mij inzetten voor Uw eer! De eigenschappen van Abba en Ima tot Uw eer herstellen! Wees mij tot hulp om alles naar behoren te ordenen. En Gij zult mij ordenen, en alle meesters van de hogere en lagere academies, en de legerscharen van hogere en lagere engelen, zodat zij herstellen en ordenen tot Uw eer en tot de eer van Abba en Ima, zodat zij een voetbank zijn onder hun voeten. En om Zijn gebod te doen in alle geboden, en om Hem te vrezen in alle verboden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "82b",
+      "title": "III 82b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "(Dit blad bevat alleen de Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פב ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Dit is “Ieder van u vreze zijn moeder en zijn vader”, en direct daarna staat: “en mijn sabbatten zult gij onderhouden.” En in een andere lezing: “en mijn geboden zult gij doen.” Van de kant van de geboden van doen, die eer zijn, gaat de vader vóór de moeder; dat is Jod-He. Van de kant van het verbod gaat de moeder vóór de vader; dat is He-Jod. Dit is wat er bedoeld wordt met “De eer van God verbergt de zaak” (Spreuken 25:2): voor hen die zich met deze eer niet bezighouden, verbergt Hij de zaak. Over hen is gezegd: “Maar dwazen dragen schande” (Spreuken 3:35). Dit zijn de volkeren des lands. Omdat zij zich niet bezighouden met deze eer van de Tora, hoe zeggen zij dan: “Onze Vader in de hemel, hoor onze stem, ontferm U en wees ons genadig, en neem ons gebed aan”? Hij zal tot hen zeggen: “En als Ik een vader ben, waar is Mijn eer?” (Maleachi 1:6). Waar is jullie inzet voor de Tora en voor Mijn geboden, om Mijn bevelen te doen? Want wie het bevel van zijn meester niet kent, hoe zou hij het kunnen uitvoeren?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "3",
+          "nl": "Behalve wie van de wijzen hoort en doet. Dit is wie “wij zullen doen en horen” aanvaardt. En toch: wie niet van zijn meester aanneemt, maar alleen van diens gezant, daar is een verschil. Welk verschil is er tussen dit en dat? Er is geschreven: Mozes ontving de Tora op de Sinaï en gaf haar daarna aan Jozua. Ik heb ontvangen en daarna heb ik het aan allen overgedragen. Zo is wie van een ander ontvangt als de maan en de sterren die van de zon ontvangen. En met dit ontvangen wordt hij vervuld. Wie ontvangt, kan echter de bron van zich laten wegnemen, zoals wij zien bij zon en maan: hun licht verdwijnt. De zon schijnt alleen overdag en de maan alleen ’s nachts.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En als gij zegt dat dat licht van de maan van de zon komt, dat wel, al is het verzameld, het schijnt in de maan en de sterren! Maar wij zien van een andere kant, bij de ontvangst van de maan en de zon, dat hun licht wordt weggenomen, en dat zij blijven als een lichaam zonder ziel, omdat er over hen een heer is die hun lichten verduistert. Maar de oorsprong van het licht, die plaats waarvan de bron niet ophoudt, en waarop geen andere god is die zijn licht van hem kan afsnijden: de Oorzaak der oorzaken, nadat Gij daar zijt, er is geen einde aan de bron van het licht van de Tora. Moge het Uw wil zijn dat Gij niet wijkt van mijn Abba en Ima, en ook niet van hun zonen!",
+          "notes": [],
+          "uncertainties": [
+            "de vergelijking met maan en zon is in de bron wat cryptisch; ik heb haar letterlijk gehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Wie zich aan de Tora geeft, die kostbaar is, in hem blijft zij bestaan en zij wijkt niet van hem. Anders is het met wie zich er niet mee bezighoudt. Ook als hij het gebod van de wijzen doet, is hij hun dienaar, een knecht en geen zoon. Maar als hij getrouw is, stelt zijn meester hem over al het zijne.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Maar wie zich niet met de Tora bezighoudt, en de wijzen niet dient om van hen geboden te horen en “wij zullen doen en horen” te vervullen, maar afdwaalt en het verbod overtreedt, die neemt de volkeren der wereld, de dienaars van de afgoderij over, de zonen van Samael en de slang, over wie gezegd is: “Maar dwazen dragen schande” (Spreuken 3:35), omdat zij de Tora niet willen aanvaarden. Want wie geen Tora heeft, heeft geen eer; over hen is gezegd: “De wijzen erven eer” (Spreuken 3:35).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Hierbij zeggen de meesters van de academie: niet elke eer is gelijk! Want er staat: “Een zoon eert zijn vader, en een knecht zijn heer” (Maleachi 1:6). Een zoon eert zonder het loon te willen ontvangen, maar hij is verplicht tot de eer van vader en moeder. En als hij hun gebod niet wil doen, zullen vader en moeder hem slaan totdat hij het tegen zijn wil doet. En als hij een volwassen zoon is, dwingt het gerechtshof hem. Want als hij niet wil doen, wat staat er dan over hem geschreven? “Deze onze zoon is weerspannig en opstandig, hij luistert niet naar onze stem” (Deuteronomium 21:20). En men veroordeelt hem tot steniging. Maar een dienaar die dient om loon te ontvangen: als hij het gebod van zijn meester niet doet, zal zijn meester hem uit zijn huis verdrijven en een ander nemen. Wat hij voor zijn zoon niet kon doen, kan hij voor de dienaar wel: dat hij óf het gebod doet, óf men hem doodt.",
+          "notes": [],
+          "uncertainties": [
+            "de laatste zin, over het doden, is in de bron niet helder aan wie het gebod is gericht; ik heb de tekst aangehouden zoals hij er staat."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "8",
+          "nl": "De Heilige Lamp zei tot hem: Wie maakt dat hij zijn gebod niet doet, al is hij zijn zoon? De Trouwe Herder zei: Zeker, het is de vermenging van het kwaad! En dit geheim veroorzaakte dat Israël tegen hun Vader in de hemel zondigde. En dit geheim: “En zij vermengden zich met de volken” (Psalm 106:35). Dit veroorzaakte de dood van Israël en de verwoesting van het Heiligdom. Daarom worden er in de dagen van de Messias geen proselieten aangenomen, maar: “JHWH alleen leidde hem, en er was geen vreemde god met Hem” (Deuteronomium 32:12). Want Israël is van de boom des levens. Er is een goede dienaar en een slechte dienaar. Van de kant van Metatron is er de goede dienaar, de getrouwe dienaar van zijn heer. De slechte dienaar is Samael. Wie van de boom des levens is, is een zoon van de komende wereld, een zoon van de kant van “Zoon van Jah”, Bina. En hij erft het koningschap, dat He is. En hoe erft hij het? Als hij het gebod van Abba en Ima doet! Want het koningschap komt uit het gebod van de Koning, en daarover is gezegd: “Waarom overtreedt gij het gebod van de koning?” (Ester 3:3). Dat is het gebod, en het gebod van de koning gaat over het doen en het niet doen.",
+          "notes": [],
+          "uncertainties": [
+            "de zin over Israël en de boom des levens is in de bron elliptisch; de verbinding met de Messias-passage is mijn lezing."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Het gebod uit de Tora is Tifret. Hier is geen scheiding: waar de Heilige, gezegend zij Hij, is, die de waarheid is, daar is Zijn Tora, die Tora der waarheid is. Zij is Zijn Tora en Zijn gebod, net zoals Bina Zijn Tora en gebod is, en Chochma Zijn Tora en gebod. Er is Tora van Beria, Chochma van Beria en Bina van Beria, en zo in alle eigenschappen. Hierin kan een zoon met deze Tora zonder gebod zijn, en het gebod zonder Tora, gescheiden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פב ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "83a",
+      "title": "III 83a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "(Dit blad bevat alleen de Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Vandaar: de weerspannige en opstandige zoon. Maar van de kant van Atzilut is daar geen scheiding! En daar komt door hem ook geen zonde tot stand, en er is daar geen straf, geen loon en geen dood.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "3",
+          "nl": "Daarom is deze Tora de boom des levens, het loon van de komende wereld. Deze boom wordt “boom des levens” genoemd en wordt “de komende wereld” genoemd, maar er wordt geen loon aan verbonden, omdat hij een zoon is. Vandaar dat hij zich niet met de Tora bezighoudt om loon te ontvangen: niet in daad, niet in woord en niet in gedachte.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "4",
+          "nl": "De Heilige Lamp kwam om zijn hand te kussen. Hij zei: Zeker, gij zijt de zoon van daarboven, in het beeld van zijn eerstgeborene: Tifret, de zoon van de hoge Abba en Ima. Zijn Atzilut is zonder onderbreking. Vóór u was er geen andere zoon, noch in gedachte, noch in woord, noch in daad! De Trouwe Herder zei: En gij, en de metgezellen, en de hoofden van de academies die hier samenkomen, komt zonder onderbreking en zonder vermenging! Zij kusten elkaar allen, erkenden elkaar als broeders, en weenden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Sjimon begon en zei: Ondanks dit alles: de eerstgeborene zoon, al zijn broeders zijn verplicht hem te eren! Want er staat: “Eer uw vader” (Exodus 20:12), en de rabbijnen hebben het woord “uw” uitgelegd als: ook uw oudere broer. En hoewel hij in alle opzichten in de Tora voor u is uiteengezet, “ook dit is ijdelheid”, was er voor de eerste mens geen eerdere zoon dan hij. De rabbijnen hebben uitgelegd: “ook dit” is Mozes, de zoon van de koning.",
+          "notes": [],
+          "uncertainties": [
+            "de uitdrukking “bisjgam zeh hevel” en de uitleg daarvan zijn in de bron moeilijk te volgen; ik heb de vertaling zo dicht mogelijk bij de tekst gehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Overal bent gij de eerstgeborene! Van de kant van de boom van goed en kwaad bent gij het “goed”. Dit is wat er geschreven staat: “En God zag het licht, dat het goed was” (Genesis 1:4), en “zij zag hem, dat hij goed was” (Exodus 2:2). Vandaar noemde de Heilige, gezegend zij Hij, u een getrouwe dienaar. Daarna werd u koning, zoals er geschreven staat: “En er werd in Jeschurun een koning” (Deuteronomium 33:5). Daarna een huisgenoot van boven. “Koning” is van de kant van het koningschap van Beria; “huisgenoot” is van de kant van Bina van Beria.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Nu: gij zijt koning van de kant van de boom van het koningschap van Atzilut. Huisgenoot, van de kant van “Zoon van Jah”, Tifret van Atzilut: gezegend is uw deel! En wat heeft u dit doen verkrijgen? Uw inzet in de Tora en in het gebod, om de Heilige, gezegend zij Hij, en Zijn Sjechina te verenigen, om de Koning op Zijn plaats koning te maken, en over Zijn legers daarboven, en over Israël hier beneden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "8",
+          "nl": "En om uwentwil erven alle zielen van Atzilut van hem, en zij worden zijn zonen genoemd, van de Naam JHWH van Atzilut, waar geen scheiding en afsnijding is. Eerder werd van hen gezegd dat zij zonen zijn van de Heilige, gezegend zij Hij, en Zijn Sjechina, van de kant van JHWH van Beria, waarvan gezegd is: “Ik heb hem geschapen, gevormd en ook gemaakt” (Jesaja 43:7). Nu zijn zij zonen van JHWH van Atzilut.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Daarin wordt het gebod vervuld dat Israël verplicht is om een koning over zich te stellen. Dit is wat er geschreven staat: “Gij zult zeker een koning over u stellen” (Deuteronomium 17:15). En in u wordt vervuld: “En er werd in Jeschurun een koning” (Deuteronomium 33:5), zoals in het begin. En zij allen gaan achter u aan, als de ledematen die allemaal bewegen door de beweging van de ziel, die zich over elk lid uitstrekt. Want u zult met de hoogste kroon bekroond worden, waarin de Oorzaak der oorzaken de kroon boven alles is, verborgen en van binnen geborgen. En van haar strekt zij zich uit over alle sefirot en ordent die: de één groot, de ander klein en de derde middelmatig. En u leidt hen naar Zijn wil en verlicht hen, en u verbindt hen en maakt hen één.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Zo zult gij Israël leiden in al zijn goede eigenschappen. En gij zult elk ordenen zoals het hem past: de eerstgeborene naar zijn eerstgeboorte, de jongste naar zijn jeugd, en de middelste naar zijn trede. En gij zult hen tot één verbond verbinden voor hun Vader in de hemel, zodat zij allen met een zuivere lip de Heilige, gezegend zij Hij, zegenen, heiligen en één maken, naar uw trede, naar uw gedachte, in uw Atzilut. Want er is in u vervuld: “En Ik zal van de geest die op u is nemen en op hen leggen” (Numeri 11:17). Sta op, word wakker voor het gebod, om het zaad van Amalek uit te roeien!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "11",
+          "nl": "(Zie de voortzetting van dit betoog in Ki Tetse, aan het begin van het hoofdstuk, op de b-zijde; het hoort bij Naso, op blad 145a.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "12",
+          "nl": "(Leviticus 19:3) “Ieder van u vreze zijn moeder en zijn vader, enzovoort.” Dit is het drieëntwintigste gebod: de vader en de moeder eren. Een mens moet zijn vader en moeder vrezen en eren, zoals hij de Heilige, gezegend zij Hij, moet eren vanwege de geest die Hij in hem heeft gegeven, en Hem moet vrezen. Zo moet hij zijn vader en moeder eren vanwege zijn lichaam, en hen vrezen, want zij zijn mede-deelgenoten van de Heilige, gezegend zij Hij, en hebben hem het lichaam gegeven. En aangezien zij mede-deelgenoten zijn in de daad, moeten zij mede-deelgenoten zijn in vreze en eer.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "13",
+          "nl": "Zo bevinden zich daarboven drie mede-deelgenoten, in het geheim van de mens. De eerste mens, hoewel zijn lichaam van stof was, was niet van het stof van hier, maar van het stof van het heiligdom daarboven! Abba en Ima waren er, en de hoge Koning deelde met hen, en stuurde de levensgeest erin, en hij werd geschapen. Zo bestaat alles daarboven en beneden. Daarom moet een mens de Heilige, gezegend zij Hij, vrezen, en zijn vader en moeder vrezen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 12
+          }
+        },
+        {
+          "id": "14",
+          "nl": "In de geheimen van de Tora: de eerste mens had niets van deze wereld. Eén rechtvaardige bedreef gemeenschap, en uit die gemeenschap werd een lichaam gevormd waarvan het licht groter was dan dat van alle engelen, gezanten daarboven. En toen dat lichaam geschapen was, zond de hoge Koning in die rechtvaardige tweeëntwintig letters, deelde met hen en ging de wereld in. Zodra hij naar buiten kwam, zagen zon en maan hem en zij sloten zich…",
+          "notes": [],
+          "uncertainties": [
+            "het slot van de zin (“en zij sloten zich”) is een vrije invulling van het werkwoord; het folio eindigt midden in de zin en de vervolgzin staat op 83b."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג א",
+            "occurrence": 1,
+            "paragraph": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "83b",
+      "title": "III 83b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“Wend u niet tot de afgoden, en gegoten goden maakt gij niet voor u” (Leviticus 19:4). Rabbi Chijja begon: “Wend u niet tot de hardnekkigheid van dit volk” (Deuteronomium 9:27). “Wend u niet”: wie zou tegen de Koning kunnen zeggen: wend u niet?! Er staat immers: “Want Zijn ogen zijn op de wegen van de mens” (Job 34:21), en er staat: “Verbergt iemand zich in verborgen plaatsen, dan zie Ik hem niet, spreekt JHWH” (Jeremia 23:24). En de Heilige, gezegend zij Hij, ziet alles! Hij beschouwt alle daden en oordeelt over alles, goed of kwaad, zoals gezegd is: “God brengt elk verborgen ding in het oordeel, goed of kwaad” (Prediker 12:14). En Mozes zei: “Wend u niet”?!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Hoeveel moet een mens zich hoeden voor zijn zonden, opdat hij niet voor de heilige Koning zondigt! Kom en zie: als een mens een gebod doet, dan rijst dat gebod op en staat voor de Heilige, gezegend zij Hij, en zegt: “Ik ben het van die-en-die, die dit voor mij deed.” En de Heilige, gezegend zij Hij, stelt het voor Zijn aangezicht om het elke dag te bezien, om hem daardoor goed te doen. Wie de woorden der Tora overtreedt, die zonde rijst voor Hem op en zegt: “Ik ben het van die-en-die, die dit voor mij deed”, en de Heilige, gezegend zij Hij, stelt haar daar om hem te bezien en hem te straffen. Hiervan is geschreven: “En JHWH zag het en verwierp uit toorn Zijn zonen en dochters” (Deuteronomium 32:19). Wat betekent “zag”? Dat is de zonde die voor Hem stond. Als hij zich bekeert, wat staat er dan? “Ook JHWH heeft uw zonde laten voorbijgaan, gij zult niet sterven” (2 Samuël 12:13): dat Hij die zonde van voor Hem heeft weggenomen, zodat Hij er niet naar kijkt, maar hem goed doet. Daarom: “Wend u niet tot dit koppige volk, noch tot hun goddeloosheid en hun zonde.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Josi zei: Ook hieruit blijkt het, want er staat: “Uw ongerechtigheid is voor Mij gemerkt” (Jeremia 2:22).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Josi de Jongere kwam bij Rabbi Sjimon. Op een dag zag hij hem zitten en lezen. Er staat: “En de mens zei: De vrouw die Gij bij mij hebt gesteld, zij gaf mij van de boom, en ik at” (Genesis 3:12). Dit betekent dat Adam en Chawa samen geschapen zijn, in één lichaam, want er staat “die Gij bij mij hebt gesteld” en niet “die Gij mij hebt gegeven”. Hij zei tot hem: Als dat zo is, staat er dan niet: “Ik ben de vrouw die hier bij u stond” (1 Samuël 1:26), en niet “die voor u stond”? Hij zei: Als er stond “die Gij met u hebt gegeven”, zou ik zeggen dat het is zoals bij “die Gij bij mij hebt gesteld”; maar er staat “die stond”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Hij zei tot hem: Maar er staat: “En JHWH Elohim zei: Het is niet goed dat de mens alleen is; ik zal voor hem een hulp maken, die tegenover hem staat” (Genesis 2:18). “Ik zal nu maken”! Hij zei tot hem: Zo is het zeker: Adam was alleen, want hij had geen paring met zijn vrouwelijke deel, omdat zij aan zijn zijde was, zoals wij hebben uitgelegd. En wat betreft “ik zal een hulp voor hem maken”: zo is het! Er staat niet “ik zal een hulp voor hem scheppen”, omdat er staat: “Man en vrouw schiep Hij hen” (Genesis 1:27). Er staat wel “ik zal maken”. En wat betekent “maken”? Het betekent “opstellen”: de Heilige, gezegend zij Hij, nam haar van zijn zijde, bereidde haar voor en bracht haar voor Hem. Toen gebruikte Adam zijn vrouw, en had hij een paar.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "En wij hebben geleerd: de schoonheid van Adam was als de kroon van de hoge diadeem, die de glans van de rivier afschermt. De schoonheid van Chawa was zodanig dat geen schepsel naar haar kon kijken. Zelfs Adam keek niet naar haar tot het moment dat zij zondigden en hun schoonheid verloren. Toen keek Adam naar haar en kende haar, om gemeenschap met haar te hebben. Hiervan is geschreven: “En Adam kende zijn vrouw weer” (Genesis 4:25): “kende” in alle opzichten. Hij kende haar in de gemeenschap, hij kende dat hij haar kende, en hij keek naar haar.",
+          "notes": [],
+          "uncertainties": [
+            "de beeldspraak over de diadeem en de rivier is in de bron dicht en onzeker vertaald."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "En wij hebben geleerd: het is een mens verboden naar de schoonheid van een vrouw te kijken, opdat hij niet in slechte gedachten vervalt en van de ware zaak wordt afgebracht en zich naar iets anders wendt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Hun licht: de appel, zijn voet verduisterde hun licht. Waarom? Omdat het voortkwam uit de daad van de hoge zon en maan. Zodra zij zondigde, werd zij donker en maakte zij zichzelf klein, en er was een ander lichaam nodig, van huid en vlees, zoals geschreven staat: “En JHWH Elohim maakte voor Adam en zijn vrouw rokken van vel, en Hij kleedde hen” (Genesis 3:21).",
+          "notes": [],
+          "uncertainties": [
+            "de zin begint midden in de redenering; “de appel” en “zijn voet” zijn letterlijk weergegeven, de samenhang is niet zeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "9",
+          "nl": "Zoals die paring die de rechtvaardige met zijn geslachtsdeel verrichtte, die heeft niet bestaan vóór of na dit. Want voordat hij naar buiten kwam om door de goudsmid te worden gezuiverd, tot Henoch kwam, nam de Heilige, gezegend zij Hij, hem van de aarde en zuiverde het afval en de slakken van het zilver. Zo ook bij alle rechtvaardigen die op aarde zijn. Daarna werd die plaats gereedgemaakt, en werden geesten en zielen gemaakt door hun paring, en het lichaam van beneden op aarde. Daarom komt een mens in de wereld door de mede-deelgenootschap van boven en beneden. En men moet deze mede-deelgenoten vrezen en eren, zoals gezegd is.",
+          "notes": [],
+          "uncertainties": [
+            "de passage over de paring van de rechtvaardige is in de bron eenvoudig beschreven; ik heb haar zakelijk weergegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Tot hier de Trouwe Herder.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "11",
+          "nl": "[Gebod 24: gedenk de sjabbatdag. Zohar, Jitro, blad 92a.]",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פג ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "84a",
+      "title": "III 84a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Zo deed Rabbi Sjimon ook: wanneer hij door de stad ging en de metgezellen hem volgden, en hij zag vrouwen van schoonheid, sloot hij zijn ogen en zei tegen de metgezellen: “Wend u niet.” Wie overdag de schoonheid van een vrouw aanschouwt, komt er ’s nachts toe om kwade gedachten te hebben. En als die kwade gedachte in hem opkomt, overtreedt hij: “en gegoten goden maakt gij niet” (Leviticus 19:4). Verder: als hij op het moment dat die kwade gedachte in hem opkwam met zijn vrouw gemeenschap heeft, dan worden de kinderen die hij verwekt “kinderen van gegoten goden” genoemd. Daarom staat geschreven: “Wend u niet tot de afgoden, en gegoten goden maakt gij niet voor u.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Abba zei: Het is een mens verboden te kijken naar de afgoden van de afgoderij en naar de vrouwen van de volken, niet om er genot van te hebben en niet om er genezing door te zoeken. Het is een mens verboden te kijken naar een plek waar het niet nodig is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Abba begon: “Wend U tot mij en wees mij genadig; geef Uw kracht aan Uw dienaar” (Psalm 86:16). “Wend U tot mij en wees mij genadig”: had de Heilige, gezegend zij Hij, dan in de wereld geen schoonheid zoals David, dat hij zei: “Wend U tot mij”? Maar zo hebben wij geleerd: de Heilige, gezegend zij Hij, heeft een andere David, die over vele hemelse legers en kampen is gesteld. Wanneer de Heilige, gezegend zij Hij, zich over de wereld wil ontfermen, kijkt Hij naar deze David, en zijn gezicht straalt voor Hem. En hij verlicht de wereld en ontfermt Zich over de wereld. En de schoonheid van deze David verlicht allen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Zijn hoofd is een gouden schedel, versierd met de zeven gouden sieraden van de wapens, en dit is al uitgelegd. En de liefde van de Heilige, gezegend zij Hij, is erop gericht; en vanwege de grote liefde die Hij voor hem heeft, zei hij tot de Heilige, gezegend zij Hij, dat Hij Zijn ogen naar hem zou keren en hem zou aanzien, omdat die in alles schoon zijn. Zoals er staat: “Wend uw ogen van mij af” (Hooglied 6:5). “Wend uw ogen van mij af”: want op het moment dat deze ogen op de Heilige, gezegend zij Hij, gericht zijn, ontwaken er in zijn hart vlammende vonken van hoge liefde. En vanwege de grote vlam van hoge liefde tot Hem zei Hij: “Wend uw ogen van mij af, draai uw ogen naar een andere kant, weg van mij, want zij verbranden mij met de vlammen van de liefde!” Daarom staat er over David geschreven: “Hij was blond, met mooie ogen en een goed voorkomen” (1 Samuël 16:12). En om die hoge David, de schone, zei David, door de liefde en het verlangen van de Heilige, gezegend zij Hij, om Zich aan hem te hechten: “Wend U tot mij en wees mij genadig.”",
+          "notes": [],
+          "uncertainties": [
+            "de passage over de “vlammende vonken” en de “zeven gouden sieraden” is beeldend en in de bron dicht; ik heb haar dicht bij de tekst gehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Zo ook: “En hij zei: Zie, de geur van mijn zoon is als de geur van een veld dat JHWH gezegend heeft” (Genesis 27:27). Dit betekent dat hij met Jakob de hof van Eden binnenging, het veld van heilige appels. Hoe kon de hof van Eden hem binnenlaten? Want de hof van Eden is zo groot in breedte en lengte, met zoveel hoge, heilige bomen, graad op graad, woning op woning! Maar de Heilige, gezegend zij Hij, heeft een andere hoge, heilige hof, en die hof is Zijn liefde, en hij hechtte zich daaraan. Die wordt alleen voor de Heilige, gezegend zij Hij, bewaard, want Hij alleen gaat erin. Dit erfde de Heilige, gezegend zij Hij, om altijd met de rechtvaardigen te verblijven, en vooral om in Jakob te verblijven. Dit bereidde de Heilige, gezegend zij Hij, voor hem, om hem erin te laten gaan en hem te helpen.",
+          "notes": [],
+          "uncertainties": [
+            "het onderwerp van “hij” in deze alinea (Izak of Jakob) is in het Aramees niet ondubbelzinnig; ik volg de lezing waarin Jakob de hof binnengaat."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Zo ook: “Ik ben JHWH, de God van Abraham, uw vader, en de God van Izak. Het land waarop gij ligt, dat zal ik u geven” (Genesis 28:13). Wij hebben geleerd: “Het land werd voor hem samengevouwen”, het land Israël werd voor hem opgevouwen. En hoe kon het land Israël, dat vierhonderd parasang op vierhonderd parasang is, uit zijn plaats worden getild en onder hem komen? Maar de Heilige, gezegend zij Hij, heeft een ander hoog land, en dat wordt “het land Israël” genoemd. Dat ligt onder de trede van Jakob, die daarop staat. En de Heilige, gezegend zij Hij, erft het aan Israël vanwege hun liefde, om bij hen te wonen, hen te leiden, hen van alles te voeden, en het wordt “land der levenden” genoemd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Kom en zie: het is een mens verboden te kijken naar een plaats die de Heilige, gezegend zij Hij, verwerpt en waarvan Zijn ziel afkeerig is. En als het verboden is te kijken naar wat de Heilige, gezegend zij Hij, liefheeft, hoeveel te meer naar wat Hij verwerpt! Kom en zie: het is een mens verboden naar de regenboog te kijken, want die is het aanzien van het hoge beeld. Het is een mens verboden naar zijn staande teken te kijken, want dat wijst op de rechtvaardige van de wereld. Het is een mens verboden naar de vingers van de priesters te kijken op het moment dat zij hun handen uitspreiden, want daar rust de glorie van de hoge Koning. En als op een hoge, heilige plaats verboden is…",
+          "notes": [],
+          "uncertainties": [
+            "“zijn staande teken” is een letterlijke weergave van een verwijzing die in de bron niet nader wordt toegelicht."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "(Dit blad bevat alleen de Zohar zonder de Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פד א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "84b",
+      "title": "III 84b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…te kijken naar een onreine, verre plaats, hoeveel te meer! Daarom: “Wend u niet tot de afgoden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Jitschak zei: Als het verboden is er naar te kijken, hoeveel te meer is het verboden ze te dienen of ze te maken! Daarom: “Wend u niet tot de afgoden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Hier komt hij om Israël te waarschuwen, zoals eerder. “Ik ben JHWH, uw God” (Leviticus 19:2): daartegenover: “Ik ben JHWH, uw God.” “Wend u niet tot de afgoden” (Leviticus 19:4): daartegenover: “Gij zult geen andere goden hebben naast Mijn aangezicht.” “En gegoten goden maakt gij niet” (Leviticus 19:4): daartegenover: “Gij zult u geen gesneden beeld maken.” “Ieder van u vreze zijn moeder en zijn vader” (Leviticus 19:3): daartegenover: “Eer uw vader en uw moeder.” “En mijn sabbatten zult gij onderhouden” (Leviticus 19:3): daartegenover: “Gedenk de sabbatdag, om hem te heiligen.” “Gij zult niet bij mijn naam vals zweren” (Leviticus 19:12): daartegenover: “Gij zult de naam van JHWH, uw God, niet ijdel gebruiken.” “Gij zult niet stelen” (Leviticus 19:11): daartegenover: “Gij zult niet stelen.” “Gij zult niet liegen en niet bedriegen, de een tegen de ander” (Leviticus 19:11): daartegenover: “Gij zult tegen uw naaste geen valse getuigenis afleggen.” “De man en de vrouw die overspel plegen, moeten gedood worden” (Leviticus 20:10): daartegenover: “Gij zult geen overspel plegen.” “Gij zult niet staan bij het bloed van uw naaste” (Leviticus 19:16): daartegenover: “Gij zult niet doden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Dit is al uitgelegd, en daarom is dit de samenvatting van de Tora in deze parasja.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Chijja zei: Vooraf, in de enkelvoudsvorm: “Ik ben JHWH, uw God”, “Gedenk de sabbatdag”, “Gij zult niet ijdel gebruiken”, “Gij zult niet doden”, “Gij zult niet overspel plegen”, “Gij zult niet stelen”. Maar hier, in de meervoudsvorm: “Ik ben JHWH, uw God”, “Ieder van u vreze zijn moeder en zijn vader”, “En mijn sabbatten zult gij onderhouden”, “Wend u niet tot de afgoden”?! Maar kom en zie: vanaf de dag dat Israël in de wereld leefde, heeft het zich niet zo met één hart en één wil voor de Heilige, gezegend zij Hij, bevonden als op die dag dat zij aan de berg Sinaï stonden! Daarom is alles in de enkelvoudsvorm gezegd. Daarna in de meervoudsvorm, want zij bevonden zich niet zo sterk in die wil.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Elazar ging om Rabbi Josi, de zoon van Sjimon, de zoon van Lekunja, mijn schoonvader, te bezoeken. Met hem waren Rabbi Chijja en Rabbi Josi. Toen zij bij een veld kwamen, gingen zij onder één boom zitten. Rabbi Elazar zei: Ieder moet een woord van de Tora zeggen! Rabbi Elazar begon en zei: “Maar Ik ben JHWH, uw God, vanuit het land Egypte; en een andere god dan Mij kent gij niet” (Hosea 13:4). Er staat niet “die Ik u uit het land Egypte heb uitgeleid”, maar “Ik ben JHWH, uw God, vanuit het land Egypte”. Hadden zij dan een koning uit het land Egypte, en niet van vroeger? Maar er staat: “Jakob zei tot zijn zonen: Doet de vreemde goden weg die in het midden van u zijn, en laten wij optrekken naar Bethel” (Genesis 35:2–3). En gij zegt: “vanuit het land Egypte”?!",
+          "notes": [],
+          "uncertainties": [
+            "“Lekunja, mijn schoonvader” is in de bron een genealogische toevoeging die ik letterlijk heb overgenomen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Maar vanaf de dag dat Israël in de wereld was, kende het de glorie van de Heilige, gezegend zij Hij, niet, behalve in het land Egypte. Want zij waren in die harde dienstbaarheid, riepen tot Hem en veranderden hun gewoonten nooit. Daar werden onze vaders gezuiverd als goud uit de smeltkroes. Bovendien zagen zij elke dag hoeveel tovenaars en hoeveel kwade listen er waren om de mensenkinderen te misleiden, en zij weken niet af van de weg, noch rechts noch links. Hoewel zij de glorie van de Heilige, gezegend zij Hij, zo niet kenden, volgden zij de gewoonten van hun vaders. En later zagen zij zoveel wonderen en zoveel krachtdaden, en de Heilige, gezegend zij Hij, nam hen tot Zijn dienst. En omdat zij allen zoveel wonderen zagen, en al die tekenen en krachten voor hun ogen stonden, zei Hij: “Ik ben JHWH, uw God, vanuit het land Egypte”, want daar was Zijn glorie openbaar. En Hij verscheen hun aan de zee, en zij zagen de glans van Zijn hoge glorie, aangezicht tegenover aangezicht. Opdat gij niet zoudt zeggen: een andere god is het die met ons spreekt, maar Ik ben het die gij in het land Egypte hebt gezien! Ik ben het die uw vijanden in het land Egypte doodde! Ik ben het die al die tien plagen in het land Egypte deed! Daarom: “en een andere god dan Mij kent gij niet”, dat gij niet zult zeggen dat er een ander is, maar Ik ben het, het geheel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Verder begon hij: “Gij zult uw naaste niet verdrukken en niet beroven. Het loon van een huurling zal niet bij u blijven tot de morgen” (Leviticus 19:13). Waarom “het loon van een huurling zal niet blijven”? Er wordt een andere schriftplaats gehoord: “Op die dag zult gij zijn loon geven, en de zon zal er niet over ondergaan, want hij is arm en hij verlangt er naar” (Deuteronomium 24:15). “De zon zal er niet over ondergaan”: wees erop bedacht dat gij niet vanwege hem uit de wereld wordt weggenomen vóórdat uw tijd komt, zoals gezegd is: “Totdat de zon niet verduisterd is” enzovoort. Hieruit leren wij een ander woord: wie de ziel van de arme verzadigt, zelfs…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "(Dit blad bevat alleen de Zohar zonder de Trouwe Herder.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261519,
+            "revision": 3008075,
+            "section": "רע\"מ דף פד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    }
+  ]
+}

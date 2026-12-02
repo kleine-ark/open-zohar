@@ -1,0 +1,1130 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 2,
+  "chapters": [
+    {
+      "id": "125a",
+      "title": "II 125a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "En hij moest vrezen, daarom moest de koning met hem meegaan. De koning begon en zei: Zie, een zeker legioen zal met je meegaan om je onderweg te bewaken. Daarna zei hij: Wees op je hoede voor hem onderweg, want hij is geen volmaakt man. Hij zei: Mijn zoon, als dat zo is, dan blijf ik hier, of jij gaat met mij mee en wordt niet van mij gescheiden. Zo zei de Heilige, gezegend zij Hij, eerst: “Zie, Ik zend een engel voor je uit om je op de weg te bewaren”, en daarna zei Hij: “Wees op je hoede voor hem”, enzovoort. Toen zei Mozes: “Als Uw aangezicht niet meegaat, enzovoort.”",
+          "notes": [],
+          "uncertainties": [
+            "de bron is elliptisch; de eerste zin (“en hij moest vrezen”) is niet eenduidig met het vervolg te verbinden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Sjimon kwam, vond hen bezig hiermee en zei: Elazar, mijn zoon, je zegt het goed. Maar kijk: op deze plaats heeft Mozes niet gezegd: “Het is genoeg”, en heeft hij op Zijn woord geen antwoord gegeven. Waarom? Omdat hier geen scheiding van Hem werd gevonden. En wij hebben dit woord al eerder uitgelegd met betrekking tot de metgezellen.",
+          "notes": [],
+          "uncertainties": [
+            "het woord dat hier met “genoeg” is weergegeven is in de bron niet zeker te duiden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En er zijn er die het omgekeerd leren, maar onze voorgangers hebben het niet zo uitgelegd. Wanneer zij de woorden van de één beschouwen, is alles goed, en alles zeggen zij met één woord hun bedoeling.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Wanneer antwoordde Mozes? Op het moment dat er gezegd wordt (Exodus 33:2): “Ik zal een engel voor je uit zenden.” En er staat: “Wanneer Mijn engel voor je uit gaat”, algemeen, zonder het woord te preciseren. Daarom staat hier: “Alleen, als je aandachtig naar Zijn stem luistert en alles doet wat Ik spreek” (Exodus 23:22), “wat Ik spreek” precies. En er staat: “Dan zal Ik je vijanden vijandig zijn en je tegenstanders tegenstaan” (Exodus 23:22), en alles hangt hiervan af.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Jehoeda zei: Als je zegt dat die beiden een werkelijke engel zijn, dan heeft Mozes hun niet geantwoord, omdat hij de plaats niet zag. Wanneer antwoordde hij? Op het moment dat er staat: “Als Uw aangezicht niet meegaat.” Rabbi Sjimon zei: Het hoofdpunt van alles: Mozes vroeg niet om een engel, want er staat (Exodus 34:9): “En hij zei: Als ik nu genade heb gevonden in Uw ogen, Heer, laat de Heer toch in ons midden gaan.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Jehoeda zei: Wat Rabbi Abba zei, namelijk dat er staat (Exodus 23:19): “Gij zult het bokje niet koken in de melk van zijn moeder”, had het dan niet “in de melk van de moeder” moeten zijn? Wat is “zijn moeder”? Als je zegt dat de Knesset Jisraël “zijn moeder” is van de kant van de onreinheid, dan is dat niet zo, want wij hebben horen zeggen dat Rabbi Sjimon sprak: de Knesset Jisraël is de heilige moeder, verbonden met het deel van Israël, zoals er staat (Deuteronomium 32:9): “Want het deel van JHWH is Zijn volk.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Sjimon zei: Je hebt het goed gezegd, en wat Rabbi Abba zei is ook goed, en alles hangt hiermee samen. Kijk: de moeder is daarboven verenigd met deze kant en met die kant; het zijn er twee, de ene rechts en de andere links. Daarom zijn er van hen die rechts zijn en van hen die links zijn, en allen hangen af van deze moeder, de heilige moeder, en zij zijn met haar verbonden. Wanneer zijn zij met haar verbonden? Op het moment dat deze moeder melk zuigt van de andere kant en het heilige onrein wordt, en de sterke slang zich begint te openbaren. Dan zuigt het bokje de melk van zijn moeder, en de oordelen worden gewekt. Daarom gaan de Israëlieten vooraf en brengen eerstelingen, en op het moment dat zij die brengen, moeten zij uitspreken en noemen dat Laban met zijn toverijen de heerschappij over Jakob en het heilige zaad wilde verwerven, maar het werd hem niet gegeven, en Israël werd niet aan die kant overgeleverd. Daarom staat geschreven (Exodus 23:19): “De eerstelingen van het land … gij zult een bokje niet koken in de melk van zijn moeder”, en die kant zuigt niet de melk van zijn moeder, want dan wordt het heilige niet onrein en worden de oordelen niet gewekt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Daarom eet geen enkel heilig zaad vlees met melk, en wie van die kant komt, geeft geen plaats aan wie dat niet nodig heeft, want de zaak hangt af van de daad: de daad beneden wekt boven. Gezegend zijn Israël boven alle volken, want hun Heer heeft hen geroepen, zoals er staat (Deuteronomium 14:2): “En u heeft JHWH uitgekozen om Hem tot een eigen volk te zijn.” En er staat (Deuteronomium 14:2): “Want gij zijt een heilig volk voor JHWH, uw God”, alles is één woord. En er staat (Deuteronomium 14:1): “Gij zijt kinderen van JHWH, uw God, enzovoort.”",
+          "notes": [],
+          "uncertainties": [
+            "de verwijzing bij het tweede citaat is in de bron onduidelijk; ik heb Deuteronomium 14:2 aangehouden. Ook “wie geen plaats nodig heeft” is een letterlijke, niet zeer heldere lezing."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Kijk: wanneer Israël hun daden niet zuiver maakt, wat staat er geschreven? (Jesaja 3:12): “Mijn volk, zijn verdrukkers zijn kinderen, en vrouwen heersen over hem”, “heersen over hem” precies. Wij hebben het geheim van dit vers al uitgelegd in het geheim van het boek van koning Salomo, en zo vinden wij het ook erin. Verder vinden wij: al wie deze spijs eet die samengesteld is, hetzij op één moment, hetzij bij één maaltijd, ziet het bokje veertig dagen lang lof toezingen in de schillen, ten opzichte van de bovenstaanden, en een onreine schare …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "125b",
+      "title": "II 125b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… nader bij hem, en zij brengen de oordelen in de wereld in beweging, oordelen die niet heilig zijn. En wie in die dagen een zoon verwekt, aan hem wordt een ziel van de andere kant geleend die niet nodig is. Er staat (Leviticus 11:44): “Heiligt u dan en wees heilig, enzovoort”, en hij komt ertoe verontreinigd te worden door onreine dingen, zeker, zoals er staat (Leviticus 11:43): “En gij zult door hen verontreinigd worden” (in deze spelling ontbreekt de letter aleph). Dat is een onreinheid die volledig gesloten is, waarvoor het niet is toegestaan zo gereinigd te worden als de andere soorten onreinheid die gereinigd worden. Bovendien is men bang voor kwade dieren, want bij hen wordt het bokje gevonden en het kan schade toebrengen, want het beeld van de mens wordt daardoor van hem weggenomen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Jisa vroeg of het is toegestaan een haan te eten met kaas of met melk. Rabbi Sjimon zei: Het is je verboden, want men mag geen toegang geven aan kwade dieren. “Ga, ga”, zeggen ze, “nazireeër, rond, rond: nader de wijngaard niet.” Het is je zeker verboden, want er is een strengheid in, zoals bij een dier dat geslacht wordt. En wie dit toestaat, wat staat er over geschreven? (Amos 2:12): “Maar gij gaaft de nazireeërs wijn te drinken.” Wie dit toestaat is als wie dat toestaat, en er staat (Deuteronomium 14:3): “Gij zult geen enkele gruwel eten”, waarbij “alle” alles omvat.",
+          "notes": [],
+          "uncertainties": [
+            "de zin “ga, ga, nazireeër, rond, rond” is in de bron niet als citaat te herleiden; de vertaling volgt de woordvolgorde."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Er is geleerd: waardoor verdienden Daniël, Chananja, Misjaël en Azarja dat zij van die beproevingen gered werden? Alleen omdat zij zich niet verontreinigden door hun spijs. Rabbi Jehoeda zei: Er staat (Daniël 1:8): “En Daniël legde in zijn hart dat hij zich niet zou bezoedelen met het voedsel van de koning, enzovoort.” En het is geleerd in de verborgen Misjna: de spijs van die goddeloze bestond uit vlees met melk, en kaas met vlees, naast andere spijzen, en dat kwam elke dag op zijn tafel. En Daniël, die zich hiervan onthield, toen men hem in de leeuwenkuil wierp, werd volmaakt in het beeld van zijn Heer. Hij veranderde zijn beeld niet in een ander beeld, en daarom vreesden de leeuwen hem en richtten geen schade aan. En die goddeloze: op het moment dat het koningschap van hem werd weggenomen (zie Daniël 4:29): “en hij was bij de wilde dieren”, verdween het gelaat van zijn beeld van hem, en vanaf die dag werd zijn beeld niet meer gezien als het beeld van een mens. Elk dier dat naar hem kwam, zag het beeld van zijn eigen soort en van zijn vrouwelijke gedaante, en zij kwamen allemaal op hem af, en de wilde dieren aten hem vaak op, behalve dat deze straf over hem was bepaald, omdat er geschreven staat (Habakuk 1:10): “En hij bespot de koningen.” Daarom bespotten hem allen op dat moment.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kijk wat er staat (Daniël 1:15): “En na tien dagen bleek hun uiterlijk beter dan dat van alle jongens die van het voedsel van de koning aten.” “Bleek hun uiterlijk beter”: het beeld van hun Meester werd niet van hen weggenomen, maar van de anderen wel. Wie heeft dit veroorzaakt? Omdat zij zich niet bezoedelden met de walgelijkheden van hun spijs. Gezegend is het deel van Israël, want er staat over hen (Exodus 22:30): “En gij zult heilige mannen voor Mij zijn.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En tot Mozes zei Hij: Klim op naar JHWH, enzovoort” (Exodus 24:1). “En tot Mozes zei Hij”: wie zei dat? Dit is de Sjechina. “Klim op naar JHWH”, zoals er staat (Exodus 19:3): “En Mozes klom op naar God, enzovoort” (variant: “En JHWH riep hem”, Leviticus 1:1). Waarom al dit? Om met hen een blijvend verbond te sluiten, want zij waren nu verlost. Zij waren niet zo uit Egypte gegaan: zij waren besneden maar niet verlost. Nu zijn zij verlost en traden zij in het blijvende verbond, zoals er staat (Exodus 15:25): “Daar stelde Hij hun een wet en een recht”, precies, en “daar beproefde Hij hen”. In dat heilige teken dat zich bij hen openbaarde, en hier werd door de hand van Mozes het blijvende decreet bij hen bevestigd, zoals er staat: “En Mozes nam het bloed en sprenkelde het over het volk, enzovoort” (Exodus 24:8). Rabbi Jitschak zei: Wat betekent het dat er staat: “En de helft van het bloed sprenkelde hij op het altaar” (Exodus 24:6)? “Op het altaar” staat er niet, maar “op het altaar” precies.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“En gij zult u van verre neerbuigen” (Exodus 24:1). Wat is “van verre”? Zoals er gezegd is (Jeremia 31:3): “Van verre is JHWH aan mij verschenen”, en er staat (Exodus 2:4): “En zijn zuster stond van verre.” Rabbi Abba leerde: de maan stond in haar verduistering, en op dat moment verwierven Israël meer van het heilige deel, en zij sloten het heilige verbond met de Heilige, gezegend zij Hij.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En tot Mozes zei Hij: Klim op naar JHWH.” Waarom zei de Sjechina tegen hem: “Stijg omhoog”? Omdat ik en Israël door jou volkomen samen verenigd zullen zijn, wat tot dan toe niet het geval was. Wat staat er? (Exodus 24:6): “En Mozes nam de helft van het bloed, enzovoort.” Hij verdeelde het in tweeën: de helft van het bloed sprenkelde hij over het volk, en de helft van het bloed sprenkelde hij …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכה ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "126a",
+      "title": "II 126a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… op het altaar, zoals wij uitgelegd hebben, en er staat (Exodus 24:8): “Zie, het bloed van het verbond dat JHWH met u gesloten heeft.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“En hij zette het in de kommen.” De spelling “באגנת” staat zonder vav, zoals er staat (Hooglied 7:3): “Je navel is een ronde kom: laat de gemengde wijn er niet aan ontbreken.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En Mozes alleen naderde JHWH.” Gelukkig het deel van Mozes, want hij alleen verwierf wat geen ander mens verwierf. Israël verwierf nu wat het tot dat moment niet had verworven. Op dat moment werden zij bevestigd in een hoge, heilige bevestiging, en op dat moment werd hun verkondigd dat er in hun midden een heiligdom zou zijn, zoals er staat (Exodus 25:8): “En maak Mij een heiligdom, opdat Ik in hun midden woon.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“En zij zagen de God van Israël, en onder Zijn voeten iets als een werk van saffierstenen, enzovoort.” Rabbi Jehoeda begon: (Hooglied 7:8) “Deze uw gestalte gelijkt op de palm, enzovoort.” Hoe dierbaar is de Knesset Jisraël voor de Heilige, gezegend zij Hij, dat zij zich nooit van Hem scheidt. Zoals deze palm: het mannelijke scheidt zich nooit van het vrouwelijke, voor altijd, en het ene komt niet voort zonder het andere. Zo scheidt de Knesset Jisraël zich niet van de Heilige, gezegend zij Hij.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kijk: toen Nadab en Abihu en de zeventig oudsten zagen, wat staat er over hen geschreven? “En zij zagen de God van Israël”, want de Sjechina openbaarde zich aan hen. Rabbi Jehoeda en Rabbi Josi zeiden: het woord “et” is precies, en deze “et” is “van verre”: een “et” om alles wat daarin is te omvatten.",
+          "notes": [],
+          "uncertainties": [
+            "de zin “en deze ‘et’ is van verre” is in de bron elliptisch; deze lezing is voorlopig."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Jitschak zei: Maar er staat (Ezechiël 10:20): “Dat is het levende wezen dat ik zag onder de God van Israël bij de rivier Kebar.” Welk levend wezen is dit? Rabbi Josi zei namens Rabbi Chija: een klein levend wezen. En bestaat er een klein levend wezen? Ja: er is een klein levend wezen en een hoog levend wezen, en een kleiner levend wezen van het kleine. “En zij zagen de God van Israël” is precies, zoals ik gezegd heb.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“En onder Zijn voeten iets als een werk van saffierstenen”: als de glans van een goede steen die de Heilige, gezegend zij Hij, heeft bereid om het heiligdom te bouwen, zoals er staat (Jesaja 54:11): “En Ik zal je op saffieren grondvesten.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“En tot de edelen van de zonen van Israël”: dat zijn Nadab en Abihu. “Hij legde zijn hand niet”: die hen later, na die tijd, heeft weggenomen, en zij werden hier niet gestraft. Rabbi Josi zei: dit woord is hun lof, want er staat (Exodus 24:11): “En zij aten en dronken.” Hun ogen werden door dit licht gevoed. Rabbi Jehoeda zei: “Zij aten” is werkelijk eten, en zij voedden hun lichamen, en hier werden zij boven verbonden, mits zij daarna hun weg niet verlieten, zoals wij uitgelegd hebben.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Rabbi Elazar zei: Ook Israël werd op dat moment gereinigd, en de Sjechina werd aan hen verbonden, en dat bleef zo. De hele Tora was toen in één moment. En Israël zag in dat moment nooit meer iets dergelijks. Voor de komende tijd heeft de Heilige, gezegend zij Hij, bepaald Zich aan Zijn zonen te openbaren en al Zijn heerlijkheid oog in oog te tonen, zoals er staat (Jesaja 52:8): “Want oog in oog zullen zij zien, bij de terugkeer van JHWH naar Sion”, en er staat (Jesaja 40:5): “En de heerlijkheid van JHWH zal geopenbaard worden, en alle vlees zal samen zien, enzovoort.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Gezegend is JHWH tot in eeuwigheid. Amen en amen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261508,
+            "revision": 953347,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "“En JHWH sprak tot Mozes, zeggend: Spreek tot de zonen van Israël, dat zij voor Mij een offergave nemen van elke man wiens hart hem ertoe beweegt, enzovoort.” Rabbi Chija begon: (Psalm 135:4) “Want Jakob heeft Jah voor zich uitgekozen, Israël tot Zijn eigendom.” Hoe dierbaar zijn Israël voor de Heilige, gezegend zij Hij, dat Hij er behagen in schepte, zich aan hen wilde hechten en met hen wilde verbinden. Hij maakte hen tot een uniek volk in de wereld, zoals er staat (2 Samuël 7:23): “En wie is als Uw volk, als Israël, één volk op aarde?” Zij behagen Hem en hechten zich aan Hem. Dit is wat geschreven staat: “Want Jakob heeft Jah voor zich uitgekozen”, en er staat:…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "126b",
+      "title": "II 126b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… “Want het deel van JHWH is Zijn volk” (Deuteronomium 32:9). Hij gaf aan de andere volken machtige heersers die over hen werden aangesteld, en Hij nam Israël als Zijn deel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Sjimon begon: (Hooglied 6:10) “Wie is zij die opkomt als de dageraad, schoon als de maan, helder als de zon, ontzagwekkend als vaandels?” “Wie is zij”: het geheim van twee werelden die samen verbonden worden, en dat is de ene wereld en de andere wereld. “Wie” (mi): wij hebben al vastgesteld dat dit de hogere trede daarboven is, het begin dat in de vraag bestaat, en dat heet “mi”, zoals er staat (Jesaja 40:26): “Heft uw ogen omhoog en ziet: wie heeft deze geschapen?” “Is zij”: de lagere trede beneden, de lagere wereld. En beide zijn twee werelden in één verbinding, samengebonden in één knoop. “Die opkomt”: wanneer die beide samen verenigd zijn. “Als de dageraad”: wanneer de dageraad wil lichten, en daarna licht zij als de maan, wanneer het licht van de zon op haar schijnt, en daarna als de zon, wanneer de maan in volheid staat. “Ontzagwekkend”: sterk om alles te overwinnen, want dan heeft zij volheid en kracht om kracht te doen. Die kracht ontvangt zij uit de hogere wereld, door de hand van de volmaakte Jakob, die hen samen verbindt: hij verbindt hen samen boven en verbindt hen samen beneden. Vandaar kwamen de twaalf heilige stammen voort, naar het beeld van boven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Jakob, die volmaakt was, bracht liefde in de twee werelden, zoals wij uitgelegd hebben. Andere mensen die zo handelen, ontbloten naaktheid boven en beneden, veroorzaken haat in de twee werelden en veroorzaken scheiding. Dit is wat er staat (Leviticus 18:18): “En een vrouw bij haar zuster zult gij niet nemen als rivale”, want zij worden vijanden van elkaar. En als je zegt: “Rachel benijdde haar zuster” (Genesis 30:1), dan is dat zeker zo, want de onderste wereld heeft niet al haar begeerte, maar zij wil zijn zoals de hogere wereld, en om haar plaats te bepalen, op een andere plaats. De naijver van de schriftgeleerden vermeerdert de wijsheid, en hier de naijver van de schriftgeleerden: omdat er boek op boek is, vermeerderen zij de hogere wijsheid bij hen. (Variant: “En hierom voltooide Jakob …”)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En met dit alles voltooide Jakob hen zelfs niet zoals het hoort. De andere mensen in de wereld veroorzaken haat en scheiding en ontbloten alle naaktheden, de naaktheden van boven en van beneden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En in dit geheim zit het geheim van de naaktheden: de naaktheid van moeder en dochter, en alles is één geheim. “Wie is zij”: zij worden zusters genoemd, omdat zij in broederschap, liefde en verbondenheid van wil zijn, en zij worden moeder en dochter genoemd. Wie hun naaktheid ontbloot, heeft geen deel aan de komende wereld en geen deel aan het geloof.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kijk: “Want Jakob heeft Jah voor zich uitgekozen” is een hoog geheim boven. Wanneer hij volmaakt werd en “Israël” genoemd werd, was hij tot Zijn eigendom. Hij nam alles in alle richtingen, nam boven en nam beneden, en werd in alles volmaakt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Sjimon zei: Wij hebben geleerd dat, toen de Heilige, gezegend zij Hij, de wereld schiep, Hij graveerde met de graveringen van het geheim van het geloof, binnen verborgen, in hoge geheimen. Hij graveerde boven en graveerde beneden, en alles was één geheim: het geheim van de graveringen van de heilige Naam JHWH, die over de bovenste en de onderste zijden heerst. Door dit geheim werden de werelden volmaakt, de hogere wereld en de lagere wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "De hogere wereld werd volmaakt door het geheim van de yod, het eerste hoge punt, dat voortkomt uit het verborgene dat verscholen en bewaard is, dat niet gekend wordt, niet bekend is en niet begrepen wordt: de top van het geheim van Ein Sof. Uit dit verborgene schijnt één fijn en verborgen licht, dat alle lichten in zich omvat. Daarin sloeg wie niet sloeg, en lichtte op wie niet lichtte. Dan brengt één licht voort, dat genot is van genot, om zich te verlustigen, en het fijne en verborgen licht verbergt zich in dat licht.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "En dat licht, dat genot is van genot, verborgen, daarin werden zes tekens gevestigd en volmaakt die niet gekend zijn, behalve door dat fijne licht, toen het binnenging om het genot in het genot verborgen te worden, lichtend met licht. Dit licht dat uit het fijne licht voortkwam, is ontzagwekkend, kostbaar en zeer sterk. Het breidde zich uit en werd één wereld, die alle werelden verlicht: een verborgen wereld die helemaal niet gekend is. Daarin wonen zes myriaden duizenden, die bewoners zijn, en legers en hoge kampen.",
+          "notes": [],
+          "uncertainties": [
+            "“שית רבוא אלף” is in de bron niet eenduidig; ik heb de getalsaanduiding letterlijk gehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "En toen Hij die uitbracht en zij samen volmaakt werden, toen …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכו ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "127a",
+      "title": "II 127a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… is één verbinding, en dat is het geheim van de letter vav, die zich verbond in die verborgen wereld (in de bron staat hier: “hier ontbreekt iets”). Dan staat geschreven (Psalm 135:4): “Want Jakob heeft Jah voor zich uitgekozen”, wanneer de vav uitgaat en zich volmaakt uit de yod-hee; dan is Israël Zijn eigendom. De overige zonen van de wereld kregen geen toestemming zo op te stijgen, behalve tot Zijn eigendom, de plaats die alles neemt en verzamelt. Dit is de lagere trede, en uit deze nemen zij omhoog in het verborgene van de wil, maar niet in openbaarheid zoals Jakob nam. Dit is wat er geschreven staat: “En zij zullen Mij een offergave nemen.”",
+          "notes": [],
+          "uncertainties": [
+            "de bron markeert hier een lacune; ik heb die niet aangevuld."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“En zij zullen Mij een offergave nemen.” Rabbi Jehoeda begon: (Psalm 31:20) “Hoe groot is uw goedheid, die gij bewaard hebt voor wie U vrezen, gewerkt hebt voor wie bij U schuilen, tegenover de mensenkinderen.” Dit vers hebben wij al uitgelegd en besproken, maar dit geheim heeft de Heilige Lamp uitgelegd in de hoge geheimen. De hoge trede, die het geheim van de hogere wereld is, heet “Mi”; de lage trede, die het geheim van de lagere wereld is, heet “Mah”. En wij hebben geleerd: lees niet “Mah” maar “Me’a” (honderd), omdat alle hoge treden in hun volmaaktheid daar zijn. Waarom heet het dan “Mah”?",
+          "notes": [
+            "“De Heilige Lamp” is een eretitel van Rabbi Sjimon in de Zohar."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Maar hoewel het hogere aanzien zich uitstrekt, wordt het niet zichtbaar totdat het hier volmaakt is. Dit is het einde van alle treden, het eindpunt van alle uitstroming, en het staat in openbaarheid. Hoewel het meer openbaar is dan alles, blijft het bij de vraag “Mah”: wat heb je gezien, wat heb je geweten? Zoals er staat (Deuteronomium 4:16): “Want gij hebt geen enkele gedaante gezien.” Daarom “mah” (wat).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Rav tuvkha” (uw grote goedheid): dit is het fundament van de wereld die “grote goedheid” heet, zoals er staat (Jesaja 63:7): “en de grote goedheid voor het huis van Israël.” Omdat dit de grote goedheid is, wordt het eerste Licht eenvoudigweg “goed” genoemd, en hier zijn het mannelijke en het vrouwelijke samen verweven. “Die Gij verborgen hebt”: dit wordt verborgen, zoals het eerste Licht verborgen en verscholen werd. “Hebt gewerkt”: dit is hier het werk van alles, het werk van de hele wereld, het werk van zielen en geesten. In dit geheim heeft de Heilige, gezegend zij Hij, het werk van de hele wereld gemaakt, en dit geheim is: “In het begin schiep God de hemel en de aarde” (Genesis 1:1). In dit geheim werd de tabernakel gemaakt en gebouwd, naar het beeld van de hogere wereld en naar het beeld van de lagere wereld. Dit is wat er staat: “En zij zullen Mij een offergave nemen”: “Mij” en “offergave” zijn twee treden die één zijn, die samen verbonden zijn.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En zij zullen Mij een offergave nemen, enzovoort.” Rabbi Sjimon, Rabbi Elazar, Rabbi Abba en Rabbi Josi zaten op een dag onder de bomen, in de vlakte bij de zee van Genezareth. Rabbi Sjimon zei: Hoe mooi is deze schaduw die ons overdekt tussen de bomen! En wij moeten deze plaats versieren met woorden van de Tora.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Sjimon begon en zei: (Hooglied 3:9) “Een draagstoel heeft koning Salomo voor zich gemaakt van het hout van de Libanon.” Dit vers hebben wij al uitgelegd en besproken. Maar de “apirjon” (draagstoel) is het lagere paleis, dat gelijkt op het hogere paleis. De Heilige, gezegend zij Hij, noemde het de Tuin van Eden: die plantte Hij voor Zijn genot, en Zijn verlangen om Zich erin te verlustigen. Daarin zijn de zielen van de rechtvaardigen allemaal aanwezig, en in het beeld ervan zijn de zielen die in deze wereld geen lichaam hebben. Allen stijgen daar op en worden daar gekroond, en zij hebben plaatsen om te aanschouwen en te genieten in het hoge genot dat “de lieflijkheid van JHWH” heet. Daar worden zij vervuld van al het verlangen naar de heldere stromen van zuivere balsem.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“Balsem”: dit is het hoge paleis, verborgen en bewaard. “Apirjon”: dit is het lagere paleis, dat geen steun heeft totdat het gesteund wordt (variant: totdat het uit het hogere paleis wordt getrokken). Daarom is de letter samech aan alle zijden gesloten, zoals de letter mem aan de eindkant gesloten is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Wat is het verschil tussen dit en dat? Op het moment dat zij verborgen en verscholen is en in zich het hogere licht draagt, bevindt zij zich in de gedaante van de letter samech, verborgen in zich en daarin verscholen, om omhoog op te stijgen. En op het moment dat zij terugkeert en de vierde zet op een bouwwerk beneden om hen te voeden, bevindt zij zich in de gedaante van de letter mem, de vierde, verborgen naar de vier zijden van de wereld. Daarom is dit …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "127b",
+      "title": "II 127b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… balsem, en dit is het paleis.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "In de plaats van de twee letters samech-mem staat de yod, die in het geheim van het verbond verborgen is (variant: het geheim van het verbond dat daarin verborgen ligt), en die bestemd is alles te ontvangen: het geheim van de honderd zegeningen. Zestig tegenover de zes zijden die uit de samech voortkomen, en veertig tegenover de vier zijden van de wereld. Alles wordt voltooid tot honderd, en de yod voltooit het geheim van de honderd, zoals boven. Daarom is dit de balsem en dit het paleis.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Uit deze balsem komen stromen voort, en de hogere zielen die in deze wereld geen lichaam hebben, drinken van het licht dat uit die zuivere balsem voortkomt, en verlustigen zich in dit hoge genot. De zielen die opstijgen en neerdalen, die in deze wereld een lichaam hebben, stijgen op en drinken van dat licht van dit paleis, en dalen weer af. Deze geven en nemen: zij geven de geur van de goede daden die zij in deze wereld verrichten, en nemen van de geur die in de tuin is achtergebleven, zoals er staat (Genesis 27:27): “Als de geur van een veld dat JHWH gezegend heeft”, de geur die daar in dat veld is achtergebleven. En zij allen zijn in die tuin: deze verlustigen zich daarboven, en die verlustigen zich hier beneden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Koning Salomo maakte voor zich”: voor zichzelf. Als je zegt dat de zielen van de rechtvaardigen zich daarin verlustigen, en je zegt “voor zich”, dan is het hier zeker zo, want deze draagstoel en al die zielen van de rechtvaardigen staan er allemaal om door de Heilige, gezegend zij Hij, verlustigd te worden. “Koning Salomo”: de koning van zijn vrede, en dit is de hoge Koning. [En dit is reeds uitgelegd.] “De koning” zonder meer is de Messiaanse koning. Dit is de mannelijke wereld en dit is de vrouwelijke wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Van de cederhouten van de Libanon”: dat zijn de planten die de Heilige, gezegend zij Hij, uitgerukt en op een andere plaats geplant heeft. Zij worden “de cederhouten van de Libanon, die Hij geplant heeft” genoemd, en dit paleis werd niet gebouwd en niet volmaakt dan door hen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Verder: “van de cederhouten van de Libanon” zijn de zes dagen van de schepping, want elke dag brengt in dit paleis een ordening aan die daarvoor geschikt is. Eerste ordening: die ontsprong aan de rechterzijde, het verborgen eerste licht. Het werd aan de rechterzijde weggenomen en ging in dit paleis, door de hand van één fundament, en voerde daarin een werk uit. Daarna bracht dat paleis één beeld voort, naar de gedaante van dit licht. Dit is het geheim van wat geschreven staat (Genesis 1:3): “Er zij licht, en er was licht.” Toen Hij zei “Er zij licht”, waarom staat er dan “en er was licht”? De Schrift had alleen “en het werd zo” hoeven te schrijven. Wat betekent “en er was licht”? Maar dat licht bracht een ander licht voort dat zich aan hem vertoonde. Dit is de eerste dag van die cederhouten van de Libanon. Tweede ordening: die ontsprong aan de linkerzijde. Het water werd uitgespreid door de ontvlamming van het sterke vuur, en werd aan de linkerzijde weggenomen en ging in dit paleis, voerde daarin een werk uit en scheidde het water aan de rechterzijde van die wateren (aan de linkerzijde). Daarna bracht dat paleis één beeld voort naar zijn gelijkenis. Dit is het geheim van wat geschreven staat (Genesis 1:7): “Tussen de wateren die onder het uitspansel zijn en de wateren die boven het uitspansel zijn, en het werd zo.” Dit is de tweede dag van die cederhouten van de Libanon. Derde ordening: die ontsprong aan het midden en aan de rechterzijde (variant: en aan de linkerzijde), één derde dag die vrede in de wereld maakte, en vandaar werd het geheel naar alles getrokken. Die werkte in dit paleis en bracht het dier voort naar zijn soort, het dier voor vele werken, het dier dat zich openbaarde, en al het gras, de kruiden en de bomen in vele krachten. Zijn beeld bleef daar, en dat paleis bracht hetzelfde soort dier voort, precies in dezelfde gedaante. Dit is de derde dag, die uit beide zijden samengesteld is, van die cederhouten van de Libanon. Vierde ordening: die ontsprong, en het licht van de zon straalde om dit paleis in zijn duisternis te verlichten. Het ging erin om te verlichten, maar oefende er geen werking in uit tot de vijfde dag. Toen bracht dat paleis de zon voort, het licht dat er op de vierde dag in was binnengegaan, en dat paleis bracht dat beeld voort in precies dezelfde gedaante als dat licht. Dit is de vierde dag, één van die cederhouten van de Libanon. Vijfde ordening: die ontsprong, één van de trekkingen van wat wemelt …",
+          "notes": [],
+          "uncertainties": [
+            "de zin over wat vandaar “naar alles getrokken” werd, is in de bron niet eenduidig; de lezing is voorlopig."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכז ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "128a",
+      "title": "II 128a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… van het water, en voerde in dit paleis een werk uit om het licht van de ordening van de vierde dag voort te brengen. Ook voerde het in dit paleis een werk uit en bracht het dieren voort naar hun soort, die zich zo vertoonden. Deze dag verrichtte dat werk meer dan alle andere dagen, en alles hing ervan af tot de zesde dag. Die bracht uit het paleis voort al wat erin verborgen was, zoals geschreven staat (Genesis 1:24): “De aarde zal levende zielen voortbrengen naar hun soort, enzovoort.” Dit is de vijfde dag, één van die cederhouten van de Libanon. Zesde ordening: dit is de dag die dit hele paleis ordende; het heeft geen ordening en geen kracht dan door deze dag. Toen deze dag kwam, werd dit paleis versierd met vele geesten, vele zielen, vele mooie jonge vrouwen in hun gedaante, die bestemd waren om in het paleis van de Koning te wonen. Ook dit werd met schoonheid versierd, net als alle andere dagen die er in het begin waren. Hij ordende hen allen met één verlangen, in wil en vreugde: de ordening van boven en beneden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Toen werd dit paleis geheiligd met hoge heiligheden en met kronen getooid, totdat het opsteeg in de opstijging van de kroon der rust. Het heet de hoge naam, de heilige naam die de Sabbat is: de rust van alles, het verlangen van alles, de hechting van alles, van boven en beneden tezamen. Dan staat geschreven: “Een draagstoel heeft koning Salomo voor zich gemaakt van het hout van de Libanon” (Hooglied 3:9). Rabbi Sjimon zei: Wie dat paleis verdient, verdient alles. Hij verdient te rusten in de schaduw van de Heilige, gezegend zij Hij, zoals er staat (Hooglied 2:3): “In zijn schaduw verlangde ik en ik zat.” En nu wij in deze schaduw van rust zitten, moeten wij ons niet richten op iets anders dan op de schaduw van de Heilige, gezegend zij Hij, in dat paleis. En wij moeten deze plaats versieren met hogere kronen, totdat de bomen van dat paleis ontwaken om ons in een andere schaduw te komen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Sjimon begon eerst en zei: (Exodus 25:2) “Dat zij voor Mij een offergave nemen van elke man wiens hart hem ertoe beweegt: neem Mijn offergave.” “Dat zij voor Mij nemen”: wie zich wil bezighouden met een gebod en zich daarin wil richten op de Heilige, gezegend zij Hij, moet dat niet leeg en zonder vergoeding doen, maar hij moet er zich naar behoren voor inzetten, naar zijn kracht. Dit woord hebben wij op vele plaatsen uitgelegd: het is passend dat de mens de inzet van de Heilige, gezegend zij Hij, aanneemt, zoals er staat (Deuteronomium 16:17): “Ieder naar de gave van zijn hand.” En als je zegt: er staat (Jesaja 55:1): “Komt, koopt en eet, koopt zonder geld en zonder prijs, wijn en melk”: dat gaat over de inzet die “zonder geld” is, de inzet van de Heilige, gezegend zij Hij. Maar de inzet van de Heilige, gezegend zij Hij, die in de daad bestaat, mag niet voor niets of leeg worden aangenomen, omdat men met dat werk niet verdient om de geest van heiligheid op zich af te trekken, behalve tegen volledig loon. De inzet in de Tora: wie die wil, verdient die; de inzet van de Heilige, gezegend zij Hij, om Hem te kennen: wie die wil, verkrijgt die zonder enige beloning.",
+          "notes": [],
+          "uncertainties": [
+            "de bron wisselt hier tussen de inzet in de daad (tegen volledig loon) en de inzet in de Tora (zonder loon); de scheiding die ik maak volgt de tekst, maar de precieze afbakening is niet zeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "In het boek van de tovenaars dat Asmodai aan koning Salomo leerde: wie zich ervoor wil inzetten om een onreine geest weg te voeren en een andere geest te onderwerpen, moet die handeling met volledige betaling verwerven, in alles wat zij van hem vragen, klein of groot. Want de onreine geest is altijd beschikbaar voor wie gratis of leeg komt, en wordt voor niets verkocht. Hij overvalt de mensenkinderen om over hen te heersen, en verleidt hen om bij hem te wonen met vele verleidingen, op vele wegen leidt hij hen af naar de plaats van zijn woning.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Maar de heilige geest is niet zo: hij komt alleen tegen volledig loon, met veel inzet, met de reiniging van het eigen lichaam en van de eigen woning, en met de wil van het hart en de ziel. En als men hem zover kan krijgen dat hij zijn woning bij hem vestigt, moet men ondanks dit alles op een rechte weg gaan, zonder af te wijken naar rechts of naar links. Anders trekt hij zich van hem terug en verwijdert hij zich, en hij kan hem niet meer bewegen zoals voorheen. Daarom staat geschreven: “Dat zij voor Mij een offergave nemen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“Van elke man”: van wie “man” genoemd wordt, die over zijn neiging gezegevierd heeft. En wie over zijn neiging zegeviert, wordt “man” genoemd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“Wiens hart hem ertoe beweegt”: maar wat betekent “wiens hart hem beweegt”? Maar …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "128b",
+      "title": "II 128b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… dat de Heilige, gezegend zij Hij, daarin behagen schept. Zoals er staat: “Tot U zegt mijn hart” (Psalm 27:8), “De rots van mijn hart” (Psalm 73:26), “Een goed hart” (Spreuken 15:15), “Zijn hart werd goed” (Ruth 3:7). Al deze dingen worden over de Heilige, gezegend zij Hij, gezegd. Zo ook hier: “wiens hart hem beweegt”, neem daarvan Mijn offergave, want het bevindt zich daar en niet op een andere plaats.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "En hoe weten wij dat de Heilige, gezegend zij Hij, daarin behagen schept en Zijn woning daarin vestigt? Wanneer wij zien dat het verlangen van die mens, in vreugde en in het verlangen van het hart, om de Heilige, gezegend zij Hij, na te jagen en zich er met hart, ziel en wil naar te richten: dan weten wij zeker dat de Sjechina daar woont. Dan moeten wij die mens kopen tegen volledige betaling, om ons bij hem te voegen en van hem te leren. Daarom zeiden de oudsten: “Verwerf voor jezelf een metgezel.” Tegen volledige betaling moet men hem kopen, om de Sjechina te verdienen. Zo moet ook de rechtvaardige de schuldige nastreven en hem kopen tegen volledige betaling, opdat diens onreinheid van hem vergaat, de andere kant wordt onderworpen, en hij voor zichzelf het zijne doet, zodat het hem wordt toegerekend alsof hij hem geschapen heeft. Dit is de lof waardoor de eer van de Heilige, gezegend zij Hij, meer verheven wordt dan elke andere lof. Deze verheffing is meer dan alle andere, want hij maakt de andere kant onderdanig en verheft de eer van de Heilige, gezegend zij Hij. Daarom staat over Aäron geschreven: “En velen bracht hij terug van de ongerechtigheid” (Maleachi 2:6), en er staat: “Mijn verbond was met hem” (Maleachi 2:5).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kijk: wie iemand vasthoudt die slecht is (en hem terugbrengt) en zich inspant om hem de slechte weg te doen verlaten, die stijgt op in drie opstijgingen, zoals geen andere mens opstijgt. Hij veroorzaakt dat de andere kant onderworpen wordt, veroorzaakt dat de Heilige, gezegend zij Hij, in Zijn glorie verheven wordt, en veroorzaakt dat de hele wereld in haar bestaan standhoudt, boven en beneden. Over deze mens staat geschreven: “Mijn verbond was met hem, het leven en de vrede” (Maleachi 2:5). Hij zal kinderen van zijn kinderen zien, hij verdient deze wereld en hij verdient de komende wereld. Geen rechters van oordelen kunnen hem in deze wereld veroordelen, en in de komende wereld gaat hij binnen door de twaalf poorten, en niemand kan iets tegen hem doen. Daarom staat geschreven (Psalm 112:2–3): “Zijn zaad zal machtig zijn op aarde; het geslacht van de oprechten zal gezegend worden. Rijkdom en bezit zijn in zijn huis, en zijn gerechtigheid staat voor eeuwig. Het licht rijst in het duister op voor de oprechten, enzovoort.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "In de hoge Idra staan drie kleuren, en zij flakkeren in één vlam. Die vlam komt voort uit de zuidzijde, die de rechterzijde is. Deze kleuren verdelen zich in drie zijden: één stijgt omhoog, één daalt af, en één is zichtbaar en verborgen wanneer de zon schijnt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "De ene kleur die opstijgt, komt naar buiten. Die kleur is wit, witter dan elke andere witheid. Zij ging in die vlam, kleurde een weinig en kleurde toch niet, en die kleur bleef boven op het hoofd van die Idra.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "En op het moment dat Israël het huis van de samenkomst binnengaat en zijn gebeden bidt, wanneer zij bij de verlossing komen en de verlossing aan het gebed koppelen, dan stijgt deze witte kleur op boven het hoofd van de Idra en wordt daar een kroon (variant: die blijft). Een heraut gaat naar buiten en zegt: “Gelukkig zijn gij, heilig volk, die goed doen voor de Heilige, gezegend zij Hij.” Dit is het geheim van “en wat goed is in Uw ogen heb ik gedaan” (Jesaja 38:3), omdat de verlossing aan het gebed is gekoppeld. Want op dat moment, wanneer zij bij de lofprijzingen tot de Allerhoogste God komen, stijgt die kleur op het hoofd van die Idra, en deze rechtvaardige wordt gewekt om zich op de plaats waar dat nodig is te verenigen, met liefde, vriendelijkheid, vreugde en wil. Alle takken verenigen zich in één verlangen, de hogere met de lagere, en alle lampen branden en vlammen. Allen zijn in één verbinding in deze rechtvaardige die “goed” genoemd wordt, zoals er staat (Jesaja 3:10): “Zegt van de rechtvaardige dat hij goed is.” Dit verbindt hen allen in één verbinding.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Dan fluistert alles boven, en beneden met kussen van verlangen, en de zaak blijft staan in de verbinding van het huis van de Idra. Zodra zij bij “Vrede stichten” komen, verricht die rivier die uit Eden voortkomt zijn werk in deze Idra. Dan moeten allen voor de Koning naar buiten gaan, en het is voor niemand, mens of ander, nodig daar aanwezig te zijn, of vragen te stellen, …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכח ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "129a",
+      "title": "II 129a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… maar men moet op het gezicht vallen. Waarom? Omdat dat moment het moment van de dienst was. Ieder mens moet zich voor zijn Heer nederigen en zijn gelaat met veel verlangen bedekken, en zijn ziel opnemen in die dienst der zielen, omdat die Idra zich van boven en van beneden verenigt, in zielen en geesten. Dan blijft die andere kleur, die naar beneden afdaalt, staan en houdt zich vast aan de zoom van deze Idra.",
+          "notes": [],
+          "uncertainties": [
+            "het woord “שמושא” kan “dienst” of “zon” betekenen; hier is “dienst” gekozen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "En een heraut gaat naar buiten, roept en zegt: “Hoge en lage wezens, getuigt een getuigenis: wie is het die de zielen heeft gemaakt en de schuldigen verdienstelijk heeft gemaakt, die met de kroon van het koningschap op zijn hoofd bekroond moet worden, en die nu voor de Koning en de Koningin moet verschijnen, want de Koning en de Koningin vragen naar hem.”",
+          "notes": [],
+          "uncertainties": [
+            "de zinsnede over het maken van de zielen en het verdienen voor de schuldigen is in de bron dubbelzinnig; ik heb de letterlijke lezing aangehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Dan treden twee getuigen op, uit de ogen van JHWH die de hele wereld doorzoeken, die achter het voorhangsel staan, en zij getuigen dit getuigenis en zeggen: “Zie, wij getuigen van die-en-die, zoon van die-en-die: gelukkig zijn deel, want zijn vader wordt om hem ten goede gedacht. Deze heeft hier beneden de zielen gemaakt, de zielen van de schuldigen die van de andere kant waren.” Toen werd de Heilige, gezegend zij Hij, verheerlijkt in volkomen vreugde.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Op dat moment treedt er een engel op die bewaarder is van de beelden van de rechtvaardigen, door het geheim van de dienst der letters, dat “Jehoediam” heet, met de kroon van de heilige Naam. De Heilige, gezegend zij Hij, geeft hem een wenk, en hij brengt het beeld van die mens die de zielen van de schuldigen heeft gemaakt, en dat beeld wordt voor de Koning en de Koningin gesteld. En ik getuig tegen hemel en aarde dat op dat moment dat beeld hem wordt overgegeven. Er is geen rechtvaardige in deze wereld wiens beeld niet boven gegraveerd is onder de hand van die engel. In zijn hand worden zeventig sleutels overgedragen, waarmee alle schatten van zijn Heer geopend worden. Dan zegent de Koning dat beeld met alle zegeningen waarmee Hij Abraham zegende, toen die de zielen van de schuldigen maakte.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En de Heilige, gezegend zij Hij, geeft een wenk aan vier hoge legers, die dat beeld meenemen en met hem meegaan, en hij gaat binnen in zeventig verborgen werelden die geen ander mens verdiend heeft, behalve die verborgen zijn voor hen die hun eigen zielen schuldig gemaakt hebben. En als de mensenkinderen wisten hoeveel voordeel de rechtvaardigen daarmee verwerven, en hoeveel verdienste zij voor hen verwerven wanneer zij dat verdienen, dan zouden zij hen volgen en achterna jagen zoals men achter het leven aanjaagt.",
+          "notes": [],
+          "uncertainties": [
+            "de variant “wat de rechtvaardigen betreft” en de zinsbouw van deze passage zijn onzeker; de vertaling volgt de hoofdlezing."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "De arme verdient voor de mensenkinderen veel goeds, veel verborgen hoge schatten, en is niet zoals wie de schuldige verdient. Wat is het verschil tussen dit en dat? Wie de arme volgt, maakt het leven van zichzelf volkomen en maakt dat hij blijft bestaan, en door hem verdient hij veel goeds voor die wereld. Maar wie de schuldige volgt, maakt het nog volkomener: hij maakt de andere kant, de “vreemde goden”, onderworpen en laat haar niet heersen, en neemt haar heerschappij weg. Hij maakt dat de Heilige, gezegend zij Hij, op Zijn troon van heerlijkheid wordt verheven, en hij maakt van de schuldige een andere ziel. Gelukkig is zijn deel.",
+          "notes": [],
+          "uncertainties": [
+            "“מסכנא” kan “de arme” maar ook “de nederige” betekenen; de vertaling houdt het bij “de arme”."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Een andere kleur die zichtbaar en onzichtbaar is: op het moment dat Israël het heilige deel van de Sidra bereikt, komt die verborgen kleur tevoorschijn. Dit is de heiligheid die Israël meer heiligt dan de hogere engelen die met hen samen zijn. Die kleur straalt en wordt zichtbaar op het moment dat Israël die heiligheid heiligt, totdat Israël eindigt (variant: want Israël eindigt voordat de engelen letten op …), opdat de hogere engelen niet letten, hen niet boven straffen en niet tegen hen aanklagen. Dan gaat een heraut naar buiten en zegt: “Hoge en lage wezens, luistert: wie is de hoogmoedige in de woorden van de Tora? Wie is degene die al zijn woorden tot hoogmoed verheft in de woorden van de Tora? Want wij hebben geleerd: een mens moet in deze wereld nederig zijn in de woorden van de Tora, want er is geen hoogmoed in de Tora dan in de komende wereld.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "In deze heiligheid moeten wij ons bewaren en haar verbergen in het verstand (binah), opdat wij binnen heiligheid geheiligd worden, aan begin en aan eind, meer dan de heiligheden die de hogere engelen daarbij zeggen. De heiligheid die wij heiligen met de lof die wij de hogere engelen toezingen, en vanwege deze lof laten zij ons de hoge poorten binnengaan. Daarom zeggen wij deze Kedusha …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קכט א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    }
+  ]
+}

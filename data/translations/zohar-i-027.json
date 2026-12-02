@@ -1,0 +1,928 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 1,
+  "chapters": [
+    {
+      "id": "219a",
+      "title": "I 219a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…het lichaam, want er staat geschreven (Job 14:22): “Alleen zijn vlees heeft pijn om hem, en zijn ziel treurt om hem.” De ziel ging en zat in haar huis; zij zag dat allen bedroefd waren en rouwden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Er is geleerd: Na zeven dagen is het lichaam weer zoals het was, en zijn ziel keert terug naar haar plaats; zij gaat naar de grot van Machpela, ziet wat zij ziet, en gaat naar de plaats waar zij binnenging, totdat zij de hof van Eden bereikt. Zij nadert de cherubim en het vlammende zwaard dat beneden in de hof van Eden is; als zij verdienstelijk is om binnen te gaan, gaat zij binnen.",
+          "notes": [],
+          "uncertainties": [
+            "Het werkwoord bij de cherubim en het zwaard (ערעת) is onzeker; hier gelezen als “nadert”."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Er is geleerd: Er zijn vier steunpilaren gereed, en één gestalte van het lichaam is in hun handen; zij kleedt zich daarin met vreugde en blijft in die woning van de hof van Eden beneden, tot de tijd waarop over haar het besluit wordt uitgeroepen door de herold. Er verschijnt een zuil van drie kleuren; die zuil heet de standplaats van de berg Sion, zoals geschreven staat (Jesaja 4:5): “Dan zal de JHWH over de hele standplaats van de berg Sion en over haar samenkomsten een wolk schepen overdag, en rook, enzovoort.” Zij stijgt via die zuil op naar de poort van de gerechtigheid, waar Sion en Jeruzalem zijn. Als zij verdienstelijk genoeg is om hoger op te stijgen, dan is haar deel goed en haar genot, om zich te hechten in het lichaam van de Koning. En als zij niet verdienstelijk genoeg is om hoger op te stijgen, dan staat geschreven (Jesaja 4:3): “En wie in Sion is overgebleven en wie in Jeruzalem is achtergebleven, zal heilig genoemd worden.” En als zij verdienstelijk genoeg is om hoger op te stijgen, is zij gezegend die de eer van de Koning verdient en wordt verkwikt in de hoge verrukking, boven de plaats die de hemelen wordt genoemd, zoals geschreven staat (Jesaja 58:14): “Dan zult gij u verlustigen in de JHWH,” juist in de JHWH zelf. Gezegend is het deel van wie deze goedertierenheid verdient, zoals geschreven staat (Psalm 108:5): “Want Uw goedertierenheid is groot boven de hemelen.” Maar is die dan op de hemelen? Er staat toch geschreven (Psalm 57:11): “Want Uw goedertierenheid reikt tot de hemelen.” Rabbi Josi zei: Er is goedertierenheid en er is goedertierenheid, een hoge goedertierenheid en een lage goedertierenheid. De hoge goedertierenheid is boven de hemelen. De lage goedertierenheid is wat geschreven staat (Jesaja 55:3): “De trouwe genaden aan David”; en over die staat geschreven: “tot de hemelen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Er is geleerd: Rabbi Jitschak zei: Er staat geschreven (Psalm 113:9): “De moeder van de kinderen is blij, halleluja.” Laat ik weten wie de kinderen zijn. Rabbi Sjimon zei: Wij hebben geleerd dat de Heilige, gezegend zij Hij, twee zonen heeft, één mannelijk en één vrouwelijk. De mannelijke gaf Hij aan Jakob, zoals geschreven staat (Exodus 4:22): “Jisraël is Mijn zoon, Mijn eerstgeborene,” en er staat (Jesaja 49:3): “Jisraël, door wie Ik Mij zal verheerlijken.” De vrouwelijke gaf Hij aan Abraham, zoals geschreven staat (Genesis 24:1): “En de JHWH zegende Abraham in alles.” Zij was een dochter voor Abraham, en haar naam was “in alles” (ובכל). En de moeder, de vierde, boven hen, voedt hen; daarover staat geschreven (Deuteronomium 22:6): “Neem de moeder niet met de kinderen.” Wij hebben geleerd: een mens mag zijn zonden beneden niet vermeerderen, opdat de moeder niet van de kinderen wegtrekt; en er staat geschreven (Leviticus 18:7): “Uw moeder is het; gij zult haar naaktheid niet ontbloten.” Wee wie de naaktheid ontbloot.",
+          "notes": [],
+          "uncertainties": [
+            "“De vierde” (ואימא רביעא) is onduidelijk; letterlijk weergegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Wanneer de mensen zich bekeren en in verdienste toenemen voor de Heilige, gezegend zij Hij, en de moeder terugkeert en op de kinderen gaat wonen, dan wordt het terugkeer (tesjoeva) genoemd. Wat is tesjoeva? Dit is de terugkeer van de moeder, die terugkeert tot haar standvastigheid. Dan staat geschreven (Psalm 113:9): “De moeder van de kinderen is blij”: de moeder van de kinderen, zeker. Daarom mag niemand van vruchtbaarheid en vermenigvuldiging worden vrijgesteld, totdat hij een zoon en een dochter heeft voortgebracht.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Er is geleerd: Rabbi Jitschak zei: Er staat geschreven (Psalm 27:4): “Om de lieflijkheid van de JHWH te aanschouwen en in Zijn tempel te onderzoeken.” Het verlangen van de rechtvaardigen is dit te zien (Zohar Chadasj, 33: “noam Hasjem”). Maar u zegt: “op de JHWH”? Rabbi Sjimon zei: Het is allemaal één. Er staat geschreven “de lieflijkheid van de JHWH”, die van de Oude Heilige (Atika Kadisja) naar deze hemelen komt; en het verlangen van de rechtvaardigen is zo, zeker. Over de hemelen staat geschreven: “Dan zult gij u verlustigen in de JHWH.” Gezegend is het deel van wie het verdient; zij zijn zeker weinigen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Er is geleerd: Rabbi Sjimon zei: Er staat geschreven (Hooglied 1:6): “De zonen van mijn moeder werden boos op mij; zij stelden mij aan als hoedster van de wijngaarden.” “De zonen van mijn moeder,” zoals geschreven staat (Klaagliederen 2:1): “Hij heeft van de hemel op de aarde geworpen.” Want toen de Heilige, gezegend zij Hij, Zijn huis beneden wilde verwoesten en Jisraël onder de volken wilde verbannen, ging de Heilige, gezegend zij Hij, van dat land voorbij en trok Hij Zich ervan terug, zoals geschreven staat (Exodus 2:4): “en zijn zuster stond van verre.” Toen dit land van de hemelen daarboven verwijderd raakte, werd dit land beneden verwoest, en Jisraël werd onder de volken verstrooid. Sprak Knesset Jisraël (de gemeenschap van Israël): Wie heeft mij dit gedaan, en wie heeft mij dit aangedaan? De zonen van mijn moeder, die boos op mij werden en zich van mij verwijderden. De zonen van mijn moeder, zeker.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Josi was onderweg, en Rabbi Chijja bar Rav was bij hem. Terwijl zij liepen, zei Rabbi Josi tegen Rabbi Chijja: Zie je wat ik zie? Hij zei tegen hem: Ik zie een man in de rivier, en op een vogel…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "219b",
+      "title": "I 219b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…zijn hoofd, en een hagedis in de mond van de vogel; hij at en verscheurde met zijn poten, en die man liet stemmen horen en schreeuwde, en wij weten niet wat hij zegt. Hij zei: Laten wij naar hem toe gaan en luisteren. Hij zei: Ik ben bang om dichterbij te komen. Hij zei tegen hem: Is dat een mens op deze plek? Maar het is een raadsel van wijsheid, dat de Heilige ons heeft gegeven; kom naar hem toe. Zij luisterden naar wat hij zei: “Kroon, kroon: twee zonen wonen buiten (andere lezing: zij wonen buiten), geen rust en geen ruimte, totdat de ochtend in Caesarea wordt geworpen.”",
+          "notes": [],
+          "uncertainties": [
+            "“Hagedis” voor het Aramese ועלעא is niet zeker. “Caesarea” (קיסרא) is vermoedelijk een plaatsnaam, maar kan ook een ander woord zijn."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Josi weende en zei: Dit is wat wij hebben geleerd: “De zonen van mijn moeder werden boos op mij, enzovoort.” Waarom? Omdat ik mijn eigen wijngaard niet heb bewaakt. Hij zei: Zeker, de ballingschap is voortgezet; en daarom worden de vogels des hemels (andere lezing: die) niet verjaagd, totdat de heerschappij van de volken, de afgodendienaars, uit de wereld verdreven wordt. En wanneer komt die dag? Wanneer de Heilige, gezegend zij Hij, zijn oordeel in de wereld wakker maakt, zoals geschreven staat (Zacharia 14:7): “En het zal één dag zijn, die bekend is bij de JHWH, niet dag en niet nacht.” Terwijl zij liepen, hoorden zij een stem die zei: De verbranding van de Kopt (Egypte) is aan de beurt in Zijn oordeel. Er kwam een vlam uit die die vogel verbrandde. Hij zei: Zeker, zoals geschreven staat (Daniël 7:11): “En zijn lichaam werd gegeven tot verbranding door het vuur.”",
+          "notes": [],
+          "uncertainties": [
+            "“Kopt (Egypte)” voor קופטירא is een gok; de bron is hier onduidelijk."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Josi zei: De Heilige, gezegend zij Hij, openbaart Zich aan Jisraël alleen op een tijd dat er geen trouw tussen hen te vinden is. Wanneer de trouw tussen hen ontbreekt, wordt het zo gevonden in alles, zoals geschreven staat (Jesaja 28:18): “En uw verbond met de dood zal worden tenietgedaan.” Rabbi Chijja zei: Wat betekent wat geschreven staat (Jesaja 25:8): “Hij zal de dood voor altijd verslinden”? Hij zei tegen hem: Wanneer de Heilige, gezegend zij Hij, Zijn rechterhand wakker maakt, dan wordt de dood uit de wereld verbannen. Maar deze rechterhand wordt niet wakker, behalve wanneer Jisraël de rechterhand van de Heilige, gezegend zij Hij, wakker maakt. En wat is dat? De Tora, zoals erover geschreven staat (Deuteronomium 33:2): “Uit Zijn rechterhand een vurige wet voor hen.” Op die tijd (Psalm 118:15-17): “De rechterhand van de JHWH doet dapper, enzovoort. Ik zal niet sterven, maar leven en de werken van JAH vertellen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Er is geleerd: Die gelukkige aan wie de Heilige, gezegend zij Hij, een welbehagen had, over wie dertig dagen lang een herold uitroept onder de rechtvaardigen in de hof van Eden. Alle rechtvaardigen verheugen zich; alle rechtvaardigen komen en versieren de plaats van die rechtvaardige, totdat hij komt om zijn woning onder hen te betrekken. En als hij een schuldige is, roept de herold over hem in de Gehinnom dertig dagen, en alle schuldigen zijn bedroefd; allen roepen wee, want een nieuw oordeel is nu ontwaakt om de wil van die en die; de vele beulen van de wet komen tegenover hem samen en roepen wee over hem: “Wee de goddeloze, wee zijn buur.” Allen roepen en zeggen (Jesaja 3:11): “Wee de goddeloze, het gaat slecht met hem, want wat zijn handen hebben verdiend, zal hem worden aangedaan.” Wat betekent “wat zijn handen verdiend hebben”? Rabbi Jitschak zei: Om hem op te nemen die zijn hand misbruikt, om (zijn) zaad leeg uit te werpen en te verwoesten. Want wij hebben geleerd: ieder die zijn zaad leeg uitwerpt, wordt slecht genoemd en ziet het aangezicht van de Sjechina niet, zoals geschreven staat (Psalm 5:5): “Want Gij zijt geen God die aan goddeloosheid welbehagen heeft; de kwaaddoener zal niet bij U verblijven.” En er staat (Genesis 38:7): “En Er, de eerstgeborene van Juda, was kwaad.” Ook hier: wee de goddeloze, het kwaad, wee die schuldige die kwaad is, die zichzelf kwaad maakte. “Want wat zijn handen verdiend hebben, zal hem worden aangedaan”: om hem op te nemen die zijn hand misbruikt, om (zijn) zaad leeg uit te werpen en te verwoesten. En deze wordt in die wereld het meest door kwellingen geplaagd, meer dan alle anderen.",
+          "notes": [],
+          "uncertainties": [
+            "“De beulen van de wet” (גרדינין דנמוסין) is een letterlijke weergave; de precieze functie is niet zeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie: Er staat geschreven “wee de goddeloze, het kwaad”. Aangezien er staat “wee de goddeloze”, waarom “het kwaad”? Maar zoals wij zeggen: hij heeft zichzelf kwaad gemaakt; en er staat “het kwaad zal niet bij U verblijven”. Alle anderen stijgen op, en deze stijgt niet op. En als je zegt: de andere schuldigen die mensenkinderen doodden, let op, zij stijgen allen op, en hij stijgt niet op. Waarom? Zij doodden andere mensenkinderen, maar deze doodde zijn eigen kinderen, en hij vergoot veel bloed. Kom en zie: bij de andere schuldigen van de wereld staat niet geschreven “het was kwaad in de ogen van de JHWH”, maar hier staat geschreven “het was kwaad in de ogen van de JHWH wat hij deed” (Genesis 38:10). Waarom? Omdat geschreven staat: “en hij verdierf de aarde” (Genesis 38:9). Wij hebben geleerd: Rabbi Jehoeda zei: Er is geen zonde in de wereld waarvoor geen berouw bestaat, behalve deze; en er zijn geen schuldigen die het aangezicht van de Sjechina niet zien, behalve deze, zoals geschreven staat: “het kwaad zal niet bij U verblijven,” helemaal niet.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Jitschak zei: Gezegend zijn de rechtvaardigen in deze wereld en in de komende wereld. Over hen staat geschreven (Jesaja 60:21): “En uw volk, allen zijn rechtvaardigen; voor altijd zullen zij het land erven.” Wat betekent “voor altijd zullen zij het land erven”? Rabbi Jehoeda zei: Zoals geschreven staat (Psalm 116:9): “Ik zal wandelen voor het aangezicht van de JHWH in het land der levenden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "(Wajechi Jaäqov) in hun lichamen. Daarom moet een mens er niet naar streven dat zijn schaduw zich vermengt met de schaduw van de afgodendienaars, omdat dit heilig is en dat onrein.",
+          "notes": [],
+          "uncertainties": [
+            "“(Wajechi Jaäqov)” is een verwijzing naar de parasjah; de zin “in hun lichamen” is in de bron niet helder."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף ריט ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "220a",
+      "title": "I 220a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Kom en zie wat er tussen Jisraël en de volken, de afgodendienaars, verschil is. Wanneer bij Jisraël een mens sterft, is hij onrein voor het hele lichaam, en het huis is onrein. Maar het lichaam van een heiden die afgoden dient, verontreinigt anderen niet, en zijn lichaam (andere lezing: en het huis) wordt niet onrein wanneer hij sterft. Waarom? Bij Jisraël: op het moment dat hij sterft, trekken alle heiligheden van zijn Heer zich van hem terug; en wanneer die heilige schaduw van hem wegtrekt, trekt de heilige geest van hem weg, en het lichaam blijft onrein. Maar de afgodendienaar is niet zo: in zijn leven is hij van alle kanten onrein; zijn schaduw is onrein en zijn geest is onrein, en omdat deze onreinheden in hem wonen, is het verboden hem te naderen. Wanneer hij sterft, gaan al die onreinheden van hem weg, en het lichaam blijft zonder onreinheid om te verontreinigen. En ofschoon hun lichaam onrein is, zowel in hun leven als in hun dood, hebben zij in hun leven, zolang die onreinheden bij hen worden gevonden, de kracht om anderen te verontreinigen. Maar in hun dood, wanneer al die onreinheden van hen zijn weggegaan, kunnen zij niet meer verontreinigen. Jisraël daarentegen kan anderen verontreinigen, omdat alle heiligheden van hem wegtrekken en de Andere Kant (Sitra Achra) op hem rust.",
+          "notes": [],
+          "uncertainties": [
+            "Het woord צולמא (schaduw of beeld) is hier met “schaduw” weergegeven; de context laat ook “beeld” toe."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie: deze heilige schaduw, wanneer een mens gaat en groeit en zijn gedaante uit dit gelaat wordt gevormd, wordt een andere schaduw, en zij verbinden zich samen, en de ene neemt de andere over. Op het moment dat er twee schaduwen worden gevonden, is de mens bewaakt en zijn lichaam standvastig, en zijn geest woont erin. Wanneer zijn dagen naderen, gaan zij van hem weg, en de ene stijgt op naar de andere, en de mens blijft onbewaakt. Dan (Hooglied 2:17): “Totdat de dag ademt en de schaduwen vluchten.” Twee.",
+          "notes": [],
+          "uncertainties": [
+            "Het slotwoord “twee” (תרי) is onduidelijk; mogelijk een verwijzing naar de twee schaduwen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kom en zie: wanneer het oordeel in de wereld wakker wordt en de Heilige, gezegend zij Hij, op de troon van het oordeel zit om de wereld te richten, moet de mens het berouw (tesjoeva) wakker maken, om zich af te keren van zijn schuld (andere lezing: van zijn zonden). Want op die dag worden de briefjes geschreven, en alles wordt gevonden in de rechtbank; hier staat het geschreven. Als de mens verdient zich tot zijn Heer te keren, worden de briefjes die over hem zijn gescheurd. Daarna komt de Heilige voor de mens met de Grote Verzoendag, de dag van berouw. Als hij zich van zijn zonden goed bekeert … en als hij het niet doet, gebiedt de Koning de briefjes te verzegelen. Wee, want het berouw moet van hem worden weggenomen. Als hij verdient berouw te hebben maar het niet volledig en naar behoren doet, wordt het voor hem uitgesteld tot de laatste dag van het feest, Atzeret, de achtste dag na het loofhuttenfeest. En als hij volledig berouw heeft voor zijn Heer, worden zij gescheurd. En als hij het niet verdient, gaan die briefjes uit het huis van de Koning en worden zij in de hand van de bewaker overgegeven, en het oordeel wordt voltrokken, en de briefjes keren niet meer terug naar het huis van de Koning. Dan gaan de schaduwen van hem weg en worden niet bij hem gevonden; zodra zij van hem zijn weggegaan, zal zeker het zegel van de Koning over hem worden gezet, en hij zal de beker van de dood proeven. En in die nacht van het laatste feest worden de bewakers aangesteld en de briefjes weggenomen; na het wegnemen daarvan gaan de schaduwen weg en worden niet gevonden (andere lezing: als zij worden gevonden, worden zij bedroefd; er gaat ziekte over hem heen, enz.). Wanneer zij bij hen worden gevonden, en de hand (ידי) bij hen wordt gevonden, dan is er een zwaarder oordeel, of het oordeel gaat over hem heen en er zijn kwade plagen in hun ergere vorm; en dit hebben wij al uitgelegd.",
+          "notes": [],
+          "uncertainties": [
+            "De zinnen over “de hand” (ידי) en “(יעדי)” zijn in het Aramees onzeker; de vertaling houdt zich aan de letterlijke woorden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "In de oude boeken zeggen zij meer: wanneer het hoofd verzwakt en het lichaam wordt gevonden, worden zijn kind of zijn vrouw gevonden en hij sterft; en deze woorden gelden wanneer hij de hele tijd niet terugkeerde in berouw. Maar als hij terugkeert, zal hij de smaak van de dood proeven en genezen; en als het lichaam niet wordt gezien en het hoofd wordt gevonden, stijgen zij op en blijft hij bestaan; en deze woorden gelden wanneer het kleine kind in zijn macht is. En als zijn handen zijn beschadigd, zijn werken beschadigd, zijn voeten: plagen achtervolgen hem; de schaduw vlucht en keert terug, vlucht en keert terug. Over hem staat geschreven (Deuteronomium 28:67): “’s Morgens zult gij zeggen: Och of het avond was!” En dit geldt wanneer de maan schijnt en de nacht door het licht wordt bereid. Maar de zalige vromen zien elke dag in hun hart alsof zij die dag uit de wereld vertrekken, en zij brengen volmaakt verlangen voor hun Heer, en zij zullen niets anders nodig hebben. Gezegend is hun deel in deze wereld en in de komende wereld.",
+          "notes": [],
+          "uncertainties": [
+            "De zinnen over hoofd, lichaam en kind zijn in het Aramees beknopt; de vertaling houdt zich dicht bij de woorden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie (Jesaja 43:7): “Al wie naar Mijn naam genoemd is.” Hoe hoog zijn de werken van de Heilige Koning! Want in de werken (andere lezing: schepselen) die Hij beneden maakt, bindt Hij hen aan hoge woorden van boven; en wanneer zij die beneden nemen en daarmee een werk verrichten, wordt dat van boven gewekt: het werk van boven waaraan het is verbonden, zoals hysop en cederhout … en dit hebben wij al uitgelegd …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "220b",
+      "title": "I 220b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "… woorden. Sommige daarvan zijn verbonden met de heilige Naam, zoals de lulav, de etrog, de mirte en de wilg, die allen van boven met de heilige Naam verbonden zijn. Daarom hebben wij geleerd ze samen te binden en er een handeling mee te verrichten, om vreugde te wekken bij hem die er aan verbonden is. Daarom hebben wij geleerd dat men met woorden en handelingen een woord moet tonen, om een ander woord op te wekken. Dit is wat geschreven staat (Jesaja 43:7): “Al wie naar Mijn naam genoemd is, die Ik voor Mijn eer heb geschapen, die Ik heb gevormd, ja, die Ik heb gemaakt”, om daarmee de kracht van boven op te wekken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Een andere uitleg: “Al wie naar Mijn naam genoemd is”: dat is wat geschreven staat (Leviticus 23:40): “De vrucht van een sierlijke boom.” “Die Ik voor Mijn eer heb geschapen” is “takken van palmbomen.” “Die Ik heb gevormd” is “en takken van dichtbladerige bomen.” “Ja, die Ik heb gemaakt” is “en wilgen van de beek.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "De bedoeling van dit vers: “En jullie zullen op de eerste dag nemen,” precies; dat is de vijftiende na de tiende, dat wil zeggen de vijftiende van de maand. Maar op de eerste dag: welke eerste dag is dat? Het is de dag die als eerste uitgaat, om te nemen (andere lezing: voor allen) uit de bronnen van stromend water, en wij willen dat naar de wereld trekken. Het is als een koning die mensenkinderen met zijn banden had gebonden; zijn moeder, de Matrona, kwam en bevrijdde hen tot vrijheid, en de koning zag haar eer en gaf hen in haar hand. Zij vond hen hongerig en dorstig; zij zei: Zie, ik heb hen tot vrijheid bevrijd, en zij bracht hun eten en drinken. Zo heeft Jom Kipoer allen tot vrijheid bevrijd, en wij staan hongerig naar voedsel en dorstig naar drinken. Zij heeft zich met sieraden voor de koning getooid; op deze dag weet ik dat er bronnen van water bij haar wonen. Ik vraag haar om te drinken voor hem die ons tot vrijheid bevrijdde; daarom noemen wij het de eerste dag. Dit staat in het boek Aggada, en het is goed. Maar op deze dag is Abraham het begin van alles: of het begin is in de wolken van heerlijkheid, of het begin is in het water, want Abraham begon putten van water te graven.",
+          "notes": [],
+          "uncertainties": [
+            "“De vijftiende na de tiende” is een letterlijke weergave van חמישאה על עשור; de bedoelde datum is de vijftiende van de maand."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Vrucht van een sierlijke boom”: dit is de put van Jitschak; Jitschak keerde terug tot de Heilige, gezegend zij Hij, en noemde Hem “sierlijke boom.” De vrucht van deze sierlijke boom is bekend: “takken van palmbomen,” zoals geschreven staat (Psalm 92:13): “De rechtvaardige bloeit als een palmboom.” Er is tussen hen geen scheiding gevonden; daarom staat niet geschreven “en takken,” maar “takken,” omdat het ene niet zonder het andere opstijgt. En hiermee wordt deze put gevuld, de bron van hoge wateren die opwellen. Die vult zich eerst, en daaruit vult zich de put, totdat hij voor allen opwelt. “En takken van dichtbladerige bomen”: dit is de tak van de grote boom, die sterk wordt en in zijn wortels wortelt en een hoge boom wordt boven allen, die van alle kanten vasthoudt; de tak die een dichtbladerige boom is, een boom die aan de aartsvaders vasthoudt, want hieruit wordt de grondslag van de wereld genomen, en hij vult zich om de put te bevloeien. Dit is de wereld, de aarde van de bevloeiing.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En wilgen van de beek”: twee; dit zijn de twee beken waarin water wordt verzameld, om de rechtvaardige te bevloeien. Een andere uitleg: “en wilgen van de beek” zijn de krachten die in Jitschak verbonden zijn; zij komen van de kant van die hoge beek, en niet van de kant van de Vader. Daarom is zijn schaduw mooi, maar hij geeft geen teken van vruchten en brengt geen vruchten voort. “En wilgen van de beek” zijn twee pilaren waarop het lichaam staat. Maar “en wilgen van de beek” is zeker zoals gezegd, en al deze dienen om water voor de put te bevloeien.",
+          "notes": [],
+          "uncertainties": [
+            "De zinnen over “geen teken van vruchten” en “pilaren” zijn onzeker; letterlijk gehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "[Hier hoort wat in de weglatingen van de Zohar, paragraaf 53, wordt gevonden.]",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Een andere uitleg: “En jullie zullen op de eerste dag de vrucht van de sierlijke boom nemen”: dit is Abraham; “takken van palmbomen”: dit is Jitschak; “takken van dichtbladerige bomen”: dit is Jakob; “wilgen van de beek”: dit zijn de twee trappen die wij noemden. En wie dit leert: omdat de dichtbladerige boom, dat is Jakob, aan alle kanten vasthoudt, is dit zeker Jakob. Maar wij hebben al uitgelegd: “de vrucht van de sierlijke boom” is de put van Jitschak, dat is de lagere kracht. “Takken van palmbomen”: een bundel van genade, een band die aan de put verbonden is, zoals u zegt (Daniël 3:21): “gebonden in hun mantels,” omdat deze niet opstijgen, het ene zonder het andere. “En takken van dichtbladerige bomen” is de hogere tak die een dichtbladerige boom is geworden en aan alle zijden vasthoudt, zoals gezegd. “Wilgen van de beek” is Jitschak aan alle kanten, die vasthouden aan de kant van de beek en niet aan de kant van de Vader, zoals wij hebben geleerd: hoewel in deze beek geen oordeel wordt gevonden, ontwaken er oordelen uit.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rav Hamnuna de Oude legde uit: “wilgen van de beek” zijn de twee pilaren die wij noemden, waaruit water voortkomt, en dat is goed. Maar kom en zie: wij zien dat deze twee trappen, die op de trede van de rechtvaardige staan, grote vergaderingen (andere lezing: zegeningen) voortbrengen. Maar uit de wilgen van de beek komt geen vrucht, geen smaak en geen geur voort; en dit hebben wij al uitgelegd, en alles is goed. Daarom de etrog …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכ ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "221a",
+      "title": "I 221a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…in de linkerhand, tegenover het hart; de lulav in de rechterhand. De bundel die alles omvat en alles bindt, want de rechtvaardige is een bundel van alle kanten en bindt alles; dit is de band van het geloof.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "In het boek Aggada wordt het mooi gezegd: al deze gasten die het heilige volk op deze dag worden voorgehouden, die men moet vinden zodra zij voor hen klaargezet zijn, en met hen moet de mens zijn verzoek aan de Koning doen. Gezegend zijn de Jisraëlieten die de wegen van de heilige Koning kennen en de wegen van de Tora kennen om op het rechte pad te gaan, om er verdienste mee te verwerven in deze wereld en in de komende wereld. Op deze dag gaat Jisraël uit met geschreven tekens van de Koning, omdat zij het oordeel overwinnen. En wat zijn de tekens? Het zijn de tekens van het geloof, het zegel van de hoge Koning. Voor twee mensen die voor de Koning ten oordeel kwamen, en van wie de wereld niet wist wie er won, kwam er één uit het leger van het huis van de Koning; zij vroegen het hem, en hij zei tegen hen: wie naar buiten komt met de tekens van de Koning in zijn hand, die wint. Zo gaan alle mensen ten oordeel voor de hoge Koning, en zij worden beoordeeld vanaf Rosj Hasjana en Jom Kipoer tot de vijftiende dag van de maand. Intussen worden de Jisraëlieten allen rechtvaardig in berouw; zij spannen zich in met de hut, de lulav en de etrog, en weten niet wie het oordeel wint. De hoge engelen vroegen wie het oordeel wint; de Heilige, gezegend zij Hij, zei tegen hen: Zij die Mijn tekens met hun hand tonen, dat zijn degenen die het oordeel winnen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Op deze dag gaat Jisraël uit met het teken van de Koning, in de lof van de Hallel; zij gaan de hut in, de etrog in de linkerhand en de lulav in de rechterhand. Allen zien dat Jisraël gemerkt is met de tekens van de heilige Koning; zij openen en zeggen (Psalm 144:15): “Welzalig het volk dat zo het heeft; welzalig het volk, wiens God de JHWH is.” Tot hier de vreugde van allen, de vreugde van de gasten. Ook de volken der wereld verheugen zich in die vreugde en worden erdoor gezegend; daarom worden er elke dag offers voor hen gebracht, om vrede over hen te brengen, zodat zij door ons gezegend worden. Vanaf nu is er één dag van de hoge Koning, waarop Hij Zich verheugt over Jisraël, zoals geschreven staat (Numeri 29:35): “Op de achtste dag zal er voor u een plechtige bijeenkomst zijn.” Want deze dag is van de Koning alleen; Zijn vreugde is in Jisraël, als een koning die gasten uitnodigt, enzovoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Sjimon opende en zei (Hooglied 2:1): “Ik ben de roos van Sjaron, de lelie der dalen.” Hoe geliefd is de Knesset Jisraël voor de Heilige, gezegend zij Hij, want de Heilige prijst haar, en zij prijst Hem voortdurend; en hoeveel prijzen en zingen zij, zij nodigt de Heilige, gezegend zij Hij, voortdurend uit. Gelukkig is het deel van Jisraël, die aan Hem vasthouden door het gedeelte van het heilige deel, zoals geschreven staat (Deuteronomium 32:9): “Want het deel van de JHWH is Zijn volk.” “Ik ben de roos van Sjaron”: dit is de Knesset Jisraël, die staat in de schoonheid van de woning in de hof van Eden; Sjaron, omdat zij rust en de hoge Koning prijst. Een andere uitleg: “Ik ben de roos van Sjaron”: zij wil gedrenkt worden met de drenking van een diepe beek, de bron van de beken, zoals gezegd (Jesaja 35:7): “Het gloeiende zand zal tot een poel worden”; (Jesaja 33:9): “Sjaron wordt als een vlakte.” “De lelie der dalen”: die staat in het diepste van alles. Wie zijn de dalen? Zoals gezegd (Psalm 130:1): “Uit de diepten roep ik tot U, JHWH.” “Roos”: van die plaats gaat de drenking van de beken uit, en het houdt nooit op. “Lelie der dalen”: een lelie van die plaats, die de diepte van alles wordt genoemd, aan alle kanten verborgen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie: eerst is de roos groen, want haar blaadjes zijn groen; daarna de lelie, rood in witte tinten, een lelie met zes blaadjes, een lelie die van kleur tot kleur verandert en haar kleuren wisselt. De lelie is eerst een roos, in de tijd dat zij zich met de Koning wil verenigen; nadat zij zich aan de Koning heeft gehecht met die kussen, heet zij lelie, omdat geschreven staat (Hooglied 5:13): “Zijn lippen zijn leliën.” De lelie der dalen: zij verandert van kleur, soms ten goede en soms ten kwade, soms tot barmhartigheid, soms tot oordeel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "En de vrouw zag dat de boom goed was om van te eten en een lust voor de ogen (Genesis 3:6). Kom en zie: de mensenkinderen letten niet op, en weten het niet, en merken het niet op. Op het moment dat de Heilige, gezegend zij Hij, Adam schiep en hem met Zijn hoge eer eerde, verlangde Hij dat hij zich aan Hem zou hechten, opdat hij enkel zou worden gevonden en enkel in het hart, en op de plaats van de enkele hechting die niet…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "221b",
+      "title": "I 221b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…verandert en niet voor altijd omkeert, door die band van eenheid waarin alles verbonden is, zoals geschreven staat (Genesis 2:9): “En de boom des levens in het midden van de hof.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Daarna weken zij af van de weg van het geloof en lieten de hoogste boom achter, de enige boven alle bomen, en kwamen om zich te hechten aan de plaats die verandert en van kleur tot kleur omkeert, van goed naar kwaad en van kwaad naar goed. Zij daalden van boven naar beneden en hechtten zich beneden met vele veranderingen. Zij lieten de hoogste enige boom boven alle bomen achter, zoals geschreven staat (Prediker 7:29): “Dat God de mens recht heeft gemaakt,” enzovoort. Zeker: toen keerde hun hart om naar die zijde zelf, soms ten goede, soms ten kwade, soms tot barmhartigheid, soms tot oordeel, door dit woord waaraan zij zich hechtten. Zeker, zij (Prediker 7:29) “zochten vele berekeningen en hechtten zich eraan.” De Heilige, gezegend zij Hij, zei tegen hem: Adam, je hebt Mijn leven verlaten en je hebt je aan de dood gehecht. Mijn leven, zoals geschreven staat: “en de boom des levens in het midden van de hof,” die leven heet; wie daaraan vasthoudt, proeft nooit de dood. Je hebt je aan een andere boom gehecht; zeker, dat is de dood tegenover jou, zoals geschreven staat (Spreuken 5:5): “Haar voeten dalen af naar de dood,” en er staat (Prediker 7:26): “En ik vind de vrouw bitterder dan de dood.” Zeker: waar hij zich aan de dood hechtte en de plaats van het leven verliet, daarom werd over hem en over de hele wereld de dood bepaald. Als het zonde is, wat hebben alle mensen dan misdaan? Als je zegt dat alle mensen van deze boom aten en zich met alles vermengden, nee; maar op het moment dat Adam op zijn voeten stond, zagen hem alle schepselen en vreesden hem, en zij volgden hem zoals dienaren de koning volgen. En hij zei tegen hen: Komt, ik en gij, (Psalm 95:6) “laten wij ons buigen en knielen,” enzovoort; en zij gingen allen achter hem aan.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Toen zij zagen dat Adam zich voor die plaats boog en eraan hechtte, werden allen hem achterna getrokken, en veroorzaakte hij de dood voor de hele wereld. Toen veranderde Adam in vele gedaanten: soms oordeel, soms barmhartigheid, soms dood, soms leven. Hij bleef nooit standvastig in één daarvan, omdat die plaats hem daartoe bracht. Daarom wordt het het zwaard dat zich keert genoemd, het “zich keerende,” van deze kant naar die kant, van goed naar kwaad, van barmhartigheid naar oordeel, klaar voor de strijd; het keert zich in alles om, goed en kwaad, zoals geschreven staat (Genesis 2:9): “en de boom van de kennis van goed en kwaad.” De hoge Koning wilde zich ontfermen over Zijn werken; Hij berispte hem en zei tegen hem: “Van de boom van de kennis van goed en kwaad mag je niet eten,” enzovoort. Maar hij nam dat niet van Hem aan en werd achter zijn vrouw aan meegetrokken en voor altijd verbannen, want de vrouw klom naar die plaats en niet verder; en de vrouw veroorzaakte de dood voor allen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: in de komende wereld staat geschreven (Jesaja 65:22): “Want als de dagen van een boom zullen de dagen van Mijn volk zijn”, als de dagen van die boom die bekend is. In die tijd staat geschreven (Jesaja 25:8): “Hij zal de dood voor altijd verslinden, en de Heere JHWH zal de tranen van elk aangezicht afwissen, en de smaad van Zijn volk van de hele aarde wegnemen, enzovoort.” ----------",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En de dagen van Jisraël naderden om te sterven” (Genesis 47:29). Er is geleerd: Rabbi Chijja zei: Er staat geschreven (Genesis 47:28): “En Jakob leefde in het land Egypte zeventien jaar.” Daar gaat het over het leven van Jakob, en hier over de dood van Jisraël, zoals geschreven staat: “en de dagen van Jisraël naderden om te sterven.” Rabbi Josi zei: Dat is zeker zo, want er staat niet “de dag van Jisraël naderde om te sterven,” maar “dagen.” En in hoeveel dagen sterft een mens? Hij sterft toch in één ogenblik, in één moment, en gaat uit de wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Zo is echter geleerd: wanneer de Heilige, gezegend zij Hij, de geest van de mens terug wil geven, worden alle dagen die de mens in deze wereld leefde voor Hem geteld en gaan in de berekening. Wanneer zij voor Hem naderen om in de berekening te gaan, sterft de mens, en de Heilige geeft hem zijn geest terug, dezelfde adem die Hij uitblies en in hem blies; die brengt Hij terug naar Zich. Gezegend is het deel van die mens wiens dagen zonder tekort bij de Koning zijn gekomen, en die geen van zijn dagen heeft afgewezen, zodat op die dag geen zonde werd begaan. Daarom staat over de rechtvaardigen geschreven: “naderen” (hoe zullen zij naderen?), omdat hun dagen zonder tekort bij de Koning zijn gekomen. Wee de goddelozen, over wie niet geschreven staat “naderen”: hoe zullen hun dagen bij de Koning komen? Want al hun dagen zijn gevonden in de zonden van de wereld; daarom zullen zij niet bij de Koning naderen, en zij worden niet voor Hem aangesteld, en men gedenkt hen niet boven. Maar zij zijn uit hun binnenste verwijderd. Over hen staat geschreven (Spreuken 4:19): “De weg van de goddelozen is als donkerheid; zij weten niet waarover zij struikelen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכא ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "222a",
+      "title": "I 222a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "En hier: “en de dagen van Jisraël naderden,” zeker zonder tekort, in volmaaktheid, in volle vreugde; en daarom “de dagen van Jisraël,” want Jisraël was volmaakter dan Jakob. En als je zegt: Er staat toch geschreven (Genesis 25:27): “Jakob, een vroom man”? Vroom, hij was vroom, maar niet volmaakt in de hoge trede zoals Jisraël.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Er is geleerd: Rabbi Josi zei: Op het moment dat de dagen van een mens voor de Koning geteld worden, is er een gezegende wiens dagen geteld worden en die van de Koning verwijderd blijven. En er is een gezegende wiens dagen, wanneer zij geteld worden, nabij zijn en dicht bij de Koning, en die zich niet verwijderen; zonder tekort komen zij binnen en naderen zij de Koning. Gelukkig is hun deel, zoals geschreven staat: “en de dagen van Jisraël naderden om te sterven.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En hij riep zijn zoon Jozef”: Rabbi Jitschak zei: Zijn de andere stammen dan niet zijn zonen? Maar Rabbi Abba zei: Jozef was zijn zoon meer dan allen; want wij hebben geleerd: op het moment dat de vrouw van Potifar aan Jozef drong, wat staat er geschreven (Genesis 39:11): “En hij kwam in het huis om zijn werk te doen, en er was niemand van de mensen van het huis daar.” Dit vers zou moeten luiden: “en niemand was in het huis.” Wat betekent “van de mensen van het huis”? Om het beeld van Jakob in te sluiten, dat daar was en daar gevonden werd; daarom “van de mensen van het huis”; anders was er een andere man. Toen Jozef zijn ogen opsloeg en het beeld van zijn vader zag, bleef hij staan en keerde terug.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie wat geschreven staat (Genesis 39:8): “Maar hij weigerde en zei tot de vrouw van zijn heer.” De Heilige, gezegend zij Hij, zei tegen hem: Jij zegt “en hij weigerde en zei.” Bij jouw leven: een ander zal komen om uw zoon te zegenen, en zij zullen door hem gezegend worden. Zoals geschreven staat (Genesis 48:19): “En zijn vader weigerde en zei: Ik weet het, mijn zoon, ik weet het.” Toen hij zei “ik weet het, mijn zoon,” waarom zei hij nogmaals “ik weet het”? Maar hij zei “ik weet het, mijn zoon,” op het moment dat je in je lichaam was, dat je mijn zoon bent, toen je mijn beeld zag en in je standvastigheid bleef. Daarom staat geschreven: “ik weet het, mijn zoon”: ik weet wat je zei, dat dit de eerstgeborene is: “ook hij zal tot een volk worden en ook hij zal groot worden.” En hier, daarom staat geschreven: “En hij riep zijn zoon Jozef,” zijn zoon Jozef, werkelijk. Een andere uitleg: “en hij riep zijn zoon Jozef”: omdat zij in één gelaat verschenen; ieder die Jozef zag, getuigde dat hij de zoon van Jakob was. Rabbi Josi zei: Alles is zo, en bovendien onderhield Jozef hem en zijn kinderen in zijn ouderdom, en daarom is hij meer dan allen werkelijk zijn zoon.",
+          "notes": [],
+          "uncertainties": [
+            "Het is niet zeker wie tot wie spreekt in de zin “bij jouw leven”; de vertaling houdt dat open."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En hij riep zijn zoon Jozef”: waarom Jozef en niet een ander? Omdat het bevel in zijn hand was om hem daar weg te brengen. Rabbi Josi zei: Toen Jakob wist dat zijn kinderen in de ballingschap daar in Egypte zouden worden gediend, waarom werd hij daar niet begraven, zodat zijn verdienste over zijn kinderen zou beschermen? Waarom wilde hij van daar weg? En er staat geschreven (Psalm 103:13): “Zoals een vader zich ontfermt over de kinderen”: waar is het mededogen? Maar zo is geleerd: toen Jakob naar Egypte afdaalde, was hij bang. Hij zei: Misschien worden mijn zonen onder de volken vernietigd, en misschien verwijdert de Heilige, gezegend zij Hij, Zijn Sjechina van mij, zoals voorheen. Wat staat er geschreven (Genesis 35:10): “En God sprak tot Jisraël … Vrees niet om naar Egypte af te dalen, want Ik maak u daar tot een groot volk.” En wat je zegt, misschien verwijder Ik Mijn Sjechina van jou: “Ik zal met jou naar Egypte afdalen.” Hij zei verder: Ik ben bang dat ik daar begraven word en niet met mijn vaderen verenigd word. Hij zei tegen hem: “En Ik zal jou zeker ook weer opvoeren, opvoeren uit Egypte,” ook om in het graf van je vaderen begraven te worden. Daarom wilde hij zichzelf uit Egypte wegvoeren: ten eerste, zodat zij van hem geen vrees zouden hebben, want hij zag dat de Heilige, gezegend zij Hij, hun vrees zou vergelden; ten tweede, omdat hij zag dat de Sjechina haar woning tussen zijn zonen in de ballingschap zou vestigen; en ten derde, zodat zijn lichaam zou wonen bij de lichamen van zijn vaderen, om met hen verenigd te worden, en niet onder de goddelozen van de Egyptenaren gerekend zou worden. Wij hebben geleerd: het lichaam van Jakob werd getrokken uit het “schoonheidsdeel” van Adam de Eerste, en het beeld van Jakob was het heilige hoge beeld, het beeld van de heilige troon; en hij wilde niet tussen de goddelozen begraven worden. Het geheim van de zaak is dat bij de aartsvaders in het geheel geen scheiding is; daarom staat geschreven: “En ik zal liggen bij mijn vaderen” (Genesis 47:30).",
+          "notes": [],
+          "uncertainties": [
+            "“Schoonheidsdeel” is een gok voor het Aramese משופרוי; de betekenis is niet zeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“En hij riep zijn zoon Jozef”: zijn zoon in één gelaat, omdat hij uit de wil van de geest en het hart meer dan allen verwekte. Kom en zie wat geschreven staat (Genesis 30:15): “Is het te weinig dat je mijn man hebt weggenomen?”, want alle verlangen van Jakob was bij Rachel, en daarom…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "222b",
+      "title": "I 222b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…en hij riep zijn zoon Jozef.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Er is geleerd: Rabbi Sjimon opende en zei (Deuteronomium 29:28): “Het verborgene behoort de JHWH, onze God, toe, enzovoort.” Kom en zie hoezeer de mens zich moet hoeden voor zijn zonden, en moet zien dat hij niet over de wil van zijn Heer heen gaat. Wij hebben geleerd: alles wat de mens in deze wereld doet, wordt in het boek geschreven, en die daden komen in de berekening voor de Heilige Koning; en alles is voor Hem geopenbaard, zoals geschreven staat (Jeremia 23:24): “Als iemand zich in verborgen plaatsen verbergt, zal Ik hem dan niet zien? spreekt de JHWH.” Als dat zo is, hoe zou de mens zich dan niet hoeden om voor zijn Heer iets te doen? En wij hebben geleerd: zelfs wat de mens bedenkt en wat er in zijn wil opkomt, dat alles wordt voor de Heilige, gezegend zij Hij, gevonden en gaat niet verloren. Kom en zie: in die nacht toen Lea bij Jakob kwam en hem de tekens gaf die Jakob aan Rachel had gegeven, steeg hij op in de wil van Rachel en verkeerde hij met haar; en die eerste druppel was van Jakob, zoals geschreven staat (Genesis 49:3): “Mijn kracht en het begin van mijn sterkte,” en hij dacht dat zij Rachel was. De Heilige, gezegend zij Hij, die het diepe en het verborgene openbaart en weet wat in het donker is, bracht die wil naar zijn plaats, en het eerstgeboorterecht van Ruben werd aan Jozef overgedragen. Waarom? Omdat die eerste druppel die uit Jakob kwam die van Rachel was; en omdat het eerstgeboorterecht van die van haar was, erfde Jozef het eerstgeboorterecht van Ruben, en Rachel gaf het aan haar eigen (zoon) door. Daarom is het geheim van het woord: Ruben werd niet genoemd met een naam zoals de andere stammen, maar “Ruben”: dat is “zie, een zoon,” gewoon “een zoon”; en van deze zoon was de naam niet bekend. Daarom noemde Lea haar zoon niet met deze naam, en werd hij niet “zie mijn zoon” genoemd, want Lea kende de gebeurtenis. En wij hebben geleerd: het was openbaar voor de Heilige, gezegend zij Hij, dat Jakob niet zijn wil had om in dit opzicht voor Hem te verschijnen; en hij keek op dat moment niet naar het verlangen naar een andere vrouw, zoals de andere goddelozen van de wereld. Daarom staat geschreven (Genesis 35:22): “En de zonen van Jakob waren twaalf”; want de zonen van de andere goddelozen die die daad in een andere naam deden, werden zo genoemd, en dit woord is bekend bij de metgezellen. Daarom: “en hij riep zijn zoon Jozef”: zijn zoon werkelijk, van begin tot eind (andere lezing: zonder “kind”) was hij zijn zoon.",
+          "notes": [],
+          "uncertainties": [
+            "De etymologie van Ruben en de zin “zonder naam” zijn in de bron cryptisch; letterlijk vertaald."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Er is geleerd: Rabbi Josi zei: Waarmee liet Jakob Jozef zweren? Zoals geschreven staat (Genesis 47:29): “Leg toch uw hand onder mijn heup.” Maar het gaat om het teken dat in zijn vlees was gegrift, want dit is de waardigheid van de aartsvaders boven alles, en dit verbond is het geheim van Jozef. Rabbi Sjimon zei: Bij Abraham en bij Jakob staat geschreven “leg toch je hand onder mijn heup,” onder mijn heup, dat wil zeggen op de plaats die door de heilige Naam wordt aangeduid, waaruit het getrouwe heilige zaad in de wereld voortkwam; bij Jitschak staat dat niet, omdat Esau uit hem voortkwam. Waarom staat hier “leg toch je hand onder mijn heup; begraaf mij niet in Egypte”? Maar Jakob zei tegen Jozef: Zweer mij bij dit heilige teken, waaruit het getrouwe heilige zaad in de wereld voortkwam, dat het bewaard wordt en nooit onrein wordt; dat hij niet begraven wordt tussen die onreinen die hem nooit bewaarden, zoals over hen geschreven staat (Ezechiël 23:20): “Wier vlees het vlees van ezels is en wier vloeiing de vloeiing van paarden is.” Als je zegt: Maar Jozef, die dit boven alles bewaarde, waarom werd hij toch tussen hen begraven? Maar wij hebben geleerd: er staat geschreven (Ezechiël 1:3): “Het woord van de JHWH kwam tot Ezechiël, de zoon van Boezi, de priester, in het land van de Chaldeeën, aan de rivier de Kebar”; en wij hebben geleerd dat de Sjechina alleen in het land Jisraël woont. Waarom hier de Sjechina? Maar er staat geschreven “aan de rivier Kebar,” en er staat geschreven (Ezechiël 1:3): “en daar kwam de hand van de JHWH op hem.” Ook hier: bij het water kwam zijn kist samen. De Heilige, gezegend zij Hij, zei: Als Jozef van hier verdwijnt, zal de ballingschap niet bestendig zijn; maar zijn graf zal op een plaats zijn die niet onrein wordt, en de zonen van Jisraël zullen de ballingschap dragen.",
+          "notes": [],
+          "uncertainties": [
+            "“Bij het water kwam zijn kist samen” (אתרמי ארונא) is een letterlijke weergave; de precieze gebeurtenis is niet duidelijk."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Er is geleerd: Rabbi Josi zei: Jakob zag dat alles voor de heilige troon in de aartsvaders was ingericht (andere lezing: zoals de aartsvaders). Hij zei: Als ik hier begraven word, hoe zal dit lichaam bij de aartsvaders verbonden zijn? En zelfs de grot waarin hij begraven werd, heet Machpela, de dubbele, omdat elk woord van “dubbel” twee en één is, zo ook de grot: twee en één. Kom en zie: de aartsvaders waren verdienstelijk genoeg om daar begraven te worden, zij en hun echtgenotes; Jakob…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכב ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "223a",
+      "title": "I 223a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…hij en Lea. Waarom niet Rachel? Er staat toch geschreven (Genesis 29:31): “Rachel nu was onvruchtbaar,” en zij was de wortel van het huis. Maar Lea was verdienstelijk genoeg om er zes stammen uit voort te brengen, uit het heilige geslacht, meer in de wereld; daarom werd zij met hem in de grot als echtgenote aan hem gegeven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכג א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Jehoeda zei: Lea was de hele dag bij de wegkruising en weende om Jakob, toen zij hoorde dat hij rechtvaardig was; zij ging hem tegemoet met gebed. Dit is wat geschreven staat (Genesis 29:17): “En de ogen van Lea waren teer.” Zoals wij hebben uitgelegd: zij ging erheen en zat aan de wegkruising om te vragen. Rachel ging nooit naar buiten naar de reizigers in de wereld; daarom verdiende Lea met hem begraven te worden, en Rachels graf is aan de wegkruising, en daar werd zij begraven. Dit is wat geschreven staat (Genesis 48:7): “En toen ik uit Paddan kwam, stierf Rachel bij mij”: wat betekent “bij mij”? Zeker, om mijnentwil, in het land Kanaän op de weg, om de dood onderweg; omdat zij om mij nooit eeuwig naar buiten ging, zoals haar zuster. Daarom: Lea, die naar buiten ging en bij de wegkruising weende om Jakob, verdiende met hem begraven te worden; Rachel, die niet naar buiten wilde gaan om met hem te vragen, daarom is haar graf aan de wegkruising.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכג א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Het geheim van de zaak is al uitgelegd en gezegd: het ene is openlijk, het andere verborgen. Kom en zie, er is geleerd: die rechtvaardige Lea vergoot veel tranen, zodat zij Jakobs deel zou zijn en niet van die goddeloze Esau. Daarom hebben wij geleerd: ieder mens die tranen vergiet voor de Heilige, gezegend zij Hij, zelfs als over hem een straf is bepaald, zal die scheuren, en die straf kan geen macht over hem krijgen. Waaruit weten wij dat? Want Lea was bestemd om het deel van Esau te worden, en zij kwam met haar gebed Jakob voor en werd niet aan Esau gegeven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכג א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Chijja zei: En ik zal liggen bij mijn vaderen, enzovoort. Rabbi Jitschak opende en zei (Prediker 1:3): “Wat voordeel heeft de mens van al zijn arbeid waarmee hij zich onder de zon afmaakt?” Op veel plaatsen is geleerd dat wij de woorden van Salomo hebben bestudeerd, en verborgen woorden zichtbaar werden; maar alle woorden van Salomo worden wijsheid genoemd. Zoals geleerd: er staat geschreven (1 Koningen 5:10): “En de wijsheid van Salomo werd groot”; in de dagen van Salomo, de koning, stond de maan in volmaaktheid. En dat is wat geschreven staat (1 Koningen 5:10): “De wijsheid van Salomo was groter dan de wijsheid van alle zonen van het Oosten.” Daar hebben wij geleerd: wie zijn de zonen van het Oosten? Dat is al uitgelegd. Maar de wijsheid van de zonen van het Oosten is de wijsheid die van Abraham geërfd werd, zoals geleerd: er staat geschreven (Genesis 25:5): “En Abraham gaf alles wat hij had aan Jitschak.” Wat betekent “alles wat hij had”? Dit is de hoge wijsheid die de heilige Naam van de Heilige, gezegend zij Hij, kende; en “alles wat hij had” betekent dat het van hem was, zoals wij hebben geleerd over die dochter die Abraham had, en “in alles” was haar naam.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכג א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En aan de zonen van de bijvrouwen die Abraham had, gaf Abraham geschenken” (Genesis 25:6): hij gaf hun bekende woorden in lagere kronen, en stuurde hen daar weg naar het land van het Oosten. Van daar erfden de zonen van het Oosten de wijsheid; dat is wat geschreven staat: “uit de wijsheid van alle zonen van het Oosten.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכג א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Er is geleerd: Op een dag kwam Rabbi Sjimon van Kappadocië naar Lod, en Rabbi Abba en Rabbi Jehoeda waren met hem. Rabbi Abba was mank en liep achter Rabbi Sjimon aan, die reed. Rabbi Abba zei: Zeker (Hosea 11:10): “Zij zullen achter de JHWH aan wandelen; hij zal brullen als een leeuw.” Rabbi Sjimon steeg af en zei tegen hem: Zeker staat geschreven (Deuteronomium 9:9): “En ik zat op de berg veertig dagen en veertig nachten.” Zeker, wijsheid wordt niet gevestigd tenzij de mens zit en niet gaat, maar standvastig blijft; en de woorden die wij hebben uitgelegd, waarover geschreven staat “en ik zat”: nu hangt de zaak af van rust; laten wij gaan zitten.",
+          "notes": [
+            "De bron geeft Hosea 11:11; het citaat staat in de Nederlandse telling bij 11:10."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכג א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Abba zei: Er staat geschreven (1 Koningen 5:10): “En de wijsheid van Salomo was groter dan de wijsheid van alle zonen van het Oosten en dan alle wijsheid van Egypte.” Wat is de wijsheid van Salomo, wat is de wijsheid van Egypte, en wat is de wijsheid van alle zonen van het Oosten? Hij zei tegen hem: Kom en zie: op veel plaatsen hebben wij uitgelegd dat die naam van de maan, als zij boven alles gezegend is, “vermenigvuldigd” wordt genoemd. In de dagen van Salomo werd zij vermenigvuldigd en gezegend en stond zij in volmaaktheid.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכג א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "En wij hebben geleerd: duizend bergen trotseren haar, en allen zijn voor haar als één adem; duizend grote rivieren zijn voor haar; in één slok slokt zij ze op; haar nagel omvat duizend zeventig “ibbur.”",
+          "notes": [],
+          "uncertainties": [
+            "De bronzin is cryptisch: נשיבא is hier als “adem” weergegeven, en עיבר (“ibbur”) is onzeker; de vertaling is letterlijk gehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רכג א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    }
+  ]
+}

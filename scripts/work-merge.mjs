@@ -1,6 +1,7 @@
 // Voegt afgeronde uitvoerbestanden (work/out/<deel>/<folio>.txt) samen tot vertaalbestanden per blok.
 // Gebruik: node scripts/work-merge.mjs [--dry]  — alleen blokken waarvan alle foliobestanden aanwezig en geldig zijn.
 import fs from 'node:fs';
+import {normalize} from './work-normalize.mjs';
 import {root,loadPages,folioParagraphs,sectionTitle,sourceSegments,ROMAN} from './work-lib.mjs';
 const dry=process.argv.includes('--dry');
 const blocks=JSON.parse(fs.readFileSync(root+'work/blocks.json','utf8'));
@@ -20,7 +21,7 @@ export function parseOutput(text,folio) {
       else if(line.trim()) nl.push(line.trim());
     }
     if(found.has(id)) throw Error('dubbele alinea '+id);
-    found.set(id,{nl:nl.join(' ').replace(/\s+/g,' ').trim(),notes:notes.filter(Boolean),uncertainties:unc.filter(Boolean)});
+    found.set(id,{nl:normalize(nl.join(' ').replace(/\s+/g,' ').trim()),notes:notes.filter(Boolean),uncertainties:unc.filter(Boolean)});
   }
   const problems=[];
   const passages=[];
