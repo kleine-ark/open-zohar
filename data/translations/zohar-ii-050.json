@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 2,
+  "chapters": [
+    {
+      "id": "68a",
+      "title": "II 68a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Tot Farao, en hij zei tegen hem: JHWH, de God van de Hebreeuwen, is over ons aangeroepen, enzovoort. Hij opende en zei: Ik ken JHWH niet. De Heilige, gezegend zij Hij, wilde dat Zijn Naam op aarde geëerd zou worden, zoals Hij boven geëerd wordt. Toen Hij hem en zijn volk trof, kwam hij en erkende de Heilige, gezegend zij Hij, zoals geschreven staat: “JHWH is rechtvaardig” (Exodus 9:27). Hij was de koning, de ‘krupinos’, van de hele wereld. Toen hij Hem erkende, erkenden alle andere koningen Hem, zoals geschreven staat: “Toen werden de leiders van Edom verschrikt” (Exodus 15:15). Jitro kwam, de hoogste en grootste priester, de bevelhebber van alle andere afgodendiensten, en hij erkende de Heilige, gezegend zij Hij, en zei: “Nu weet ik dat JHWH groter is dan alle goden” (Exodus 18:11). Toen werd de Heilige, gezegend zij Hij, verheven en verheerlijkt in Zijn glorie, boven en beneden. Daarna gaf Hij de Tora in volmaaktheid, met heerschappij over alles.",
+          "notes": [],
+          "uncertainties": [
+            "‘krupinos’ is een onzekere transcriptie; het woord wordt in de bron niet verklaard."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Sjimon zei tegen zijn zoon Rabbi Elazar: Hierover is geschreven: “Mogen de volken U loven, God, mogen alle volken U loven” (Psalm 67:4). Rabbi Elazar kwam en kuste zijn hand. Rabbi Abba weende en zei: “Zoals een vader zich ontfermt over zijn zonen” (Psalm 103:13). Wie zal zich ontfermen over Rabbi Elazar, opdat hij zijn woorden voltooit, de zoon van de liefde van de meester? Gelukkig is ons lot, dat wij het voorrecht hebben deze woorden voor hem te horen, zodat wij er in de komende wereld niet naar hoeven te verlangen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Abba zei: Zie, bij Jitro staat niet “priester van Aven”, maar er staat “priester van Midjan”. Hij zei tegen hem: Het is allemaal één. Eerst werd de schoonvader van Jozef “priester van Aven” genoemd, en daarna de schoonvader van Mozes “priester van Midjan”, en alles is één geheim. Deze twee, Mozes en Jozef, staan in de trede van één geheim, in het geheim van de letter Vav, twee haken samen. Wat gezegd is, “priester van Midjan”, is dit geheim: “vrouw van de Midjanieten”; Mozes en Jozef staan in één geheim, en dit geheim is de Vav, twee haken samen. Rabbi Abba hief zijn hand boven zijn hoofd op en weende, en zei: Het licht van de Tora stijgt nu op tot de hoogte van het firmament van de hoge troon. Nadat u, meester, uit de wereld bent heengegaan, wie zal het licht van de Tora laten schijnen? Wee de wereld die van u verweesd zal blijven. Maar de woorden van de meester zullen in de wereld schijnen totdat de koning Messias komt, en dan is geschreven: “De aarde zal vol zijn van de kennis van JHWH…” (Jesaja 11:9), enzovoort.",
+          "notes": [],
+          "uncertainties": [
+            "de zin over “vrouw van de Midjanieten” is onduidelijk; de vertaling volgt de letterlijke lezing."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En Jitro, de priester van Midjan, hoorde, enzovoort. Rabbi Chijja zei: Over dit vers moet men nadenken. Eerst staat geschreven “alles wat God aan Mozes had gedaan”, en daarna staat “dat JHWH had uitgeleid”. Maar het geheim is: “alles wat God had gedaan”, dat is de Naam die over Mozes en over Israël waakte, en die hen in de ballingschap niet verliet. Daarna bracht de hogere Naam hen uit Egypte, want de heilige Naam die hen uitleidde, was in het geheim van het jubeljaar. Een andere uitleg: “alles wat God aan Mozes had gedaan”, toen hij bij de rivier gevonden werd en toen Hij hem redde van het zwaard van Farao; en ook voor Israël, zijn volk, zoals geschreven staat: “God hoorde hun gekreun” (Exodus 2:24), en er staat geschreven: hoe meer men hen verdrukte, hoe meer zij toenamen en zich verbreidden (Exodus 1:12).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En Jitro, de priester van Midjan, hoorde.” Rabbi Josi opende: “Verlossing heeft Hij naar Zijn volk gezonden, Hij heeft Zijn verbond voor eeuwig geboden; heilig en ontzagwekkend is Zijn Naam” (Psalm 111:9). Waarom zijn in alle andere verzen de woorden telkens twee letters van het alfabet, maar in dit vers en in het volgende drie per drie? Om de zes richtingen met dit alfabet te voltooien. Dit komt overeen met de drie verlossingen van Israël: de eerste verlossing; het andere vers komt overeen met Tora, Profeten en Geschriften, en alles hangt af van deze wijsheid. “Verlossing heeft Hij naar Zijn volk gezonden”: toen de Heilige, gezegend zij Hij, Israël uit de ballingschap van Egypte verloste en voor hen wonderen en machtige daden verrichtte. “Hij heeft Zijn verbond voor eeuwig geboden”: toen Jitro kwam en de Heilige, gezegend zij Hij, hem aanvaardde en hem tot Zijn dienst naderbij bracht, en vandaar werden al die proselieten onder de vleugels van de Sjechina genaderd. Vanaf daar geldt: “heilig en ontzagwekkend is Zijn Naam”, want toen werd de Naam van de Heilige, gezegend zij Hij, geheiligd. Want (vanuit de Andere Kant) zal de heilige Naam geheiligd worden wanneer de Andere Kant gebroken en onderworpen is, zoals het was met Jitro.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“En Jitro hoorde, enzovoort.” Heeft Jitro gehoord, en heeft de hele wereld niet gehoord? Staat er niet geschreven: “De volken hoorden het, zij beven” (Exodus 15:14)? Maar de hele wereld hoorde en brak niet, en deze hoorde en werd gebroken…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "68b",
+      "title": "II 68b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…en werd onderworpen voor de Heilige, gezegend zij Hij, en naderde Zijn ontzag.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Abba zei: Op verschillende plaatsen hebben wij geleerd dat de Heilige, gezegend zij Hij, alles wat Hij boven en beneden heeft gedaan, het is allemaal waarheid en werk van de waarheid. Er is geen woord in de wereld dat een mens van Hem zou moeten verwerpen of waarmee hij spot zou moeten drijven, want het zijn allemaal werken van de waarheid, en alles is in de wereld nodig. Eens liep Rabbi Elazar op de weg, en Rabbi Chizkia liep met hem mee. Zij zagen een slang. Rabbi Chizkia stond op om hem te doden. Rabbi Elazar zei tegen hem: Laat hem met rust, dood hem niet. Hij zei: Maar het is een kwaad ding dat mensen doodt. Rabbi Elazar zei tegen Rabbi Chizkia: Maar er staat geschreven: “Als de slang bijt zonder gefluister, dan heeft de bezweerder geen voordeel” (Prediker 10:11). Een slang bijt een mens niet, totdat men hem van boven influistert en tegen hem zegt: ga, dood die en die.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En soms, zoals deze doet, zo redt hij ook een mens van andere dingen, en door hem doet de Heilige, gezegend zij Hij, een wonder voor de mensenkinderen. Alles hangt af van de hand van de Heilige, gezegend zij Hij, en alles is Zijn werk, en de wereld heeft het nodig. Als de wereld het niet nodig had, zou de Heilige, gezegend zij Hij, het niet hebben gemaakt. Daarom mag een mens hen niet met minachting behandelen in wereldse zaken, laat staan in de woorden en werken van de Heilige, gezegend zij Hij.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Hij opende en zei: “En God zag alles wat Hij gemaakt had, en zie, het was zeer goed” (Genesis 1:31). “En God zag”: dit is Elohim Chayyim, de levende God. “Zag”: Hij keek om het licht te geven en om over hen te waken. “Alles wat Hij gemaakt had”: alles in één eenheid, boven en beneden. “En zie, het was goed”: dat is de kant van de rechterzijde. “Zeer”: dat is de kant van de linkerzijde. En wij hebben uitgelegd: “goed” is de engel van het leven, “zeer” is de engel van de dood, en alles is één geheim.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Het is een geheim voor hen die het geheim van de wijsheid onderzoeken: “En God zag alles wat Hij gemaakt had.” Bij elk werk van de schepping staat geschreven “God zag dat het goed was”, en hier “God zag alles wat Hij gemaakt had”. Elohim beneden heerst over de benedenste, Elohim boven heerst over de bovenste; dit is het geheim van Elohim Chayyim (variant: alles is Elohim Chayyim), die alle bovenste en benedenste lichten verlicht en ontsteekt, en vandaar gaan al die lichten uit om te schijnen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie: Jitro was het die Mozes raad gaf over de inrichting van de oordelen, zo moest het zijn. Dit is ook het geheim waarom hij de Heilige, gezegend zij Hij, prees en voor Hem de orde van Zijn oordelen ordende, om te tonen wat geschreven staat: “Want het recht is van God” (Deuteronomium 1:17), en niet van de Andere Kant. En de oordelen zijn aan Israël gegeven en niet aan de ander, zoals geschreven staat: “Zijn inzettingen en oordelen zijn voor Israël” (Psalm 147:19). Kom en zie: een mens mag de ander niet met minachting behandelen, en het woord van de gewone man is een woord…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סח ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Tosefta: In het verborgene van de verborgenen werd één teken getekend, dat niet gezien en niet onthuld wordt. Dat teken is getekend en niet getekend; de Meester van verstand en de open ogen kunnen er niet in standhouden. Het is het bestaan van alles. Dat teken is klein, het wordt niet gezien en niet onthuld; het blijft in wil om alles in stand te houden, om te nemen wat het neemt, uit wat geen teken en geen verborgen wil heeft.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "תוספתא דף סח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Tosefta"
+        },
+        {
+          "id": "8",
+          "nl": "Dat teken wilde zichzelf verbergen, en maakte voor zichzelf een paleis om in verborgen te blijven. Dat paleis trok het uit zichzelf en spande het uit in grote en rijke uitgestrektheid naar alle zijden. Het versierde het met gewaden van glorie en opende er vijftig poorten. Binnenin, van binnen, werd dat teken verborgen en weggeborgen. Toen het verborgen werd en naar binnen ging, werd het met licht gevuld; uit dat licht ontspringen lichten, en vonken komen uit die poorten en verlichten alles.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "תוספתא דף סח ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Dat paleis was bedekt met zes gordijnen; die zes gordijnen zijn vijf. Binnen die gordijnen staat één geweven gordijn; door dat gordijn werd het paleis bedekt, en daaruit ziet en bemerkt hij alles. Dit paleis is het open oog dat niet slaapt; het kijkt voortdurend om beneden te verlichten, uit het licht van dat teken. Die wijsheid van verborgenheid, de wil van de wilen (variant: het verlangen van de verlangens), is verborgen, weggeborgen en niet onthuld; zij staat en staat niet. Gezegend is Hij, verborgen van de verborgenen; gezegend is Hij voor eeuwig en altoos, amen. (Hier eindigt de Tosefta.)",
+          "notes": [],
+          "uncertainties": [
+            "de bron zegt dat de zes gordijnen vijf zijn; dit is onduidelijk en is letterlijk weergegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "תוספתא דף סח ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "69a",
+      "title": "II 69a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…hijzelf, want van Mozes staat geschreven: “En Mozes luisterde naar de stem van zijn schoonvader, enzovoort.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“En Jitro hoorde, enzovoort.” Hij opende en zei: “Daarom zal ik U loven onder de volken, JHWH, en Uw Naam bezingen” (Psalm 18:50). Koning David zei dit door de heilige Geest, op het moment dat hij zag dat de glorie van de Heilige, gezegend zij Hij, niet in haar opgang omhoog steeg en niet in de wereld verheerlijkt werd, behalve van de kant van de andere volken. En als je zegt: Wordt de Heilige, gezegend zij Hij, dan in de wereld alleen om Israëls wil verheerlijkt? Het is inderdaad zo, want Israël was de grondslag van de lamp om licht te geven. Maar toen de andere volken kwamen en Hem erkenden in de onderwerping aan de glorie van de Heilige, gezegend zij Hij, toen werd de grondslag van de lamp vermeerderd en versterkt over al Zijn werken, in één verbintenis, en de Heilige, gezegend zij Hij, heerst alleen boven en beneden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Zo viel vrees en ontzag voor de Heilige, gezegend zij Hij, over alle wereld. Toen Jitro kwam, die de hoogste priester was van alle andere afgoden, werd de glorie van de Heilige, gezegend zij Hij, over alles versterkt en heerste zij. Want toen de hele wereld hoorde, hoorden zij de kracht van de Heilige, gezegend zij Hij, en beefden. Allen keken naar Jitro, die wijs was en de hoofdbevelhebber van alle afgoden van de wereld. Toen zij zagen dat hij kwam en de Heilige, gezegend zij Hij, aanbad, en zei: “Nu weet ik dat JHWH groter is dan alle goden” (Exodus 18:11), toen weken zij allen af van hun eredienst en wisten zij dat er in hen geen werkelijkheid was. Toen werd de glorie van de heilige Naam van de Heilige, gezegend zij Hij, overal verheven. Daarom werd deze perikoop in de Tora opgetekend, en het begin van de perikoop was daarin met Jitro.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Jitro was een van de wijzen van Farao. Farao had drie wijzen: één was Jitro, één was Job, en één was Bileam. Jitro had geen ware eredienst; hij was een bevelhebber en een dienaar van de zon en de ster die over zijn heerschappij heersten, en hij kende geen eredienst die hem paste; die zon was zijn dienaar. Bileam was een tovenaar in alle soorten toverij, in daad en in woord. Job vreesde met vrees, en in die vrees lag zijn wortel. Want een mens kan het hogere niet naar beneden trekken en er niet naderbij brengen, of het nu van het goede is of van de Andere Kant, behalve met vrees: dat hij zijn hart en wil op vrees richt en op het breken van het hart. Dan zal de hogere geest en de nodige wil naar beneden getrokken worden. En als hij zijn hart en wil niet op vrees richt jegens die kant, kan zijn wil zich niet aan haar hechten, behalve aan die dunne figuren, en niet aan allen, want er zijn heerschappijen die de wil van het hart en de vrees nodig hebben. Des te meer geldt dit voor die hogere zaken, die vrees, ontzag en veel wil nodig hebben.",
+          "notes": [],
+          "uncertainties": [
+            "de zin over Jitro (geen ware eredienst, en de zon als zijn dienaar) is in de bron onduidelijk; de lezing volgt de letterlijke tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Jitro moest voortdurend die eredienst van die kant verrichten, zowel op het moment dat de mens het nodig had als op het moment dat hij het niet nodig had, zodat die kant aan hem gehecht zou zijn op het moment dat hij het nodig had. Bileam hechtte zich aan die toverijen, zoals gezegd is. Job keerde door zijn grote vrees in Egypte terug om te vrezen voor de Heilige, gezegend zij Hij, toen hij de machtige daden en wonderen zag die de Heilige, gezegend zij Hij, in Egypte deed. Jitro keerde niet terug tot dit alles, totdat Israël uit Egypte was uitgetrokken, en al die knopen en figuren die de Egyptenaren hadden gebonden waren niets en gingen uit. En nadat Hij hen in de zee had laten verdrinken, toen keerde hij terug en ging weer terug naar de eredienst van de Heilige, gezegend zij Hij. Bileam keerde niet terug, en de onreinheid (variant: de figuur) van de Andere Kant bleef aan hem kleven. En met dit alles keek de beschouwing van de verre in die onreinheid (variant: figuur) en de hechting aan de Andere Kant. Want in de Andere Kant is er een dun licht dat rondom schijnt, zoals gezegd is: “en een glans rondom” (Ezechiël 1:4). Met deze beschouwing keek hij dus slechts een weinig van veraf en niet in alle zaken; en wanneer hij een kleine zaak van dat licht zag, als achter een muur, sprak hij en wist niet wat hij zei. En hij keek naar dat licht met gesloten oog, zodat het oog rolde, en een mens ziet een gesloten licht en ziet niet. Dit is het geheim van “het oog gesloten” (Numeri 24:3). En zij hebben uitgelegd: shetum, setum; alles is één.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Want er is geen Andere Kant die niet in zich heeft…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "69b",
+      "title": "II 69b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…een dun, klein licht van de kant van de heiligheid, zoals bij de meeste dromen, die vol stro zijn, één korrel tarwe is. Behalve deze dunne, scherpe figuren, die allemaal zeer onrein zijn, en daarin was Bileam bedreven. Gelukkig is het lot van Mozes, die boven is in alle hogere heiligheden en die keek naar wat aan geen ander mens in de wereld toestemming werd gegeven om te bekijken. En zoals Bileam een klein, dun licht zag, als achter een muur, uit die Andere Kant, zo zag ook Mozes uit het grote en overvloedige hogere licht beneden, als achter een muur, een dun duister dat hem verscheen, maar niet op elk moment; zoals Bileam dat licht niet op elk moment zag. Gelukkig is het lot van Mozes, de trouwe profeet. Wat staat er van hem geschreven? “En de engel van JHWH verscheen hem in een vlammend vuur uit het midden van de braambos” (Exodus 3:2). De braambos was zeker in die heiligheid en hechtte zich eraan, want alles hecht zich aan elkaar, rein en onrein; er is niets rein behalve uit het midden van het onreine.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "En dit geheim: “Wie zal het reine uit het onreine voortbrengen?” (Job 14:4). De schil en het merg stijgen samen op. Deze schil zal niet verwijderd en niet gebroken worden, totdat de tijd komt dat de doden uit het stof opstaan; dan zal de schil gebroken worden, en het licht zal zonder afsluiting in de wereld schijnen, uit het merg. Gelukkig zijn de rechtvaardigen, in deze wereld en in de komende wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En haar twee zonen.” Rabbi Chija zei: Hoe, het zijn haar zonen en niet de zonen van Mozes? Maar omdat zij zonder haar man voor hen zorgde, noemde de Tora ze haar zonen en niet zijn zonen. Rabbi Josi zei: Hoewel zij de zonen van Mozes waren, is het woord van de waarheid zeker: haar zonen. Rabbi Elazar zei: Mozes was verenigd op een andere heilige, hogere plaats, en de eer van die plaats liet niet toe hen zijn zonen te noemen. Nu, hoewel zij zijn zonen waren, noemde de Tora ze hier haar zonen, vanwege de eer van de plaats waar hij zich verenigde; later noemt zij ze zijn zonen. Wat is de reden? Omdat Mozes op het moment dat zij aankwamen met de Sjechina sprak; daarna, toen hij zich afscheidde en naar zijn schoonvader ging, staat geschreven:",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“En Jitro, de schoonvader van Mozes, kwam met zijn zonen en zijn vrouw, enzovoort.” (variant: “Jitro, de schoonvader van Mozes, kwam met zijn zonen”.) Rabbi Sjimon zei: Elazar, Elazar, ik zie in deze perikoop dat u het begin goed hebt gezegd, maar het slot niet zo. Zeker, vanwege de eer van de Sjechina, de hogere vereniging waarmee Mozes verenigd was, staat geschreven: “zijn zonen”. En als je zegt: maar er staat geschreven: “Jitro, de schoonvader van Mozes, kwam met zijn zonen en zijn vrouw naar Mozes”, dan vormt alles één geheel, en “zijn zonen” zijn de zonen van Jitro. Want nadat Mozes bij hem gekomen was, had hij zonen, zoals het ook bij Jakob was: toen hij bij Laban kwam en zijn woning bij hem vestigde, kreeg hij zonen. Zo ook hier: toen Mozes zijn woning bij Jitro vestigde, kreeg Jitro zonen, en hij bracht zijn hele huishouden mee om hen onder de vleugels van de Sjechina te laten binnengaan. En Jitro zei tegen Mozes: “Ik, uw schoonvader Jitro, kom tot u, en uw vrouw en haar twee zonen met haar” (Exodus 18:6). Er staat “haar twee zonen” en niet “uw twee zonen”; zonen van Jitro waren het, zoals geschreven staat: “En de zonen van de Keniet, de schoonvader van Mozes, gingen op uit de palmenstad” (Richteren 1:16), en hun zonen liet hij bij Mozes achter.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En Jitro, de schoonvader van Mozes, kwam.” Hij opende en zei: “En vele volken zullen gaan en zeggen: Kom, laten wij optrekken naar de berg van JHWH…” (Jesaja 2:3). Dit vers is op verschillende plaatsen uitgelegd, maar de andere volken zijn bereid om te gaan en hun voeten te zetten om onder de vleugels van de Sjechina te komen. “Kom, laten wij optrekken”: alle afgoden van de wereld hebben een neergang, en wie zich aan de Heilige, gezegend zij Hij, hecht, heeft een opgang in zich. “Naar de berg van JHWH”: dit is Abraham, zoals geschreven staat: “Zoals men vandaag zegt: op de berg van JHWH zal het gezien worden” (Genesis 22:14). Want Abraham werd “berg” genoemd, net zoals de berg voor ieder vrij staat die in de wereld wil komen; zo staat ook deze heilige plaats open om iedereen die in de wereld wil komen te ontvangen. “Naar het huis”: dit is Jakob, die deze plaats “huis” noemde, zoals geschreven staat: “Dit is niets anders dan het huis van God” (Genesis 28:17).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Een andere uitleg: berg en huis, hoewel alles één trede is…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף סט ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "70a",
+      "title": "II 70a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…ze stijgen de een uit de ander op: de berg voor de andere volken, wanneer zij komen om onder Zijn vleugels binnen te gaan; het huis voor Israël, om met hen te zijn als een vrouw bij haar man, in één woning, in vreugde. En zij rust over hen als een moeder over haar kinderen.",
+          "notes": [],
+          "uncertainties": [
+            "het werkwoord bij de Sjechina (rabia) is onzeker; hier gekozen voor “rust”."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף ע א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie wat hier over Jitro geschreven is: “En Jitro, de schoonvader van Mozes, kwam met zijn zonen en zijn vrouw naar Mozes, enzovoort” (Exodus 18:5). Aangezien er staat “naar Mozes”, waarom staat er dan “naar de woestijn”? Maar de grondslag van alles was dat hij zou komen “naar de woestijn”. Wie is dat? De berg van God, want dat is een plaats waar proselieten zich laten bekeren. Daarom staat geschreven: “naar Mozes, naar de woestijn”: naar Mozes, om hen te bekeren en onder de vleugels van de Sjechina te brengen. Zij kwamen naar de woestijn, de berg van God, om zichzelf (tot proselieten) te maken. Daarom staat die plaats in het geheim van een berg, zodat wie komt haar bereikt en “rechtvaardige proseliet” (gēr tsedeq) wordt genoemd. Zoals wij hebben uitgelegd: een proseliet, hoewel hij zich aan deze hoge heilige plaats hecht, wordt, wanneer hij zijn volk en zijn vaders heeft verlaten en zich aan Zijn verbond heeft gehecht, een (rechtvaardige) proseliet genoemd, als iemand die zijn woning vestigt op een plaats die hij van tevoren niet kende.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף ע א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Jitschak en Rabbi Josi zaten op een dag in Tiberias de Tora te bestuderen. Rabbi Sjimon kwam voorbij en zei tegen hen: Waarmee houden jullie je bezig? Zij zeiden tegen hem: Met dit vers, dat wij van u, meester, hebben geleerd. Hij zei tegen hen: Wat is het? Zij zeiden tegen hem: Dat wat geschreven staat: “Dit is het boek van de geslachten van Adam. Op de dag dat God Adam schiep, maakte Hij hem naar de gelijkenis van God” (Genesis 5:1). En wij hebben geleerd dat de Heilige, gezegend zij Hij, de eerste Adam alle generaties liet zien die in de wereld zouden komen, alle leiders en alle wijzen die in elke generatie zouden zijn.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף ע א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En wij hebben het geheim geleerd: “Dit boek”: er is een boek en er is een boek, een boek boven en een boek beneden. Het boek beneden heet het Boek van de Gedachtenis, het boek van die gedachtenis, en dit is één rechtvaardige, en wordt “dit” genoemd. Opdat zij niet gescheiden worden, want zij zijn altijd samen in één eenheid, staat geschreven “dit boek”: twee niveaus die één zijn, de algemene man en vrouw; dit is één algemene eenheid. Al die zielen en geesten die in mensen opvliegen, zijn het algemene van alle geslachten. Zij zijn in het geheim werkelijk “de geslachten van Adam”, want van die rechtvaardige zei hij: de zielen vliegen op met één verlangen. Dit is het “water” van de tuin, dat die rivier bevloeit die uit Eden voortkomt, zoals geschreven staat: “En een rivier ging uit Eden om de tuin te bevloeien” (Genesis 2:10).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף ע א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En dit is het geheim van Adam, zoals geschreven staat: “de geslachten van Adam”. Daarna: “op de dag dat God Adam schiep”; dit is de benedenste Adam, want er staan in dit vers twee Adams geschreven…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף ע א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "En u zult uit het hele volk zien. (Genesis 5:1) “Dit is het boek van de geslachten van Adam”: dit is een boek uit die verborgen en diepe boeken (variant: dit boek uit die verborgen en diepe).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף ע א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raza de-Razin"
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Sjimon zei: Ik hef mijn hand op in de schaduw van Hem die de wereld schiep. Hoewel in dit vers de eerste hogere verborgenheden geopenbaard zijn, is er te zien en te onderzoeken in de geheimen van het boek van de eerste Adam, waaruit het verborgen boek van koning Salomo voortgetrokken werd. “Dit” (zeh), waarvan alles afhangt: “Dit” is de boom van het leven; “dit” en niet een ander, dat geopenbaard wordt. Wat is “dit”? Zoals gezegd is (Exodus 12:2): “Deze maand zal voor u het begin van de maanden zijn”: “deze” is Nisan en geen ander. Dit is het boek om te zien en de geslachten van Adam te onthullen, de boom die de geslachten van Adam onthult en vruchten voortbrengt om in de wereld te brengen; “dit boek” om de verborgen en diepe wijsheid te kennen die aan de eerste Adam in de gedaante van de mensen werd overgeleverd. Deze wijsheid werd aan koning Salomo overgeleverd, en hij erfde haar en schreef haar in zijn boeken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף ע א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Wij hebben geleerd dat Mozes hier worstelde, totdat de Sjechina kwam en hem onderwees. Zij zag en koos hem uit alle mannen die in de gedaante verschijnen, en daar leerde Mozes deze wijsheid en ging erin binnen. Zoals gezegd is: “En u zult uit het hele volk zien”, en over hem is geschreven: “Maar Gij zijt Dezelfde, en Uw jaren zullen niet eindigen” (Psalm 102:28), “U geeft aan allen het leven” (Nehemia 9:6), “Gij, JHWH, zijt een schild om mij heen” (Psalm 3:4). “En u zult zien”: u moet hierop letten en dit onderzoeken, u en niemand anders, om te weten en te zien onder de zestig myriaden (zeshonderdduizend).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף ע א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "9",
+          "nl": "In zes richtingen is er te zien naar de beelden van de mensenkinderen, en de wijsheid van hun schepping te kennen. Dit zijn: in het haar, in de ogen, in de neus, in de lippen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף ע א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "70b",
+      "title": "II 70b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“Schrift”: één geheim van boven en één geheim van beneden. Adam, die het geheim van boven is, is in het verborgene van het verborgene, dat de Schrift verborg in man en vrouw in één geheim, zoals geschreven staat: “Dit boek”: dit is de algemene man en vrouw samen. Toen zij samen de geslachten voortbrachten, noemde de Schrift hen “Adam”, zoals geschreven staat: “de geslachten van Adam”. Daarna, toen de zaak onthuld werd uit het eerste hogere verborgene van de Schrift, schiep Hij Adam beneden, zoals geschreven staat: “op de dag dat God Adam schiep”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף ע ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Naar de gelijkenis van God maakte Hij hem.” In deze gelijkenis, die gelijkt op deze verschijning waarin beelden verschijnen, en die beelden staan in die verschijning niet op een vaste manier, maar zij worden daaruit gevormd. Zo ook “naar de gelijkenis van God”. Een andere uitleg: “naar de gelijkenis van God” is het beeld van de twee aspecten, man en vrouw, in het geheim van “achter en voor” (Psalm 139:5). Achter is in het geheim van Sjamor, en voor in het geheim van Zachor. Hierop berusten alle geboden van de Tora, zeshonderddertien geboden, het geheel. En wij hebben geleerd: achter is voor het werk van de Schepping, en voor het werk van de Merkava (de hemelwagen). Al dit hangt van elkaar af, “naar de gelijkenis van God”, in dat beeld zelf; en de meester heeft het uitgelegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף ע ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Verder: “Dit is het boek van de geslachten van Adam” voor de gedaantes, door de geheimen van de gedaantes van de mens, om die geslachten van de mens te herkennen. Het geheim van de gedaante van de mens: in het haar, in het voorhoofd, in de ogen, in het gelaat, in de lippen, in de lijnen van de handen en in de oren. Aan deze zeven soorten mensen worden zij herkend.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף ע ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "In het haar: wie zijn haar gekruld heeft en omhoog gaat naar boven op zijn hoofd, is een meester die toornig is; zijn hart is gekruld als een vorm, niet zoals zijn daden rusten; in het partnerschap wordt hij van hem weggehouden. Haar dat zeer recht is en naar beneden hangt, is goed voor een partner, en er wordt winst in hem gevonden; hij alleen is niet zo. De meester van geheimen is in die hoge geheimen, in kleine geheimen niet…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף ע ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "…in de aangezichten, in de handen, in die lijnen van de handen; en in deze zes richtingen staat geschreven: “En u zult zien.”",
+          "notes": [],
+          "uncertainties": [
+            "het woord (afgeleid van “neus”) kan “neuzen” of “aangezichten” betekenen; hier gekozen voor “aangezichten”."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף ע ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raza de-Razin"
+        },
+        {
+          "id": "6",
+          "nl": "Wat staat er: “En u zult zien”: in het haar, in de rimpels van het voorhoofd, in die rimpels boven de ogen. “Uit het hele volk”: in de ogen, in de wangen, in de oogbollen, en in de rimpels onder het oog. “Mannen van kracht”: waardoor kracht gevonden wordt om in de paleizen van de koning te staan, in het geelworden van de gelaatskleur, in de aangezichten, in het rimpelen van het gelaat, in het teken waardoor de baard herkend wordt. “Haters van oneerlijke winst”: in de handen, in de lijnen van de handen, en de tekens daarin. En al deze zes richtingen worden hier aangeduid, die aan Mozes zijn overgeleverd om te zien en de verborgen wijsheid te kennen; en deze wijsheid zullen de rechtvaardigen, de waarlijk rechtvaardigen, erven; gezegend is hun deel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף ע ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Er is geschreven (Job 10:11): “Met huid en vlees hebt Gij mij bekleed.” Zo maakte de Heilige, gezegend zij Hij, boven trappen op trappen, deze op die, verborgen binnen verborgen, en heirscharen en beenderen, deze op die; zo deed Hij in alle pezen en aderen. Deze zijn de beenderen, en zij staan in de standvastigheid van de hogere trappen. En deze worden “vlees” genoemd, de trappen en heerschappij van “het einde van alle vlees”; en alle diegenen die profiteren van het deel van het vlees, de geuren van de offers, en andere die over het vlees heersen; en boven hen allen de huid (de uitspanning van het firmament, en het is de huid van de huid), die alles bedekt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף ע ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Zoals de Heilige, gezegend zij Hij, sterren en sterrenbeelden in de huid van het firmament maakte om naar hen te kijken, dat zijn de tekenen van de hemel, en om daardoor wijsheid te kennen, zo maakte de Heilige, gezegend zij Hij, bij de mensenkinderen tekens en rimpels in dat gelaat van Adam, zoals die sterren en sterrenbeelden, om door hen grote wijsheid te kennen en te overzien, en om het lichaam daardoor te besturen. Zoals de verschijningen van de sterren en sterrenbeelden in de huid van het firmament veranderen naar de daden van de wereld, zo veranderen de verschijningen van tekens en rimpels in de huid van een mens naar zijn daden, van tijd tot tijd. Deze zaken zijn alleen aan de rechtvaardigen, de waarlijk rechtvaardigen, overgeleverd, om veel wijsheid te kennen en te leren.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף ע ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "9",
+          "nl": "“Dit is het boek van de geslachten van Adam”, van tijd tot tijd: naar de daden van de mens worden zij zo geboren, en er worden tekens in hem getekend en veranderd van tijd tot tijd. Want op het moment dat de heilige geest in hem woont, brengt hij generaties voort en toont hij tekens naar buiten. Op het moment dat de heilige geest van hem vertrekt en een onreine geest komt, dan beweegt die onreine geest in hem en toont naar buiten bekende gedaantes en tekens, die in hem herkend worden door rimpels in de huid naar buiten. [Hoewel…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף ע ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "71a",
+      "title": "II 71a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…blijven erin bestaan. Hun daden zijn goed en niet goed. Als het haar naar beneden hangt en niet omhoog gaat, vreest zijn hart niet; hij is een meester van zonde, hij is beschaamd over daden die goed zijn, maakt ze lelijk in Zijn ogen en doet ze niet. Wanneer hij oud is, keert hij terug om vreesachtig te worden, en zijn daden worden mooi. En dit geldt voor wereldse zaken; maar in hemelse zaken zal slagen wie zich daarbij nadert. De hoge geheimen zullen hem niet onthuld worden, maar kleine geheimen is het goed te bewaren; uit een kleine zaak maakt hij veel, en zijn woorden worden gehoord. En dit geheim is de zajin in de letters van de maat van de Meester. Zeer zwart haar, dat geel is: hij slaagt in al zijn daden in wereldse zaken, in de handel en dergelijke; hij is een handelaar. Deze slaagt alleen; wie zich bij hem voegt, slaagt niet voor vele dagen, maar slaagt direct, en dat succes vliegt van hem weg. En dit geheim is de yod, die in het geheel van de zajin staat. Zwart haar dat niet geel is: soms slaagt hij, soms niet. Deze is voor een partner, en het is goed om met hem te werken voor een korte tijd en niet voor een lange tijd, want in een lange tijd zal hij berekeningen maken; opdat zij niet van hem gescheiden worden, is het goed voor een korte tijd. Deze zal in de Tora slagen als hij zich daarna ernaar bezighoudt, en anderen zullen door hem slagen. Hij heeft geen geheim voor een lange tijd; hij is een man met een nauw hart. Hij kijkt naar zijn vijandschappen, zijn vijanden kunnen hem geen kwaad doen, en hij is nauwhartig. En hij is in het geheim van de letter yod, die niet in het geheel van de zajin staat maar alleen yod is, in het geheim van dunne letters. Slepend haar: hij zal slagen in zijn daden, en hij is een bedrieger; zijn handen zitten in zijn huis. Het lijkt alsof hij buiten zonde vreest, maar niet binnen. Dit is voordat hij oud wordt. Als zijn haar slepend is nadat hij oud is, verandert hij van wat hij eerst was: als het goed was, kleedt hij zich goed. Deze zaken gelden voor haar dat tussen zijn ogen op het voorhoofd sleept, daar waar hij de tefilin legt. Als het op een andere plek van het hoofd is, is het niet zo, en het is niet…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף עא א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "…van het haar, het voorhoofd, de neus en de ogen, en al die tekens blijven in hun bestaan].",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף עא א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raza de-Razin"
+        },
+        {
+          "id": "3",
+          "nl": "Zajin, resj, he, pe, samech, tsadi: dit is de letter die voortdurend in deze wijsheid verandert met de letter zajin. Het is het woord dat in het haar aanwezig was, en uw teken is de zajin; de krijgswapens van Simson zitten in het haar, en dat is de nezer, de wijding van God op hem: het haar dat staat om herkend te worden en hangt. Dit staat in de letter zajin en wordt daarmee verbonden door de letter tsadi; dit gaat erin en brengt de samech naar buiten. Als dit haar hangt en zwart is, en op het voorhoofd zijn er drie tekens aan de rechterkant en twee aan de linkerkant, die niet met elkaar verbonden zijn; aan de rechterkant zijn er drie dunne tekens die erlangs lopen, en dat zijn de paden om over andere tekens heen te gaan; en aan de linkerkant vijf, waarvan één aan het eind klein is. Dit staat binnen zajin en tsadi. Dan vind je sterke rimpels boven de oogholten, die met elkaar verbonden zijn. Dit is een man die meester is van toorn en niet snel in beweging komt; zijn rust ligt in belemmering. Hij denkt van zichzelf dat hij wijs is, en dat is hij niet. Hij heft zijn hoofd op om voortdurend te kijken; een meester van geboden buitenshuis, niet thuis. De Tora overweegt hij niet om erin te lezen; de zaken van de mensenkinderen acht hij van weinig waarde, en hij antwoordt hun met harde woorden. Als deze rimpels van elkaar gescheiden zijn, of bereiken of niet bereiken, dan vind je op het voorhoofd aan de rechterkant twee grote tekens en één klein, en twee kleine tekens die tussen hen naar de slaap gaan; en aan de linkerkant twee, één groot en één klein; en één klein teken dat in één gaat en het tweede niet bereikt. Dit is de meester van toorn: naar gelang het moment is hij met toorn vervuld, en naar gelang het moment is zijn toorn gekalmeerd. Hij is een meester van twisten in zijn huis, en niet van een rustige geest. Eens in zijn dagen antwoordt hij mensen krachtig; hij kijkt omlaag, zijn voorhoofd gefronst van toorn, en hij lijkt op een hond; en onmiddellijk wordt hij kalm en antwoordt hij zacht. Dit is een mens wiens geest en wil erop gericht zijn om zich met handel bezig te houden: (Ezra 4:13) ‘mandah, belo en halak’ (belasting, tol en tribuut). In zijn bezigheid stijgt hij tot rijkdom, want de tsadi is in de samech veranderd. En als deze rimpels van elkaar gescheiden zijn en andere kleine haren tussen het ene en het andere ingaan, dan bewaakt deze zijn vijanden sterk en voortdurend. Het is goed voor hem thuis te zijn, en hij is blij…",
+          "notes": [
+            "de letters ץ (de slotvorm) en צ worden hier beide als ‘tsadi’ weergegeven."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף עא א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "71b",
+      "title": "II 71b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…een bedrieger, maar een meester van de boze tong in fluistering, zonder luide stem. Soms vreest hij de zonde, soms niet; en dit is in het geheim van de zajin, wanneer de yod binnen de zajin is opgenomen. Tot hier de geheimen van het haar voor de meesters van het oordeel, die de wegen en geheimen van de Tora kennen, om de verborgenheid van de mensenkinderen die naar Gods beeld zijn verborgen te herkennen; een naam die zich in verschillende wegen verdeelt:",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף עא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "In het geheim van het voorhoofd: de letter nun, die de volmaaktheid van de zajin is. Soms is zij in het geheim van de zajin opgenomen, soms staat zij alleen. Een voorhoofd dat dun en enkelvoudig is, zonder ronding: dit is een mens die niet in zijn denken gesetteld is. Hij meent dat hij wijs is en weet het niet; hij is in zijn geest verward; hij lacht (variant: bijt) met zijn tong als een slang. De rimpels van zijn voorhoofd zijn groot, en zij staan niet in paren; wanneer hij spreekt, worden die rimpels op zijn voorhoofd en staan niet in paren. De andere tekens op het voorhoofd staan allemaal in paren. Deze moet zich maar kort verbinden en niet lang; alles wat hij doet en denkt is voor zijn eigen voordeel, en hij let niet op het voordeel van anderen; hij is helemaal geen meester van geheimen. Dit is (Spreuken 11:13): “Wie als kwaadspreker rondgaat, onthult geheimen”, en hij overweegt zijn woorden helemaal niet. Dit is in het geheim van de letter nun die in de zajin is opgenomen, en hij wordt niet “trouw van geest” genoemd in standvastigheid. Een dun voorhoofd met een ronde vorm: dit is een wijs mens in wat hij beschouwt; soms is hij verward in zijn geest, zijn liefde is vreugde, hij is barmhartig voor allen; hij kijkt naar vele zaken; als hij zich met de Tora bezighoudt, zal hij nog wijzer worden. Drie grote, hoge rimpels op zijn voorhoofd wanneer hij spreekt: drie rimpels dicht bij het ene oog en drie rimpels boven het andere oog; hij weent wanneer hij toornig is. Dit is beter dan het lijkt; hij werpt achter zijn schouders alle wereldse zaken, zowel in zijn daden als in andere woorden, en het kan hem niet schelen; ieder mens slaagt in de Tora…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף עא ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "…en is bedroefd over de mensenkinderen. Dit staat tussen tsadi en samech, verborgen over zijn bezit; hij wil niet onthullen en zich openbaren in zijn daden. Hij is een vrek, en zijn haar is hiermee en daarmee verbonden en hangt; hij denkt niet dat hij zich goed moet kleden, wat hij draagt wordt niet goed verzorgd. Zijn voorhoofd is groot: drie tekens aan de rechterkant, vier aan de linkerkant, en twee tekens gaan ertussen in. Dit is wanneer hij spreekt; dan strekt hij de huid van zijn voorhoofd uit, en deze tekens zijn niet zo goed zichtbaar. Hij gaat met gebogen hoofd, rechts van links, links van rechts; altijd bedroefd, hij is een rouwende, een meester van de boze tong. Hij denkt dat hij in al zijn daden wijs is; hij is een meester van vijandschap jegens allen die zich met de Tora bezighouden. Aan zijn linkerarm heeft hij een zwart teken, met vier kleine haren daarop, en twee grote die hangen met rood. Haar dat hangt en niet recht is, noch rood noch zwart; zijn voorhoofd is noch groot noch klein. Dit staat tussen samech en tsadi, verbonden met zajin. Op zijn voorhoofd is één groot teken dat van de ene zijde naar de andere loopt, en twee andere tekens, maar niet zo duidelijk getekend, omdat zij niet van zijde tot zijde lopen zoals dit. Vier kleine rimpels staan tussen twee lijnen op de bovenste wortel van de neus. Dit is de meester van vreugde, wijs en helder, mild met zijn bezit; in alles wat hij zich inspant te kennen is hij wijs. Naar het moment is hij boos, en naar het moment is zijn toorn bedaard; hij koestert geen vijandschap voor altijd; soms is hij goed, soms niet zo sterk; hij staat in de maat. Wanneer hij terugkeert tot zijn Meester, neemt zijn Meester hem bij de hand en hij stijgt op tot grote eer; allen hebben hem nodig. De samech gaat voortdurend meer naar hem toe dan de tsadi; allen die hem slechte raad geven, slagen niet, en die raad houdt geen stand, en zij kunnen hem geen schade doen. Hij lijkt bedrieglijk en is dat niet; samech en tsadi komen tegen hem in opstand, en daarom stijgt hij en daalt hij. Wanneer hij terugkeert tot zijn Meester, wint de samech, en zijn wil is in alles. Hij is barmhartig, en weent als hij vol van barmhartigheid is. Één teken heeft hij op zijn rechterarm, en het gezicht staat, en er zijn helemaal geen haren op. Als het haar gekruld is en niet onder de oren hangt, en het is gekruld boven de oren…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף עא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raza de-Razin"
+        }
+      ]
+    },
+    {
+      "id": "72a",
+      "title": "II 72a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…dat hij er meer dan andere wereldse zaken mee bezig is. Soms hecht zijn wil zich aan de Heilige, gezegend zij Hij, en soms niet; in het oordeel slaagt hij niet, hij houdt zich verre van het oordeel. Dit is het geheim van de nun alleen, niet verbonden met de zajin; en omdat hij niet met de zajin is verbonden, houdt hij zich verre van het oordeel en staat er niet in, en liefde is zijn kant. Een voorhoofd dat zonder ronding is en groot: dit is een mens die altijd, wanneer hij staat en wanneer hij gaat, zijn hoofd buigt. Deze verdeelt zich in twee kanten, en die kanten zijn waanzin. De ene kant is zijn zichtbare waanzin, die andere mensen kennen, die voor allen getoond wordt; en hij is dwaas. In zijn voorhoofd zijn vier grote rimpels; soms, wanneer hij spreekt, rimpelen zij op zijn voorhoofd, en soms, wanneer zijn voorhoofd in zijn huid uitgerekt is, worden zij niet gezien. Andere grote rimpels verschijnen aan de zijde van zijn ogen. Hij lacht om te bedekken, zijn mond is groot; hij is niet een man van winst. De Andere Kant is de waanzin waarmee hij bedekt is, en mensen kijken niet in hem. Hij is slim in wat hij zich mee bezighoudt, zelfs in de Tora, maar niet om haar zelf, alleen om trots te zijn voor de mensen, en alles met gefluister en hoogmoed van het hart, om te tonen dat hij rechtvaardig is en het niet is. Al zijn woorden zijn niet voor de naam van de Heilige, gezegend zij Hij, maar voor de mensen; en hij berekent raadslagen en bestuurt zichzelf als een uiterlijke gedraging, zodat zij naar hem kijken. Dit is in het geheim van de nun, verbonden met de zajin. Een voorhoofd dat in een grote ronde vorm is: hij is open van ogen, die alles in hem herinneren (variant: wij herinneren). Hij kent alles waar hij naar streeft, zelfs zonder leraar die hem onderwijst; hij slaagt in alles waar hij naar streeft, en in geld slaagt hij soms en soms niet. Uit een kleine zaak beschouwt hij veel zaken; hij wordt wijs genoemd. Hij geeft niet om wereldse zaken, zelfs als hij weet dat hij zal worden vernederd…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף עב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "…dit staat in zijn spreken. Zijn voorhoofd is groot, maar niet zo groot; zijn lijnen zijn vijf: drie kruisen van de ene kant naar de andere, en twee kruisen niet. Hij is een man van twist en veel in zijn huis; al zijn daden zijn haastig. Hij lijkt goed en is het niet; hij prijst zichzelf om wat er in hem niet is. Deze staat alleen in de letter zajin, en stijgt tot in de verte alleen in de letter tsadi; hij bereikt en bereikt niet. De samech is er in hem helemaal niet. Hij is vrolijk in zijn spreken en niet meer; hij dringt binnen in wat hem niet verschijnt. Wie zich bij hem voegt, moet zich wachten voor zijn bedrog, maar met hem slaagt hij. Haar dat hangt en niet recht wordt, en zijn haar is groot: vijf tekens daarin die elkaar bereiken en niet bereiken. Zijn ogen zijn geel en scherp; deze buigt het hoofd. Hij lijkt goed en gezegend en is het niet; hij prijst zichzelf als hij zich met de Tora bezighoudt als een grote man, sterk van aard. Wanneer hij spreekt, rimpelt hij zijn neus en rekt hij de huid van zijn voorhoofd uit. Al zijn daden zijn voor het oog van de mensen; hij slaagt in geld; hij is een bedrieger in al zijn daden, een meester van de boze tong, die weet zich in alles tegen de mensen te beschermen. Waanzin is in hem, en hij is bedekt door wat hij doet; hij brengt twisten teweeg door te fluisteren. Zijn oren zijn groot en staan op hun plaats onder het haar; dit staat in tsadi en zajin. En daarom zijn zijn daden voor het oog van de mensen. Drie haren hangen van achter zijn schouders zonder enig teken; wie zich bij hem voegt slaagt niet, en hij slaagt door zijn bedrog en lijkt voor een ander rechtvaardig, en hij denkt dat hij zijn daden tegenover hen recht maakt. Haar dat gekruld is en onder de oren hangt: als hij ongetrouwd is, één teken op zijn voorhoofd, en drie rimpels aan de wortel van zijn neus tussen zijn rimpels. Hij is een meester van vreugde, open in alles, een bedrieger, en mild; hij is mild voor wie dicht bij hem komen; dit staat in samech en zajin. En wanneer hij oud is, veranderen de letters: zajin aan het hoofd en samech ermee. Hij is alleen thuis mild, hij slaagt in zijn geld, een bedrieger; hij wijkt niet van dat pad af. Op de linker rimpel is één klein teken, dat een mens hem gaf in de dagen van zijn jeugd. Hij sluit zijn rechteroog; vijf rimpels aan de wortel van de neus bij de opening, tussen de rimpels van zijn ogen. Licht gekruld haar op…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "רזא דרזין דף עב א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raza de-Razin"
+        }
+      ]
+    }
+  ]
+}

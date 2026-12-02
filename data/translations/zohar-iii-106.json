@@ -1,0 +1,1112 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 3,
+  "chapters": [
+    {
+      "id": "43a",
+      "title": "III 43a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Het is als bij een mens die een handvol kruiden in zijn hand neemt, ze samen bijeenbrengt en ze in één keer zaait; daarna komt ieder afzonderlijk op zijn eigen tijd op. Zo doet de Heilige, gezegend zij Hij, zijn werken in wijsheid: met wijsheid neemt Hij alles samen en zaait het, en daarna komen ze elk afzonderlijk op hun tijd tevoorschijn. Dit is wat geschreven is: “Gij hebt het alles met wijsheid gemaakt” (Psalm 104:24).",
+          "notes": [],
+          "uncertainties": [
+            "het woord voor de handvol is onzeker; hier gelezen als kruiden of zaden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Abba zei: “Hoe talrijk zijn uw werken, JHWH” (Psalm 104:24). Hoe talrijk zijn de werken van de heilige Koning! En al die werken zijn verborgen in wijsheid! Dit is wat geschreven is: “Gij hebt het alles met wijsheid gemaakt”: allemaal zijn zij besloten in wijsheid. En zij komen alleen naar buiten via de bekende paden van de handen, naar Bina (Begrip). Vandaar worden alle dingen gemaakt en ingericht. Dit is wat geschreven is: “En door inzicht wordt het gegrondvest” (Spreuken 24:3). Daarom: “Gij hebt het alles met wijsheid gemaakt”, in Bina.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“De aarde is vervuld”: de aarde, dit is de Gemeenschap van Israël, want van daaruit wordt alles gevuld, zoals gezegd: “Alle beken stromen naar de zee” (Prediker 1:7). “Uw bezit”: want zij heeft ze daarna voortgebracht. Dit is wat geschreven is: “Dit zijn de geboorten van de hemel en de aarde, toen ze geschapen werden” (Genesis 2:4). “Toen ze geschapen werden” betekent: door de hee werden ze geschapen. Daarom: “vervuld is de aarde, uw bezit”.",
+          "notes": [
+            "het woord “geschapen” bevat de letter hee; de Zohar speelt daarmee."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: wanneer een mens komt om geheiligd te worden en zich met zijn vrouwelijke deel te verenigen door zijn heilige wil, wekt zich in hem de heilige geest die man en vrouw samen omvat. De Heilige, gezegend zij Hij, geeft aan een dienaar die over de nood van de mensenkinderen is aangesteld een teken; deze neemt die geest in zijn hand en laat hem weten naar welke plaats hij hem moet zenden. Dit is wat geschreven is: “En de nacht zei: Een man is ontvangen” (Job 3:3). De nacht zei tegen die dienaar: “Een man van die-en-die is ontvangen!” En de Heilige, gezegend zij Hij, legt die geest op wat Hij hem opdraagt, en dat is al verklaard. Dan daalt de geest af en er is een schaduw bij hem: die welke in zijn beeld boven staat. In die schaduw groeit hij; met die schaduw gaat hij in deze wereld. Dit is wat geschreven is: “Toch wandelt de mens in een schaduw” (Psalm 39:7). Terwijl deze schaduw bij de mens gevonden wordt, staat hij in deze wereld met zijn schaduw, en het zijn er twee die zich samenvoegen. En koning Salomo waarschuwde de mensenkinderen en zei: “Totdat de dag ademt en de schaduwen vluchten” (Hooglied 2:17). Twee!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "In het boek van de toverkunst van Asmodai hebben we gevonden: wie tovenarij wil bedrijven van de linkerzijde en zich daaraan wil hechten, die gaat staan bij het licht van een lamp of op een plaats waar zijn schaduw te zien is, en zegt de woorden die voor die toverij zijn vastgesteld. Hij roept die onreine zijden aan met hun onreine namen, en hij roept zijn schaduwen op tot degene die hij roept, en hij zegt dat hij door zijn eigen wil voor hen is aangesteld. Die mens gaat uit het gezag van zijn Heer, en zijn pand heeft hij aan de onreine zijde gegeven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Met de toverwoorden die hij uitspreekt en waarmee hij zijn schaduwen oproept, verschijnen twee geesten. Zij schikken zich in zijn schaduwen in de gedaante van mensen. Zij brengen hem woorden over die kwaad zijn, en woorden die goed zijn op bekende tijden. En deze twee geesten, die niet waren opgenomen in het geheel van het lichaam, worden nu opgenomen in die schaduwen en richten zich daarin in, en zij brengen de mens woorden die kwaad zijn. Dit is wat uit het gezag van zijn Heer gaat, en zijn pand heeft hij aan de onreine zijde gegeven!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Kom en zie: het is een mens verboden zijn huisraad weg te gooien of het aan de Andere Kant toe te vertrouwen, of een ander woord van die aard, want er staan veel boze wachters van de wet klaar om op dat woord te reageren. Vanaf dat moment rust er geen zegen op hem, want hij behoort tot de Andere Kant. Des te meer wie zijn wil richt op dat hoge goed van hem, naar de Andere en de Andere Kant, want hij was van wat hij aanriep. En wanneer de dagen van de mens naderen om uit deze wereld te gaan, dan komt die hoge schaduw die hem was gegeven, en de kwade geest die zich elke dag aan hem hechtte, komt en neemt die schaduw, richt zich daarin in en gaat weg, en keert nooit meer bij de mens terug. Dan weet men dat hij van alles is verstoten!",
+          "notes": [],
+          "uncertainties": [
+            "de “boze wachters van de wet” (in het Aramees: gardinei nimosin) is een onzekere lezing."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Kom en zie: wanneer de ziel afdaalt om deze wereld binnen te gaan, daalt zij af in de Hof van Eden op aarde en ziet de glorie van de geesten van de rechtvaardigen, die staan, rij na rij. Daarna gaat zij naar de Gehinnom en ziet daar de goddelozen die “wee, wee” roepen en over wie niemand zich ontfermt. En over alles getuigt zij met een getuigenis. En die heilige schaduw staat boven haar, totdat zij de wereld binnengaat.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "(Deze bladzijde bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מג א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "43b",
+      "title": "III 43b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Wanneer zij de wereld binnengaat, ontmoet die schaduw haar, deelt in haar lot en groeit met haar mee, zoals gezegd: “Toch wandelt de mens in een beeld” (Psalm 39:7). In die schaduw vinden de dagen van de mens plaats, en daaraan hangen ze. Dit is wat geschreven is: “Want wij zijn van gisteren en weten niets, want onze dagen op aarde zijn een schaduw” (Job 8:9). “Want de schaduw van onze dagen”, zeker!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Vanaf de dag dat een vrouw zwanger wordt tot de dag dat zij baart, weten de mensenkinderen niet hoe groot en hoe hoog de werken van de Heilige, gezegend zij Hij, zijn. Dit is wat geschreven is: “Hoe talrijk zijn uw werken, JHWH” (Psalm 104:24). Kom en zie! Alle geesten van de wereld zijn samengesteld uit man en vrouw. Wanneer zij uitgaan, gaan man en vrouw samen uit. Daarna worden ze op hun weg van elkaar gescheiden. Als de mens verdienstelijk is, verenigen zij zich later weer, en dat is wat “zijn gezelle” betekent. En zij verbinden zich in één paring, het geheel: geest en lichaam, zoals geschreven is: “De aarde brenge levende ziel voort naar haar soort” (Genesis 1:24). Wat is “naar haar soort”? De geest van de mens die uitgaat, zijn paar, die op hem lijkt. En wat is “de aarde”? Zoals gezegd: “Ik ben gevormd in de diepten van de aarde” (Psalm 139:15), en dat is al verklaard. “De aarde brenge voort”, zeker, want het komt daaruit voort!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Levende ziel”: zoals wij hebben vastgesteld, dat is de geest van de eerste mens. Dit is wat geschreven is: “En van de vrucht van de boom die midden in de hof is” (Genesis 3:3). “De vrucht van de boom”: dat is de Heilige, gezegend zij Hij. “Die midden in de hof is”: die midden in de vrouw is. Wij hebben geleerd: “Dit is de vrouw die zaad ontvangt en een zoon baart”, er staat geschreven “zoon”, en het is niet zo dat man en vrouw samen werden gevoegd op de gewone wijze van de wereld! Omdat zij bewerkten dat zij niet samenkwamen, zoals zij van boven als paren uitgingen! Want de eerste mens en zijn paring zondigden tegen de Heilige, gezegend zij Hij. Daarom worden zij gescheiden wanneer zij van boven uitgaan, totdat het welgevallen is bij de Heilige, gezegend zij Hij. Als de mens verdienstelijk is, geeft men hem zijn gezellin; zo niet, dan scheidt men haar van hem, geeft haar aan een ander, en men brengt kinderen voort die niet zoals het hoort zijn. Daarom staat geschreven: “Mijn geest zal niet eeuwig met de mens strijden” (Genesis 6:3). Wat is “mijn geest”? Had er niet “zijn geest” moeten staan?! Die twee geesten die als paren uitgaan, zullen niet samen strijden. Daarom staat geschreven: “en zij baarde een zoon”, en het is niet zo dat man en vrouw samen werden gevoegd op de gewone wijze van de wereld. Dat hebben zij bewerkt!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Elazar zei: “Dat is niet zo! Want alles is tegelijk samengesteld uit man en vrouw, en het wordt daarna gescheiden! Maar bij “en zij baarde een zoon” zijn zij tegelijk samengesteld vanuit de rechterzijde! En als zij “een dochter baart”, zijn zij samengesteld tot één: vrouw en man vanuit de linkerzijde. Want de linkerzijde heerst meer over de rechterzijde, en het mannelijke wordt onderworpen aan de rechterzijde, die niet heerst. Dan is de man die uit de vrouw voortkomt van de linkerzijde geheel als een vrouw van gedrag! Maar de man die voortkomt uit de rechterzijde, die heerst, en de vrouw die uit hem voortkomt wordt onderworpen, want de linkerzijde heerst niet. Daarom staat geschreven: “en zij baarde een zoon”. En hoeveel duizenden en tienduizenden komen in één tijd in de wereld!”",
+          "notes": [],
+          "uncertainties": [
+            "de redenering over linker- en rechterzijde is in de bron verward; hier letterlijk weergegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Vanaf de dag dat zij hen voortbrengt, worden hun zielen niet benoemd totdat zij in het lichaam gevestigd zijn. En hoe lang duurt dat? Drieëndertig dagen. Dit is wat geschreven is: “en dertig dagen en drie dagen” (Leviticus 12:4). “En onrein zeven dagen” (Leviticus 12:2): want gedurende die zeven dagen komen de geesten niet bij haar om zich aan haar te hechten, en in deze zeven dagen gaat de geest door het lichaam om zijn plaats te vinden. Dan staat geschreven: “En het zal zeven dagen onder zijn moeder zijn” (Leviticus 22:27).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Op de achtste dag keren de geest en het lichaam terug om te verschijnen voor de Matrone, en zich aan haar en aan het mannelijke te verbinden, in het lichaam en in de geest. “En dertig dagen en drie dagen zal zij zitten in bloed van reinheid” (Leviticus 12:4): opdat de geest zich in het lichaam vestigt. En die drie dagen, wat doen zij? Het zijn de drie dagen van de besnijdenis, wanneer de wond pijn doet en de geest zijn verblijf niet in het lichaam neemt zoals op de andere dagen. Daarom: “En dertig dagen en drie dagen zal zij zitten in bloed van reinheid.”",
+          "notes": [],
+          "uncertainties": [
+            "de zinsnede over “de drie dagen van de besnijdenis” en het woord voor het kind is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“In bloed van reinheid”: eerst staat er “bidmei tohara”, daarna “jemei tohara” (de dagen van haar reinheid). “Bidmei tohara”: dit zijn de bloedingen van de besnijdenis, bloed na bloed dat uit het kind komt. En de Heilige, gezegend zij Hij, bewaakt die bloedingen gedurende al deze dagen. Dit is wat geschreven is: “Zij zal zitten in bloed van reinheid”, reinheid zonder dat de laatste hee wordt vermeld. Opdat je niet zegt: de reinheid van de Matrone. Maar “reinheid” alleen, “bloed van reinheid” wordt het genoemd. Dit zijn zuivere bloedingen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מג ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“En op de achtste dag zal het vlees van zijn voorhuid besneden worden” (Leviticus 12:3). Dit gebod is om op de achtste dag te snijden, het decreet van het heilige Verbond, een hoog geheim, zoals geschreven is: “Het geheim van JHWH is voor wie Hem vrezen, en zijn verbond om hun dat bekend te maken” (Psalm 25:14). Voor wie? Voor hen die Hem vrezen, die de zonde vrezen. Want het geheim van het heilige Verbond is niet geschikt om aan iemand anders dan hen geopenbaard te worden!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "9",
+          "nl": "Het geheim van het heilige Verbond is al eerder verklaard en op vele plaatsen besproken. Dit geheim van de acht dagen is de verplichting over de wereld voor het hele heilige volk, zoals geschreven is: “En op de achtste dag zal het vlees van zijn voorhuid besneden worden.” “De achtste dag”: dat is het heilige Verbond zelf, en dat is de achtste boven alle trappen. En het decreet van dat Verbond is: de voorhuid moet vóór het verbond worden weggenomen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מג ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "44a",
+      "title": "III 44a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“Aan geen heilige zaak zult gij raken, en het heiligdom zult gij niet betreden” (Leviticus 12:4). Kom en zie! Elke dag neemt de Gemeenschap van Israël voedsel uit het paleis van de Koning om de geesten van de mensenkinderen te voeden, en zij voedt hen in heiligheid, behalve deze geesten, totdat zij in het lichaam gevestigd zijn. Na de drieëndertig dagen let zij elke dag op hen, want de geesten hechten zich aan het lichaam zoals de andere mensen van de wereld. Zoals zij alleen op een volkomen plaats verblijft, zo is al haar werk van die aard, totdat het volmaakt is. “Aan geen heilige zaak zult gij raken”: om er acht op te geven. “En als zij een dochter baart” (Leviticus 12:5): zoals wij verklaard hebben, dat de linkerzijde meer heerst en de rechterzijde wordt onderworpen. Daarom is alles het ene tegen het andere! De vrouw is ver van het mannelijke, zodat de geest zich aan het lichaam verbindt, want de linkerzijde is niet zo gevestigd als de rechterzijde, en zij bevindt zich in grotere kracht.",
+          "notes": [],
+          "uncertainties": [
+            "de slotzin van deze alinea is in de bron elliptisch."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Wanneer een vrouw zwanger wordt en een zoon baart” (Leviticus 12:2). Rabbi Jehoeda begon en zei: “Niemand is heilig als JHWH, want er is niemand naast U, en er is geen rots als onze God” (1 Samuël 2:2). Dit vers is moeilijk! “Niemand is heilig als JHWH” zou betekenen dat er een andere heilige is, omdat er staat “als JHWH”!? En “er is geen rots als onze God” zou betekenen dat er een andere rots is!? Maar zeker: niemand is heilig als JHWH! Want hoeveel heiligen zijn er niet: heiligen boven, zoals geschreven is: “en op het woord van de heiligen is de vraag” (Daniël 4:14). Israël is heilig, zoals geschreven is: “Gij zult heilig zijn” (Leviticus 19:2). En allen zijn heilig! Maar niet heilig zoals JHWH! En waarom? Omdat geschreven is: “want er is niemand naast U.” Wat betekent “want er is niemand naast U”? Dat de heiligheid van de Heilige, gezegend zij Hij, buiten hun heiligheid staat: Hij heeft hun heiligheid niet nodig. Maar zij zijn niet heilig buiten U. Dit is “want er is niemand naast U”: er is geen heiligheid van hen buiten U.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En er is geen rots als onze God”: zoals verklaard, de Heilige, gezegend zij Hij, vormde een gedaante binnen een gedaante en richtte haar in, blies de levensgeest en bracht hem naar buiten in de lucht van de wereld. Een andere uitleg: “en er is geen rots als onze God”. Er zijn rotsen die “rots” genoemd worden: “Kijk naar de rots waaruit gij gehouwen zijt” (Jesaja 51:1), “en gij zult op de rots slaan” (Exodus 17:6), “zie, ik sta daar voor u op de rots bij Horeb” (Exodus 17:6). Allemaal worden zij “rots” genoemd. “Er is geen rots als onze God” onder hen allen, want Hij heeft heerschappij en koningschap over alles!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Chijja en Rabbi Acha zaten op een nacht bij Rabbi Abba. Zij stonden op in het midden van de nacht om de Tora te bestuderen. Toen zij naar buiten gingen, zagen zij een ster die drie keer tegen andere sterren stootte en haar licht verborg. Intussen hoorden zij twee stemmen van twee kanten: één stem van boven, van de noordkant, en één stem van beneden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Op dat moment, wanneer het heilige volk zich verzamelt om die voorhuid vóór het verbond weg te nemen, verzamelt de Heilige, gezegend zij Hij, zijn hele gevolg en verschijnt werkelijk om die voorhuid van boven vóór de heilige Tekening weg te nemen. Want alle daden die Israël beneden verricht, worden boven opgewekt. Op dat moment wordt die voorhuid van het hele heilige volk naar boven verdreven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מד א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "6",
+          "nl": "Voor die voorhuid bereidt men een vat van stof, om de voorhuid erin te laten wonen, in het geheim van wat geschreven is: “En slang, stof is zijn brood” (Jesaja 65:25), “en stof zult gij eten al de dagen van uw leven” (Genesis 3:14). Hieruit volgt dat men daar geen lawaai hoeft te maken, hoewel men het vóór dit verbond wegsnijdt. En de plaats daarvan, wanneer hij van dit verbond is verwijderd, is stof! Want nadat die slang van de mens was verwijderd, legde de Heilige, gezegend zij Hij, hem zijn woning in het stof, zoals geschreven is: “Stof zult gij eten al de dagen van uw leven.” En toen de Heilige, gezegend zij Hij, hem van de mens verwijderde, plaatste Hij hem in het stof en richtte Hij hem in. Op precies dezelfde wijze moeten wij, wanneer wij de voorhuid verwijderen, stof voor hem bereiden om er zijn woning in te hebben!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מד א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Elke mens moet dat kind als offer aan de Heilige, gezegend zij Hij, brengen, met vreugde en een goed hart, om het onder de vleugels van de Shechina te brengen. En het wordt voor de Heilige, gezegend zij Hij, beschouwd als een volkomen offer dat welgevallig wordt aangenomen. En dit offer is als het offer van vee: het ene voor acht dagen en het andere voor acht dagen, zoals geschreven is: “En van de achtste dag af en verder zal het welgevallig zijn” (Leviticus 22:27), wanneer één week voorbij is. Zodra die week voorbij is, is het “welgevallig”: het ene als offer en het andere als offer. Waarom? Omdat het zich hecht en komt bij die sabbat van het geheim van het heilige Verbond. Daarom is alles in het hoogste geheim!",
+          "notes": [],
+          "uncertainties": [
+            "de zin over “het ene voor acht dagen en het andere voor acht dagen” is in de bron onduidelijk."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מד א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "44b",
+      "title": "III 44b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "En die stem riep en zei: “Komt en verzamelt u om uw erfdeel te ontvangen! Nu is de bewaking van de vrouwelijke zijde geopend! De Heilige, gezegend zij Hij, is binnengegaan om in de hof te wandelen en zich te verlustigen met de rechtvaardigen die in de hof zijn.” Die stem ging voorbij en zweeg.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Acha en Rabbi Chijja keerden terug. Zij zeiden: “Dit is zeker een tijd van welbehagen! Het ontwaken van de Gemeenschap van Israël is om zich te verenigen met de heilige Koning!” Rabbi Acha zei: “Het is zeker zo dat de Gemeenschap van Israël zich alleen met de Heilige, gezegend zij Hij, verenigt door middel van zang, door haar lof voor Hem. Totdat de morgen komt en de Koning haar de gouden scepter van genade uitreikt. Het geheim van dit woord is zoals wij zeggen: “En de koning reikte Ester de gouden scepter uit die in zijn hand was” (Ester 5:2). En denk niet dat de koning deze alleen aan haar uitreikt, maar aan haar en aan allen die zich met haar verbinden! Kom, laten wij ons samen verbinden!” Zij gingen zitten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Acha begon en zei: “En JHWH God zei: Het is niet goed dat de mens alleen is” (Genesis 2:18). Waarom begon hij met dit vers? Maar het is al gezegd: daarom staat er bij de tweede dag niet “dat het goed was”, omdat de mens op het punt stond zich te scheiden. En er staat: “Het is niet goed dat de mens alleen is.” Was hij dan alleen? Er staat immers: “Man en vrouw schiep Hij hen” (Genesis 5:2), en wij hebben geleerd: de mens werd geschapen met twee gezichten! En toch zegt gij: “Het is niet goed dat de mens alleen is”!? Maar zijn vrouwelijke deel was niet aan hem gehecht en had geen tegenover zich, omdat zij aan zijn zijde was en beiden achter elkaar samen waren, en zo was de mens alleen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Ik zal hem een hulp maken die tegenover hem staat”: wat is “tegenover”? Tegenover zijn gezicht: dat zij zich aan elkaar hechten, gezicht tegen gezicht. Wat deed de Heilige, gezegend zij Hij? Hij sneed en nam het vrouwelijke van hem af. Dit is wat geschreven is: “En Hij nam een van zijn ribben” (Genesis 2:21). Wat is “een”? Dat is zijn vrouw, zoals gezegd: “Eén is mijn duif, mijn volmaakte” (Hooglied 6:9). “En Hij bracht haar tot de mens”: Hij richtte haar toe als bruid en bracht haar om tegenover zijn gezicht te staan, gezichten die elkaar verlichten. En zolang het vrouwelijke aan zijn zijde gehecht was, was de mens alleen; daarna stegen de twee op en stonden zeven samen.",
+          "notes": [],
+          "uncertainties": [
+            "de slotzin (“zeven samen”) is in de bron elliptisch en kan ook op de zeven zegeningen slaan."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie! Op het moment dat zij voor Adam werd klaargemaakt, zegende de Heilige, gezegend zij Hij, hen! Dit is wat geschreven is: “En God zegende hen” (Genesis 1:28), zoals de voorzanger die de bruid zegent met zeven zegeningen. Hieruit leren wij: bruidegom en bruid, zodra zij met de zeven zegeningen zijn gezegend, worden samengevoegd, naar het voorbeeld van boven. Daarom: wie zich met een andere vrouw verbindt, begaat een gebrek in de paring, want de paring van de Gemeenschap van Israël met de Heilige, gezegend zij Hij, is er alleen, in zijn barmhartige tijd en in zijn tijd van oordeel!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie! Wie zich met een andere vrouw verbindt, is als iemand die liegt tegen de Heilige, gezegend zij Hij, en tegen de Gemeenschap van Israël! Daarom vergeeft de Heilige, gezegend zij Hij, hem niet door berouw, en het berouw blijft hangen totdat hij uit de wereld verdwijnt. Dit is wat geschreven is: “Dan zal deze ongerechtigheid voor u niet verzoend worden totdat gij sterft” (Jesaja 22:10). En wanneer? Op het moment dat hij zich in berouw naar die wereld begeeft, en daar zijn straf moet ontvangen.",
+          "notes": [],
+          "uncertainties": [
+            "het bijbelvers is in de bron gegeven als Jesaja 22:10; de tekst die hier wordt aangehaald staat in Jesaja 22:14."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Elazar zei: Wie tegen de Gemeenschap van Israël liegt, zal niet door berouw worden aangenomen, totdat hij het oordeel van de Gehinnom heeft ondergaan. Des te meer wie tegen de Gemeenschap van Israël en tegen de Heilige, gezegend zij Hij, liegt! En des te meer als hij ertoe komt de Heilige, gezegend zij Hij, te laten maken dat er een bastaard-beeld ontstaat bij een andere vrouw, en de mond van de Koning tegenspreekt!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Chijja begon en zei: “Wie zijn vader en moeder beroofd, en zegt: het is geen overtreding, die is een metgezel van een verderfelijk mens” (Spreuken 28:24). “Zijn vader”: dat is de Heilige, gezegend zij Hij; “zijn moeder”: dat is de Gemeenschap van Israël. Wat is “beroven”? Zoals gezegd: “Gij hebt de arme in uw huizen beroofd” (Jesaja 3:17). Wie is dat? Wie een andere vrouw begeert, die niet zijn gezellin is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Daar hebben wij geleerd: “Wie van deze wereld geniet zonder zegen, is als iemand die de Heilige, gezegend zij Hij, en de Gemeenschap van Israël berooft,” zoals geschreven is: “die zijn vader en moeder beroofd.” “Wie van deze wereld geniet”, in het algemeen: dat is zijn vrouw! Wie zich aan zijn vrouw hecht om van haar te genieten, ook als zij ongetrouwd is en hij van haar geniet zonder zegen, is als iemand die de Heilige, gezegend zij Hij, en de Gemeenschap van Israël berooft! Waarom? Omdat hun paring de zeven zegeningen is. En als het voor een ongetrouwde vrouw zo is, hoeveel te meer voor hem die zich aan een andere vrouw hecht, die staat zoals boven in de paring van de zeven zegeningen. Hoeveel te meer!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "“Die met een verderfelijk mens verbonden is” (Spreuken 28:24): dat is Jerobeam, zoals verklaard. “En zegt: het is geen overtreding”: dat hij zegt: “Zij is ongetrouwd, waarom zou het verboden zijn?” Daarom is hij een beroover van zijn vader en moeder! En niet alleen dat, maar hij is een metgezel van een verderfelijk mens. Wie is de verderfelijke mens? Die het beeld en de inrichting van boven ontwijdt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מד ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "(Deze bladzijde bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "45a",
+      "title": "III 45a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Des te meer wie de vrouw van zijn metgezel begeert en zich aan haar hecht: die ontwijdt nog meer! Daarom is hij voor eeuwig ontwijd! “Een verderfelijk mens”: die ontwijdt boven en ontwijdt beneden. En hij ontwijdt ook zijn eigen ziel, zoals geschreven is: “Wie zijn ziel verderft, die doet het zelf” (Spreuken 6:32).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Abba begon en zei: “Laat mij gaan, want de dageraad is opgekomen” (Genesis 32:27). “Laat mij gaan”: was er dan een band in Jakobs hand? Maar gezegend zijn de rechtvaardigen, over wie de Heilige, gezegend zij Hij, zich ontfermt, Hij laat hun eer nooit voor eeuwig los! Dit is wat geschreven is: “Hij zal de rechtvaardige nooit laten wankelen” (Psalm 55:23). En er staat: “Hij raakte de heup van Jakob aan” (Genesis 32:26)? Maar dat was aan zijn eigen kant, en dat is al gezegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Er staat: “En hij overnachtte die nacht in het kamp” en er staat: “En hij nam hen en bracht hen over de beek” (Genesis 32:22-24). Wat was Jakobs bedoeling om hen ’s nachts over de beek te brengen? Maar hij zag een aanklager die tussen zijn kamp rondging. Jakob zei: “Ik zal naar de andere oever van de rivier gaan, misschien wordt er geen verwarring gevonden.” Wat zag hij? Hij zag een vlam van vuur die brandde en tussen zijn tenten vloog. Jakob zei: “Het is beter hier weg te gaan; de rivier scheidt, en er zal geen verwarring worden gevonden.” Meteen: “En hij nam hen en bracht hen over de beek.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“En Jakob bleef alleen achter” (Genesis 32:25). Hieruit leren wij: wie alleen in het huis gevonden wordt, ’s nachts, of overdag in een huis dat van de andere huizen is afgezonderd, des te meer ’s nachts, of wie ’s nachts alleen gaat, die kan schade lijden. Kom en zie! “En Jakob bleef alleen achter”: dan “worstelde een man met hem” enzovoort!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Wij hebben geleerd: het komt van de zijde van het oordeel, en zijn heerschappij is aan de zijde van de nacht. Wat betekent “aan de zijde van de nacht”? Om in de ballingschap te gaan. Zodra het licht opkomt, verzwakt zijn kracht, en de kracht van Jakob wordt sterker, want hij komt van de zijde van de nacht. Tijdens de nacht kon Jakob het hem niet doen. Toen het licht opkwam, werd de kracht van Jakob versterkt; hij greep hem vast en overwon hem. Jakob zag dat hij een afgezant was en zei tegen hem: “Laat mij los, want ik kan u niet aan!” Waarom kon hij hem niet aan? Omdat het licht was opgekomen en zijn kracht gebroken was, zoals geschreven is: “Toen de morgensterren tezamen zongen en alle zonen Gods juichten” (Job 38:7). Wat is “juichten”? Dat allen die van de zijde van het oordeel komen, verbrijzeld werden. Toen werd Jakob sterk en greep hem vast. Hij zei tegen hem: “Laat mij los, want de dageraad is opgekomen” (Genesis 32:25): de tijd is gekomen om de lof van de Heilige, gezegend zij Hij, te zingen en te verzamelen. En hij zei: “Ik laat u niet los, tenzij gij mij zegent.” Het had moeten zijn: “als gij mij zegent”!? Wat betekent “tenzij gij mij zegent”? Maar Jakob zei: “Zeker, mijn vader zegende mij met die zegeningen die hij aan Esau wilde geven, en ik ben bang voor u vanwege die zegeningen. Erken ik ze of niet, dan zal er een aanklager tegen mij gevonden worden vanwege hen.” Meteen zei hij tegen hem: “Jakob zal niet langer uw naam zijn” (Genesis 32:29). Wat zegt hij hem? Maar dit zegt hij hem: “Niet met wijsheid en niet met uitstel bracht gij die zegeningen met u mee! Uw naam is niet langer Jakob, want het was niet met uitstel! Maar Israël: Israël zal zeker u loven, en daaruit komen zegeningen voort, omdat gij hem hebt vastgehouden. Daarom loven ik en alle andere scharen hen!” “Want gij hebt gestreden met God en met mensen en gij hebt overwonnen” (Genesis 32:29). “Met God”: alle die van de zijde van het harde oordeel zijn. “Met mensen”: dat is Esau en zijn scharen. “Gij hebt overwonnen”: gij hebt hen overwonnen, en zij konden u niet aan. Jakob liet hem niet los voordat hij hem met die zegeningen had gezegend. Dit is wat geschreven is: “En hij zegende hem daar” (Genesis 32:30).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie: op het moment dat het licht opkomt, worden alle heersers van oordelen onderworpen en zijn ze niet meer te vinden. En de Gemeenschap van Israël spreekt met de Heilige, gezegend zij Hij. Dat moment is een tijd van welbehagen voor alles. En de Koning reikt haar en allen die met haar zijn de scepter van de genade uit, zodat zij volledig in de heilige Koning gevonden worden. En dit is al gezegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Kom en zie: wanneer de Heilige, gezegend zij Hij, bij de Gemeenschap van Israël gevonden wordt, in die tijden dat Hij bij haar is, en zij eerst haar wil naar Hem opwekt en Hem met grote liefde en verlangen naar zich toe trekt, dan wordt zij gevuld vanuit de rechterzijde, en er zijn talloze scharen aan de rechterzijde in alle werelden!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "(Deze bladzijde bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מה א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "45b",
+      "title": "III 45b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Wanneer de Heilige, gezegend zij Hij, eerst liefde en wil opwekt, en zij daarna, en niet op het moment dat Hij opwekt, dan is alles aan de vrouwelijke zijde te vinden, en de linkerzijde wordt gewekt, en talloze scharen staan en worden aan de linkerzijde in alle werelden gewekt!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Zo is geschreven: “Wanneer een vrouw zwanger wordt en een zoon baart” enzovoort. Waarom? Wij hebben geleerd: de lagere wereld bestaat naar het voorbeeld van de hogere wereld, en dit is een voorbeeld van dat! Daarom heeft de Heilige, gezegend zij Hij, bepaald dat een mannelijk of vrouwelijk kind wordt verwekt, om wil in de wereld te doen ontstaan. En in alles moet de mens zijn wil hechten aan wat boven is, aan de Heilige, gezegend zij Hij, om wil in de wereld te doen ontstaan. Gezegend is het lot van de rechtvaardigen die hun wil weten te hechten aan de heilige Koning! Over hen is geschreven: “En gij die u aan JHWH uw God hecht, gij leeft heden, allen van u” (Deuteronomium 4:4).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Wanneer een mens op de huid van zijn vlees een zwelling, een korst of een vlek heeft” (Leviticus 13:2). Rabbi Jehoeda begon en zei: “Kijk mij niet aan, dat ik donker ben, omdat de zon mij heeft verbrand” (Hooglied 1:3). Dit vers is hierboven al aan de orde geweest. Maar op het moment dat de maan verborgen is in de ballingschap, zegt zij: “Kijk mij niet aan.” Niet dat zij is bevolen dat men haar niet mag zien; maar omdat zij ziet hoe Israël naar haar verlangt om het licht te zien, zegt zij: “Kijk mij niet aan, gij zult mij niet kunnen zien!” “Kijk mij niet aan”, zeker! Waarom? “Omdat ik donker ben”: omdat ik in duisternis ben.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Wat is “donker” (sjachor-choret)? Er had “zwart” moeten staan! Maar er zijn twee duisternissen: één, “die mij verbrand heeft,” de zon: de zon is van mij weggegaan om mij te verlichten en mij te beschouwen. En de andere: “de zonen van mijn moeder hebben zich tegen mij gekeerd.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Die mij heeft verbrand”: had “verbrand mij” moeten staan?! Maar dit is een hint die wijst op “zes” (sjesj): wanneer de zon schijnt, schijnt zij met zes lichten. En wanneer zij zich terugtrekt, zijn al die zes lichten verdwenen. “De zonen van mijn moeder”: dat zijn zij die van de harde zijde van het oordeel komen. “Hebben zich tegen mij gekeerd”: zoals gij zegt: “Mijn keel is hees geroepen” (Psalm 69:4). Dit is wat geschreven is: “Op onze hals worden wij vervolgd” (Klaagliederen 5:5). Want toen Israël de ballingschap inging, gingen hun handen naar achteren, vastgebonden, en wurgden zij hun hals, zodat zij hun mond niet konden openen. “Zij stelden mij aan tot wachter van de wijngaarden”: om in de ballingschap te gaan en de andere volken te bewaken om Israëls wil. “Mijn eigen wijngaard heb ik niet bewaakt”: want ik kon ze niet bewaken zoals in het begin. In het begin bewaakte ik “mijn wijngaard”, en daardoor werden de andere wijngaarden bewaakt. Nu bewaak ik de andere wijngaarden om “mijn wijngaard”, zodat ik onder hen bewaakt word!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Chijja en Rabbi Josi gingen op weg. Toen zij bij een veld kwamen, zagen zij tussen de weg en de rechterzijde een stuk van een bundel die daar lag. Rabbi Josi zei: “Een sluier van rook is in de ogen vaak aanwezig! Wij hebben geen toestemming om met vreugde te kijken sinds de dag dat de Tempel verwoest werd.”",
+          "notes": [],
+          "uncertainties": [
+            "de bron is hier onduidelijk over wat er precies zichtbaar was; de rook en de bundel zijn letterlijk weergegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Hij begon en zei: “Van JHWH is de aarde en wat haar vervult, de wereld en die er wonen” (Psalm 24:1). Aangezien hij zei: “Van JHWH is de aarde en wat haar vervult,” waarom dan: “de wereld en die er wonen”? Is de wereld dan niet ook van de aarde? Maar zo zegt hij: “Van JHWH is de aarde en wat haar vervult”: dit is de heilige aarde, die “land van de levenden” heet. “De wereld en die er wonen”: dat zijn de overige landen, zoals gezegd: “Hij zal de wereld richten in gerechtigheid” (Psalm 9:9), want de wereld hangt af van gerechtigheid. En alles is één woord!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Chijja zei: “Van JHWH is de aarde en wat haar vervult.” De aarde, dat is goed; maar wat is “wat haar vervult”? Dat zijn de zielen van de rechtvaardigen. “En de wereld en die er wonen”: “de wereld” is de lagere aarde, en “die er wonen” zijn de mensenkinderen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Rabbi Josi zei: “Als het zo is, hoe verklaren wij dan (Psalm 24:2): ‘Want Hij heeft haar op de zeeën gegrondvest en op de rivieren bevestigd’?” Hij zei tegen hem: “Zeker is het zo! Dat ‘land van de levenden’: ‘Op de zeeën heeft Hij haar gegrondvest en op de rivieren bevestigd’, want zij komen allemaal voort uit die hoge rivier die uit Eden stroomt en voortvloeit, en daardoor wordt zij ingericht om met de heilige Koning gekroond te worden en om de werelden te voeden.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "“Wie zal opklimmen op de berg van JHWH? Hij die reine handen en een rein hart heeft, die mijn ziel niet tot ijdelheid heft” (Psalm 24:3-4). Er staat “zijn ziel”: wat is “mijn ziel” en “zijn ziel”? Maar alles is één woord! Zoals gij zegt: “JHWH heeft bij zijn ziel gezworen” (Amos 6:9), “zoals het in mijn hart en mijn ziel zal worden gedaan” (1 Samuël 2:35). En koning David hechtte zich aan dat hart en die ziel. Daarom “heft hij zijn ziel niet tot ijdelheid”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Terwijl zij liepen, kwamen zij een man tegen wiens gezicht met slagen was geslagen; en er stond een man onder een boom. Zij keken naar hem en zagen dat zijn gezicht rood was van die slagen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מה ב",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "12",
+          "nl": "(Deze bladzijde bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מה ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "46a",
+      "title": "III 46a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Rabbi Chijja zei: “Wie zijt gij?” Hij zei: “Ik ben Jehoedai.” Rabbi Josi zei: “Het is een zonde! Want anders zouden zijn gezichten niet met deze kwade plagen zijn getekend. En deze worden geen ‘liefdesleed’ genoemd.”",
+          "notes": [],
+          "uncertainties": [
+            "“Jehoedai” kan een persoonsnaam of het woord voor Jood zijn; hier als naam gelezen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Chijja zei: “Het is zeker zo! Liefdesleed is verborgen onder de mensenkinderen! Kom en zie: er staat geschreven: ‘Wanneer een mens op de huid van zijn vlees een zwelling, een korst of een vlek heeft’ (Leviticus 13:2). Hier staan drie soorten, en alle worden ‘melaatse plaag’ genoemd. Dit is wat geschreven is: ‘Wanneer er op de huid van het vlees een plaag van melaatsheid is.’ Wat is ‘melaatse plaag’? Opsluiting, opsluiting in alles. En er staat: ‘Hij zal tot Aäron de priester gebracht worden’ enzovoort. Maar van die naar buiten zichtbaar zijn, staat geschreven: ‘En de priester zal hem zien en hem onrein verklaren.’ Want zeker, die zichtbaar naar buiten komen voor de ogen van de mensenkinderen, komen van de onreine zijde! En het zijn geen ‘liefdesleed’!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Josi zei: “Waar weten wij dat?” Rabbi Chijja zei: “Want er is geschreven: ‘Betere openlijke bestraffing dan verborgen liefde’ (Spreuken 27:5). Als die bestraffing uit liefde is, moet zij verborgen zijn voor de mensenkinderen! Zo: wie zijn naaste uit liefde bestraft, moet zijn woorden verbergen voor de mensenkinderen, zodat zijn naaste zich er niet voor schaamt. En als zijn woorden openlijk voor de mensenkinderen zijn, dan zijn het geen woorden uit liefde! Zo is het ook met de Heilige, gezegend zij Hij: wanneer Hij een mens bestraft, bestraft Hij altijd uit liefde! Eerst slaat Hij hem in zijn binnenste. Als hij zich bekeert, is het goed. En zo niet, dan slaat Hij hem onder zijn huid. En deze heten ‘liefdesleed’. Als hij zich bekeert, is het goed; en zo niet, dan slaat Hij hem openlijk, in zijn gezicht, voor allen, opdat zij hem zien en weten dat hij een zondaar is en niet de geliefde van zijn Heer.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Die man zei tegen hen: “Met de rook van de wierook zijn jullie eens bij mij gekomen! Zeker, jullie zijn niemand anders dan zij die in het huis van Rabbi Sjimon bar Jochai wonen, die niemand vrezen! Als mijn zonen die later komen, jullie zullen aanklagen, hoe zullen jullie dan openlijk spreken?” Zij zeiden tegen hem: “De Tora is zo! Want er is geschreven: ‘Bij de ingang van de drukte roept zij, bij de poorten van de stad spreekt zij haar woorden’ (Spreuken 1:21). En als wij voor de woorden van de Tora bang zijn voor u, dan is het in de rijkdom van de Heilige, gezegend zij Hij, verloren! En niet alleen dat, maar de Tora vraagt om zuiverheid van spraak!”",
+          "notes": [],
+          "uncertainties": [
+            "de opening (“rook van de wierook”) is in de bron onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Die man begon en zei: “Wie is een God als Gij, die ongerechtigheid vergeeft en overtreding voorbijgaat” (Micha 7:18). Hij hief zijn handen op en weende. Terwijl hij dat deed, kwamen zijn zonen. De jongste zoon zei: “Hier is hulp uit de hemel!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Hij begon en zei: “Alles heb ik gezien in de dagen van mijn ijdelheid: er is een rechtvaardige die vergaat in zijn gerechtigheid, en er is een goddeloze die lang leeft in zijn kwaad” (Prediker 7:15). Deze tekst heeft mij Rabbi Dostai de oude geleerd, die zei in naam van Rabbi Jisa de oude. “Alles heb ik gezien in de dagen van mijn ijdelheid”: hoe kon koning Salomo, die over alles wijs was, zeggen dat hij alles zag toen hij in de duisternissen van de wereld liep? Want wie zich met de duisternissen van de wereld bezighoudt, ziet niets en weet niets! Maar zo is het gezegd: in de dagen van koning Salomo bestond de maan in volmaaktheid, en Salomo werd wijzer dan alle mensen van de wereld. Toen zag hij alles en wist hij alles. En wat zag hij? Hij zag alles wat niet van de maan was verwijderd, en de zon scheen op haar. Dit is wat geschreven is: “Alles heb ik gezien in de dagen van mijn ijdelheid.” Wat is de “ijdelheid”? Dat is de maan, die uit alles is samengesteld: uit water, vuur en wind tegelijk, als de adem die uit de mond komt, die uit alles is samengesteld. En hij zag alles in die adem van hem die daaraan verbonden was.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“Er is een rechtvaardige die vergaat in zijn gerechtigheid.” Kom en zie: in de tijd dat de rechtvaardigen in de wereld talrijk zijn, verwijdert dit alles de maan nooit. En dit alles neemt alle olie, groei en vreugde van boven, en vervult, verheugt en vermeerdert haar, om zich met de maan te verenigen; en hij vindt daardoor rust. En wanneer de zondaars in de wereld talrijk zijn en de maan verduisterd wordt, dan “vergaat de rechtvaardige in zijn gerechtigheid”! Er staat niet “de rechtvaardige wordt vernietigd”, maar “vergaat”, omdat hij in de maan niet wordt gezien en geen olie, groei en vreugde neemt om haar te vervullen en met haar te verenigen. Daarom vergaat de rechtvaardige. “In zijn gerechtigheid”: dat is de maan. Omdat de maan niet wordt gevonden om zich met haar te verenigen, gaat hij verloren, omdat hij de vreugde niet opneemt zoals hij deed. Dan wordt de hele linkerzijde gewekt, en de zondaars leven lang in rust in de wereld. Dit is wat geschreven is: “En er is een goddeloze die lang leeft in zijn kwaad.” Wat is “in zijn kwaad”? In die zijde waaraan hij zich hecht.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "(Deze bladzijde bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מו א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "46b",
+      "title": "III 46b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Verder: “Er is een rechtvaardige die vergaat in zijn gerechtigheid”: wanneer de zondaars in de wereld talrijk zijn en het oordeel afhangt van hun zonden, dan wordt de rechtvaardige die vergaat in zijn gerechtigheid door hun zonden gegrepen. Zoals de vader die gegrepen werd door de zonden van zijn zonen! Zij waren allen brutaal tegenover hem, en hij getuigde nooit tegen hen en beschaamde hen nooit. En hij hield ons met de hand tegen, zodat wij ons niet met de goddelozen zouden inlaten, en hij zei ons de woorden van David: “Wees niet verbitterd om de kwaadwillenden, benijd de doeners van onrecht niet” (Psalm 37:1).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Mijn vader zei: “Zeker zal de Heilige, gezegend zij Hij, mij hierom straffen! Want ik had de macht om hun hand te keren, en ik deed het niet! En ik bestrafte hen niet, noch in het verborgene, noch openlijk.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Verder begon een andere zoon en zei: “En JHWH God vormde de mens, stof van de aardebodem” (Genesis 2:7). “En JHWH God vormde”: met twee jod’s, twee vormingen: de goede aandrift en de kwade aandrift. De ene tegenover het water en de andere tegenover het vuur. “JHWH God”: de volle Naam. “De mens”: die man en vrouw samen omvat. “Stof van de aardebodem”: dat is het stof van de heilige aarde waaruit hij werd geschapen, en dat is de plaats van de Tempel. “En blies in zijn neus de levensadem”: dat is de heilige ziel, die uit dat levende van boven wordt getrokken. “En de mens werd tot een levende ziel”: de mens werd samengesteld met de heilige ziel van het “hoge leven” dat de aarde voortbracht, zoals geschreven is: “De aarde brenge levende ziel voort” (Genesis 1:24), de ziel van dat “hoge leven”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: telkens wanneer deze heilige ziel zich aan een mens hecht, is hij de geliefde van zijn Heer! Hoe zorgvuldig bewaken zij hem van alle kanten! Hij is ten goede gemerkt, boven en beneden, en de heilige Shechina rust op hem. Maar wanneer hij zijn wegen verkeerd maakt, trekt de Shechina zich van hem terug, en de heilige ziel hecht zich niet meer aan hem! En vanaf de zijde van de kwade slang wordt een geest gewekt die rondzwerft in de wereld, en die alleen woont op de plaats waar de hoge heiligheid is weggegaan. Dan wordt de mens onrein en verontreinigd in zijn vlees, in het aanzicht van zijn gezicht, in alles.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En kom en zie! Omdat deze “levende ziel” hoog heilig is, noemen wij haar, wanneer de heilige aarde haar aantrekt en zij zich in haar verweeft, “neshama” (geest). En dit is wat opstijgt en spreekt voor de heilige Koning, en door alle poorten binnengaat, en niemand kan het tegenhouden. Daarom wordt het de sprekende geest genoemd, want alle andere zielen hebben geen recht om voor de Koning te spreken, behalve deze. Daarom heeft de Tora geproclameerd en gezegd: “Bewaar uw tong voor het kwade” (Psalm 34:14), en er staat: “Wie zijn mond en zijn tong bewaart, bewaart zijn ziel voor benauwdheden” (Spreuken 21:23). Want als zijn lippen en tong kwade woorden spreken, stijgen die woorden op, en wanneer zij opstijgen, roepen allen en zeggen: “Weggeroepen uit de omgeving van het kwade woord van die-en-die! Maak plaats op de weg voor de sterke slang!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Dan wordt de heilige geest van hem gescheiden en stijgt op, en hij kan niet meer spreken, zoals gezegd: “Ik ben stom geworden, stil, ik heb gezwegen van het goede” (Psalm 39:3). En die geest stijgt in verlangen naar het hart van alles, en men geeft haar niet meer haar vroegere plaats. Daarom staat geschreven: “Wie zijn mond en tong bewaart, bewaart zijn ziel voor moeilijkheden”: “zijn ziel” zeker! Die welke sprak, is stil geworden vanwege het kwade spreken! Dan is de slang aanwezig! Want alles keert naar zijn plaats terug. En wanneer dat kwade woord op de verkeerde paden opstijgt en zich voor de sterke slang opricht, worden vele geesten in de wereld gewekt! En een geest daalt van die zijde af en vindt dat die mens door een kwaad woord is gewekt, en de geest die sprekend heilig was, is van hem gescheiden. Dan rust zij op hem en bevlekt hem, en dan is hij afgesloten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Zoals de straf van deze mens vanwege een kwaad woord is, zo is zijn straf vanwege een goed woord dat tot hem komt en dat hij kan spreken maar niet spreekt! Want hij bezoedelde die sprekende geest die ingericht was om boven te spreken en beneden te spreken, en alles in heiligheid. Des te meer als het volk op een kromme weg wandelt, en hij het kan aanspreken en bestraffen, en hij zwijgt en spreekt niet! Zoals ik zei: er staat geschreven: “Ik ben stom geworden, stil, ik heb gezwegen van het goede, en mijn smart is verergerd” (Psalm 39:3), verergerd door de slagen van de onreinheid.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "דף מו ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "(Deze bladzijde bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-5.json",
+            "pageId": 261517,
+            "revision": 2998858,
+            "section": "רע\"מ דף מו ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    }
+  ]
+}

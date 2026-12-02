@@ -1,0 +1,1122 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 2,
+  "chapters": [
+    {
+      "id": "81b",
+      "title": "II 81b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Werkelijk zien.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Elazar zei: “En het hele volk zag” – zij zagen, zoals ik zeg, door het licht van die stemmen wat de latere geslachten niet zagen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "‘De stemmen’ – zoals er gezegd is (Jesaja 6:1): “En ik zag de HEER.” Er staat niet “en ik zag HEER”, maar “en ik zag de partikel ‘et’ HEER”. Zo ook hier: “En het hele volk zag de stemmen” – er staat niet zonder meer “de stemmen”, maar “de partikel ‘et’ de stemmen”. Zo ook: “et de hemelen en et de aarde”, want de woorden van de Tora zijn gegeven om in de Tora (var.: in de wijsheid) te beschouwen. “Eer uw vader en uw moeder” (Exodus 20:12), “Eer de HEER met uw bezit” (Spreuken 3:9): in al deze gevallen is er een ander woord in begrepen. Ook hier: ‘de stemmen’ – om die andere stem beneden te vergroten, die alles wat uit hen voortkomt tot zich verzamelt, waarmee zij in de hoge wijsheid alle hoge schatten zien en beschouwen, en alle verborgen en gesloten geheimen, die niet onthuld zijn aan de latere geslachten die na hen komen, en ook niet aan de geslachten die in eeuwigheid zullen komen, tot de tijd dat de koning Messias komt; zoals er geschreven staat (Jesaja 52:8): “Want oog in oog zullen zij zien, wanneer de HEER Sion terugbrengt.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En ‘de fakkels’: eerst bliksems, nu fakkels. Het is allemaal hetzelfde, maar omdat zij in hun ordening zijn bepaald om zichtbaar te worden, worden zij zo genoemd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "‘En het geluid van de sjofar’ – Rabbi Jitschak leerde: Er staat (Psalm 62:12): “Eenmaal heeft God gesproken, tweemaal heb ik het gehoord”, zoals er gezegd is: “Ik ben de HEER… er zullen voor u geen andere (goden) zijn” (Exodus 20:2–3).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Jehoeda zei: Waarom staat er “kol hasjofar” (het geluid van de sjofar)? Waarom staat er “hasjofar” met het lidwoord? Maar dat geluid heet sjofar, zoals er geschreven staat (Leviticus 25:9): “Dan zult gij de sjofar laten klinken in de zevende maand, op de tiende dag van de maand, op de Grote Verzoendag”; daarom is de sjofar geschapen. Rabbi Josi zei: Zoals de sjofar geluid voortbrengt – vuur, wind en water – zo is ook hier alles in deze begrepen, en daaruit komen andere geluiden voort. Rabbi Elazar zei: Het geluid dat uit de sjofar komt, waarbij gezegd wordt dat er één sjofar is en er geluid uit komt. De sjofar is in zijn wezen steeds aanwezig, en daarom staat er “kol hasjofar”. Rabbi Jehoeda zei zo: “Hasjofar” wordt defectief geschreven, zoals er gezegd is (Daniël 6:2): “Daniël was uitmuntend (sjafar) boven de satrapen voor Darius”; (Daniël 4:27): “Mijn koning, laat u mijn raad behagen (ysjpar)”; (Daniël 3:32): “Het is mij behaagd (sjafar) te openbaren.” Rabbi Sjimon zei: “Kol hasjofar” – de plaats waaruit het geluid voortkomt, wordt sjofar genoemd.",
+          "notes": [],
+          "uncertainties": [
+            "het woordspel met “sjafar” (uitmuntend, behagen) is in deze vertaling alleen benaderd."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Verder zei Rabbi Sjimon: Kom en zie: “het geluid van de sjofar” – de plaats waar het geluid vandaan komt. Dat is wat er geschreven staat (Deuteronomium 8:3): “Want op alles wat uit de mond van de HEER voortkomt, leeft de mens.” Wat is “wat uit de mond van de HEER voortkomt”? Dat is het geluid van de sjofar (var.: dat uit de sjofar komt, en dit geluid is de sjofar). Het is groter dan alle andere lagere geluiden en sterker dan alle andere, zoals er geschreven staat: “En het geluid van de sjofar werd zeer sterk” (Exodus 19:19). Van alle andere geluiden wordt niet gezegd: zeer sterk. (Var.: Rabbi Sjimon zei:) Van dit geluid van de sjofar hangt alles af, en dit is wat “groot geluid” genoemd wordt, zoals er geschreven staat: “een groot geluid, dat niet ophield” (Deuteronomium 5:22). Het wordt “een stil, zacht geluid” genoemd (1 Koningen 19:12), het licht van de bliksem, dat helder, fijn en zuiver is en voor allen licht geeft. “Stil” – wat is “stil”? Rabbi Sjimon zei: Een mens moet daarvan zwijgen en zijn mond sluiten, zoals er gezegd is (Psalm 39:2): “Ik zei: Ik zal op mijn wegen letten, om niet te zondigen met mijn tong; ik zal mijn mond bewaken met een muilband.” “Stil” is het zwijgen dat voor anderen niet hoorbaar is. “En het volk zag het, en zij beefden en bleven van verre staan” (Exodus 20:18), omdat zij zagen wat zij zagen, en zij beefden, zoals er gezegd is (Jesaja 6:5): “en de dorpels bewogen van de stem van die riep.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Het werd geleerd: Wat staat erover in Ezechiël, toen hij de sterkte van de wetten van de Heilige, gezegend zij Hij, zag, zoals er geschreven staat (Ezechiël 1:3): “En ik zag: een stormwind kwam” enzovoort. Waarom een stormwind? Rabbi Josi zei: Om de vier koninkrijken te breken. Rabbi Jehoeda zei: Wij hebben geleerd: een grote wind werd opgewekt in de wetten van de sterkte van boven; hij kwam uit het noorden. Er staat niet “van het noorden” (mitsafon), maar “uit het noorden” (min hatsafon): dat is wat boven bekend is, dat is wat verborgen en opgeborgen is boven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "“Een grote wolk, en vlammend vuur” dat erin vastgehouden werd, (var.: en het was niet aan zijn zijden vastgehouden) om het oordeel op te wekken, want wij hebben geleerd: drie keer per dag voedt zich dat harde oordeel aan de gegraveerde kronen van de zijde van de gevoera. Dit is wat geschreven staat: “en vlammend vuur”, om de wereld op te wekken. En wat verzoet het? Dat is wat geschreven staat: “en er was glans rondom hem”. Die glans die hem van alle kanten omringde, verzoet het en maakt het gelijk, opdat er geen hard oordeel zal zijn en de mensenkinderen het niet zouden kunnen dragen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "“En uit het midden ervan als het aanzien van chasmal” (Ezechiël 1:4). “Uit het midden ervan” – uit zijn binnenste. “Als het aanzien van chasmal” – wat is chasmal? Rabbi Jehoeda zei: Chasmal is een sprekend vuur. Het werd geleerd: Rabbi Josi zei: Chasmal is wat er bij het vuur hoort, zoals er geschreven staat: “uit het midden van het vuur als het aanzien van chasmal”, en niet “chasmal uit het midden van het vuur”. Uit het midden van het vuur, binnenin het vuur, dat van binnen in het vuur is: als het aanzien van chasmal, dat achter de vier trappen ligt, zoals er geschreven staat: “stormwind, grote wolk, vlammend vuur, en glans was hem…”",
+          "notes": [],
+          "uncertainties": [
+            "de betekenis van “chasmal” is onzeker; het woord wordt in de vertaling aangehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פא ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "82a",
+      "title": "II 82a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…rondom, en uit het midden ervan als het aanzien van chasmal, uit het vuur. Dat is wat er over geschreven staat: “en vlammend vuur”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Het werd geleerd: Rabbi Josi, zoon van Rabbi Jehoeda, zei: Israël zag hier wat Ezechiël, zoon van Buzi, niet zag, en zij allen hechtten zich aan de hoge, kostbare wijsheid. Vijf trappen van stemmen zag Israël op de berg Sinaï, en met deze vijf trappen werd de Tora gegeven. De vijfde trap is wat er geschreven staat: “het geluid van de sjofar”. Ezechiël zag tegenover hen vijf trappen die buiten deze liggen: “stormwind, grote wolk, vlammend vuur, glans rondom en het aanzien van chasmal”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Elazar zei: Bij Israël staat (Deuteronomium 5:4): “Van aangezicht tot aangezicht sprak de HEER met u”, maar bij Ezechiël staat “als het aanzien van” en “gelijkenis”, zoals iemand die door vele muren kijkt, zoals iemand die door een muur naar een mens kijkt. Rabbi Jehoeda zei: Wat Israël zag, zag geen andere profeet, laat staan wat Mozes zag, wat geen andere profeet zag (var.: laat staan een andere mens). Gelukkig is zijn deel, van wie geschreven staat (Exodus 34:28): “En hij was daar bij de HEER.” Het was niet in een andere verschijning, zoals geschreven staat (Numeri 12:8): “in aanschouwing en niet in raadselen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Josi zei: Kom en zie: er staat (Ezechiël 1:3): “Het was, het was het woord van de HEER.” Het was een profetie voor dat ogenblik. Rabbi Jehoeda zei: Het kwam voor de duurzaamheid, die nodig was om Israëls wil, om bekend te maken dat de Heilige, gezegend zij Hij, hen niet verlaat. En overal waar Israël in de ballingschap verstrooid raakt, daar is Hij bij hen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Elazar zei: “Het was, het was” – hij zag en zag niet; hij stond bij die woorden en stond niet. Dit is wat geschreven staat: “en ik zag als het aanzien van chasmal”, en niet chasmal. Maar van Israël, wat staat er over hen? “En het hele volk zag de stemmen.” Ieder zag zoals het hem paste, zoals geleerd is: ieder stond één voor één in rijen, in afdelingen, elk in zijn eigen gebied, en naar wat hem paste, zag ieder.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "[Hier hoort wat aan het einde van het boek staat, teken א.]",
+          "notes": [
+            "de bron verwijst naar een aanvulling aan het einde van het boek; die wordt hier niet uitgewerkt."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Sjimon zei: De hoofden van het volk afzonderlijk, de hoofden van de stammen afzonderlijk, de vrouwen afzonderlijk, vijf trappen aan de rechterkant en vijf trappen aan de linkerkant. Dit is wat geschreven staat (Deuteronomium 29:9): “U staat vandaag allen voor het aangezicht van de HEER, uw God: uw hoofden, uw stammen, uw oudsten, uw ambtenaren, alle mannen…” Dit zijn de vijf trappen aan de rechterkant. En de vijf trappen aan de linkerkant, wie zijn dat? Dat is wat geschreven staat (zelfde vers, 10): “uw kinderen, uw vrouwen, en de vreemdeling die in uw kamp is, van de houthakker tot de waterputter.” Dit zijn de vijf trappen aan de linkerkant. Al deze trappen zijn ingericht naar het voorbeeld van boven. Tegenover hen erven Israël het eeuwige erfdeel van de tien woorden, waaraan alle geboden hangen, en alle verdiensten en alle erfenis, wat het goede deel van Israël is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Het werd geleerd: Op het moment dat de Heilige, gezegend zij Hij, zich op de berg Sinaï openbaarde, zagen alle Israëlieten als iemand die licht ziet door glas. Uit dat licht zag ieder wat Ezechiël de profeet niet zag. Waarom? Omdat deze hogere stemmen in één keer werden onthuld, zoals ik zei, zoals er geschreven staat: “En het hele volk zag de stemmen.” Maar bij Ezechiël werd de Sjechina slechts door dunne wanden (var.: (ברתיכוי)) onthuld en niet meer, en hij zag als iemand die door vele muren kijkt.",
+          "notes": [],
+          "uncertainties": [
+            "het woord “ברתיכוי” is onzeker; de vertaling volgt de context."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Rabbi Jehoeda zei: Gelukkig is het deel van Mozes, van wie geschreven staat: “En de HEER daalde neer op de berg Sinaï, en de HEER riep Mozes.” Gelukkig is het geslacht, van wie geschreven staat: “En de HEER daalde neer voor de ogen van het hele volk op de berg Sinaï.” Kom en zie: er staat (Deuteronomium 33:2): “Van zijn rechterhand een vurige wet voor hen”, want het is van de rechterkant dat hij openbaarde wat hij openbaarde.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Wat is het verschil tussen deze en die? Rabbi Josi zei: Hier bij de Sinaï zijn het hoofd en het lichaam van de koning, zoals er geschreven staat (2 Samuël 22:10): “Hij boog de hemelen en daalde neer.” En waar een hoofd is, daar is ook een lichaam. Maar bij Ezechiël staat: “Daar kwam de hand van de HEER over hem”: dat de hand werd onthuld en niet het lichaam. En wij hebben geleerd: ook bij de hand is er de hoge hand van de HEER en de lage hand van de HEER.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Kom en zie: er staat: “De hemelen werden geopend en ik zag het visioen van God.” “Visioen” (mar’ot) wordt defectief geschreven, om aan te tonen dat het over de Sjechina gaat, want “ik zag het visioen” (mar’at, defectief) betekent één visioen. Rabbi Jaisa zei: En is de Sjechina niet alles? Rabbi Josi zei: Nee, het hoofd van de koning is niet gelijk aan de voeten van de koning, hoewel alles in het lichaam van de koning is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "12",
+          "nl": "Kom en zie: bij Jesaja staat (Jesaja 6:1): “Ik zag de HEER”; bij Ezechiël staat: “ik zag het visioen van God.” Bij Jesaja staat “et” (de partikel), bij Ezechiël staat “mar’at”. Wat die zag, zag ook die. Gelukkig is het deel van Mozes, want er was geen profeet die zo betrouwbaar en volmaakt was als hij.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 12
+          }
+        },
+        {
+          "id": "13",
+          "nl": "“Ik zag de HEER”: “et” is precies; “ik zag het visioen van God”: “mar’at” is precies. En zij waren op één trede. Als…",
+          "notes": [],
+          "uncertainties": [
+            "de zin is in het bron-folio afgebroken en wordt op de volgende foliozijde voortgezet."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב א",
+            "occurrence": 1,
+            "paragraph": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "82b",
+      "title": "II 82b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…zo, waarom heeft Jesaja niet zo uitvoerig uitgelegd? Rabbi Josi zei: Dit (Jesaja) is samenvattend, dat (Ezechiël) is uitgebreid. Waarom heeft Ezechiël zo uitvoerig uitgelegd? Alles was nodig om Israëls wil, opdat zij zouden weten hoe dierbaar hun dierbare de Heilige, gezegend zij Hij, is, want Zijn Sjechina en Zijn bevolking komen om in het midden van hen in de ballingschap te wonen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Chijja zei: “In het land van de Chaldeeën”: er staat (Jesaja 23:13): “Zie het land van de Chaldeeën; dit volk bestond niet.” Waarom werd de Sjechina daar onthuld? Als je zegt: om Israëls wil, zou het beter zijn dat de Sjechina in hun midden woont zonder zich te openbaren. Maar zo hebben wij geleerd: als zij niet onthuld was geweest, zouden zij het niet weten. En wat onthuld is: er staat “aan de rivier Kebar”, aan het water, op een plaats die niet onrein wordt en waar onreinheid niet verblijft. Die rivier was een van de vier rivieren die uit de hof van Eden voortkomen, zoals er geschreven staat: “aan de rivier Kebar.” Wat is “Kebar”? Omdat Kebar de plaats was waar de Sjechina op rustte, en er staat: “En de hand van de HEER was daar op hem”: “daar”, en niet op een andere plaats.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Chijja zei: Er staat (Ezechiël 1:5): “En uit het midden ervan de gedaante van vier levende wezens, en dit was hun aanzien: de gedaante van een mens.” Het is in het verborgen geleerd: er zijn vier levende wezens die binnenin het heilige paleis zijn, en dat zijn de eerste ouden van de Heilige Oude, de samenvatting van de hoge naam. Ezechiël zag de gedaante van de hogere wagens, want hij zag van een plaats die niet zo helder was. Het is geleerd: zoals het hierboven is, zo is er beneden van hen, en zo in alle werelden; alles hangt aan elkaar en het ene aan het andere.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En als je zegt dat hij boven meer zag: wij hebben geleerd dat Mozes door een helder venster zag, en alle andere profeten zagen slechts door een venster dat niet helder was, zoals er geschreven staat: “en ik zag het visioen van God.” En er staat (Numeri 12:6–8): “Als er onder u een profeet is, maak Ik Mij aan hem in een visioen bekend… Niet zo mijn knecht Mozes… mond tot mond spreek Ik met hem.” Rabbi Josi zei: Kom en zie: alle profeten staan tot hem als het vrouwelijke tot het mannelijke, zoals geschreven staat: “mond tot mond spreek Ik met hem, in aanzicht.” Voor de andere profeten staat “in visioenen”, en voor Mozes staat “in een visioen”: “in een visioen” en niet “visioen”. Hoeveel te meer Ezechiël, van wie zelfs “visioen” niet geschreven staat, maar “mar’at” defectief; hoeveel te meer Mozes, van wie geschreven staat “en niet in raadselen.” Maar elk woord op zijn plaats. Gelukkig is de generatie waarin deze profeet woonde.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Josi, zoon van Rabbi Jehoeda, zei: Van aangezicht tot aangezicht zag Israël de glans van de majesteit van hun koning (var.: van hun Heer). Er waren onder hen geen blinden, geen mank lopenden, geen verminkten en geen doven. Blind niet, want er staat: “en het hele volk zag.” Mank niet, want er staat: “en zij stonden aan de voet van de berg.” Verminkt en doof niet, want er staat: “wij zullen doen en horen.” En voor de komende tijd staat er (Jesaja 35:6): “Dan zal de kreupele springen als een hert, en de tong van de stomme zal jubelen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“En God sprak al deze woorden, zeggende” (Exodus 20:1). Rabbi Jehoeda opende: “Wie kan de grote daden van de HEER uitspreken, en al zijn lof doen horen?” (Psalm 106:2). Op hoeveel manieren heeft de Tora een mens getuigd dat hij niet voor zijn Heer mag zondigen! Op hoeveel manieren heeft zij hem raad gegeven dat hij niet van zijn weg afwijkt, naar rechts of naar links! Op hoeveel manieren heeft zij hem raad gegeven hoe hij voor zijn Heer kan terugkeren en vergeving kan krijgen! Want wij hebben geleerd: de Tora geeft een mens 613 soorten raad om volmaakt te zijn voor zijn Heer, omdat zijn Heer hem goed wilde doen in deze wereld en in de komende wereld, en meer in de komende wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Want wij hebben geleerd: alles wat de Heilige, gezegend zij Hij, een mens van de goede dingen volledig geeft waardoor hij verdienste verwerft, dat wordt in de komende wereld door die dingen voor hem volmaakt. Waarom? Omdat de komende wereld van de Heilige, gezegend zij Hij, is. (En als je zegt dat deze wereld niet van Hem is, maar) zo hebben wij geleerd: deze wereld is ten opzichte van de komende wereld slechts als een voorhof ten opzichte van de zaal. (Daarom is de komende wereld van de Heilige, gezegend zij Hij.) En wanneer die verdienstelijke verdienstelijk wordt, verdient hij het door Hem.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Het werd geleerd: “En hij zal geen erfdeel hebben onder zijn broeders” (Deuteronomium 18:2). Waarom? Omdat “de HEER zijn erfdeel is.” Gelukkig is het deel van hem die dit verhevene erfdeel mag erven, en die het verdient in deze wereld en in het huis van deze wereld; hij verdient de komende wereld en het hoge, heilige huis, zoals er geschreven staat (Jesaja 56:5): “Ik zal hun in mijn huis en binnen mijn muren een gedenkteken en een naam geven…”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פב ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "83a",
+      "title": "II 83a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Gelukkig is het deel van die gelukkige wiens woning bij de koning in zijn huis is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Sjimon zei: Gelukkig is het deel van die gelukkige die het verdient, van wat er geschreven staat (Jesaja 58:14): “Dan zult gij u verlustigen in de HEER.” Er staat niet “met de HEER”, maar “op de HEER”. Wat is “op de HEER”? De plaats waaruit het hogere en het lagere worden getrokken en waarnaar zij verlangen, zoals er geschreven staat: “Vanwaar komt mijn hulp?” (Psalm 121:1), en er staat: “Tot de Oude der dagen kwam hij, en men bracht hem voor Hem” (Daniël 7:13). Het verlangen en de vreugde van de rechtvaardigen is om die glans te aanschouwen, waaruit alle glans voortkomt en waaruit al die kronen worden getrokken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Sjimon zei verder: Wij hebben in deze tekst geleerd: “Dan zult gij u verlustigen in de HEER.” Wat staat er aan het slot van de tekst? “En Ik zal u laten rijden op de hoogten van de aarde.” Op die plaats die “hoogten van de aarde” heet, die boven deze “aarde” is, en die plaats die “hoogten van de aarde” heet, dat is de hemel. Dat is wat er geschreven staat: “op de hoogten van de aarde.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Op de HEER”: Rabbi Abba zei: Er staat niet “dan zult gij zitten”, maar “dan zult gij u verlustigen op de HEER”; dat is de hemel, zoals er geschreven staat (Psalm 57:6): “Verhef u boven de hemelen, o God.” “En Ik zal u laten rijden op de hoogten van de aarde”: dat is het land van de levenden. Uit de uitdrukking “op de hoogten” wordt begrepen dat Sion en Jeruzalem zijn ingesloten, die “hoogten van de aarde” worden genoemd; dat is de hemel die boven is en de aarde die boven is. Het woord dat Rabbi Sjimon zei, is zo, en alles is één, zoals er geschreven staat: “Tot de Oude der dagen kwam hij” enzovoort, en al deze zaken gaan omhoog naar één plaats.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Abba zei tegen Rabbi Sjimon: Laat de meester mij zeggen hoe hij dit hele vers verklaart: “Dan zult gij u verlustigen in de HEER, en Ik zal u laten rijden op de hoogten van de aarde, en Ik zal u voeden met de erfenis van uw vader Jakob” (Jesaja 58:14). Hij zei: Het is allemaal gezegd. Verlustiging en genot “op de HEER” staat er: de plaats die boven is. En er staat: “tot de Oude der dagen kwam hij”, “op de hoogten van de aarde”, zoals gezegd. “En Ik zal u voeden met de erfenis van uw vader Jakob”: zoals geschreven staat (Genesis 27:28): “God geve u van de dauw des hemels”; en dat is “de erfenis van Jakob.” De zegen die Izak over Jakob uitsprak, sprak hij over deze hemel uit. Hij zegende hem met de zegen waarmee de zonen van Jakob hun broeders in de toekomende tijd met die dauw tot leven zullen wekken, zoals er geschreven staat: “God geve u” – u, en niet een ander – “van de dauw des hemels”, waarin de doden voor de toekomende tijd tot leven worden gewekt. Die dauw komt voort uit de Oude naar Ze’er Anpin en woont in deze hemel. Rabbi Abba keek en zei: Nu is alles gehoord, en blijkt dat de zegen van Izak verhevener is dan wat ik noemde.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Het werd geleerd: “Wie kan de grote daden van de HEER uitspreken” (Psalm 106:2). Waarom staat er “mi jimalel” (wie zal uitspreken) en niet “mi jidabber” (wie zal spreken)? Rabbi Chijja zei: Zoals er gezegd is (Deuteronomium 23:26): “en gij zult met uw hand aren plukken”: het woord betekent hier plukken. “De grote daden van de HEER”: er zijn er veel, en zij komen voort uit één kracht. Wij hebben geleerd: één hoge kracht, de kroon van kronen, wordt gekroond; en daaruit komen vijftig poorten voort, sommige aan de rechterkant en sommige aan de linkerkant. Elk daarvan wordt een kracht genoemd, en elk is versierd met gegraveerde, glanzende kronen; en zij worden allen “grote daad van de HEER” genoemd. Rabbi Chijja zei: “Gevoerat HaSjem” wordt defectief geschreven, omdat zij allen in één zijn opgenomen.",
+          "notes": [],
+          "uncertainties": [
+            "het woordspel tussen spreken en plukken (dezelfde wortel) is in het Nederlands niet te herhalen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“Hij laat zijn lof horen” (Psalm 106:2) – dit is de Sjechina, de glans van de heerlijkheid van de Heilige, gezegend zij Hij, zoals er geschreven staat (Habakuk 3:3): “en zijn lof vervult de aarde.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Sjimon zei: Er staat (Genesis 2:10): “En een rivier ging uit uit Eden om de hof te bevochtigen… de naam van de ene is Pison” enzovoort. Deze worden naar hun namen genoemd, en deze vier worden uit die rivier getrokken. Wat is de naam van die rivier die uitgaat? Rabbi Sjimon zei: “Jovel” is haar naam, zoals geschreven staat (Jeremia 17:8): “en aan de stroom (Jovel) zendt hij zijn wortels”, en er staat: “en hij houdt niet op vrucht te dragen.” Waarom “houdt niet op”? Omdat hij zijn wortels aan de Jovel zendt. Hierover staat geschreven (Jesaja 58:11): “als een bron waarvan het water niet opdroogt”, en daarom staat er “uitgaat”: het gaat uit en houdt niet op:",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Het werd geleerd: Rabbi Sjimon zei: Er staat: “En God sprak al deze woorden enzovoort.” “Vaydabber” (en hij sprak) is er om woorden af te kondigen, zoals geleerd: op het moment dat de Heilige, gezegend zij Hij, zich openbaarde en begon te spreken, beefden de hogere en de lagere (werelden), en de zielen van Israël gingen uit. En het werd geleerd dat dat woord van boven naar beneden vloog, en in de vier windstreken van de wereld gegraveerd werd, en opsteeg en neerdaalde. Toen het opsteeg, werd het getrokken naar de bergen van de balsemboom…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "83b",
+      "title": "II 83b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…zuivere, en werd getrokken naar die dauw van boven, en omringde de grenzen van Israël, en hun zielen keerden in hen terug. Het omringde en werd gegraveerd op zijn plaats in de stenen tafelen; zo elk woord en elk woord.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Sjimon zei: Elk woord was vol van al die smaken, van al die woorden van decreten, lonen en straffen, geheimen en verborgenheden, als deze “askupa” (var.: aspoeqa), die vol is van alles. Op het moment dat dat woord uitging, zag men het als één. Toen het op zijn plaats gegraveerd werd, zag men in dat woord zeventig takken die binnenin omhoog gaan, en vijftig (kronen, var.: wagens) met één ontbrekend aan deze zijde, en vijftig met één ontbrekend aan de andere zijde, zoals een hamer wanneer hij de rots slaat; zoals er gezegd is (Jeremia 23:29): “als een hamer die de rots verbrijzelt.” Heel Israël zag oog in oog, en zij verheugden zich. Alle latere geslachten kwamen daar allemaal samen, en allen ontvingen de Tora op de berg Sinaï, zoals geschreven staat (Deuteronomium 29:14): “Maar met hem die hier met ons vandaag staat, en met hem die hier niet met ons is.” Allen, ieder naar wat hem past, zagen en ontvingen woorden.",
+          "notes": [],
+          "uncertainties": [
+            "het woord “askupa” is onduidelijk; het wordt in het Nederlands niet vertaald."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Elohim”: dit is de gevoera. “Et”: dat is opgenomen in de rechterzijde, zoals wij geleerd hebben: “et de hemelen” is de rechterzijde en “et de aarde” is de linkerzijde, zoals er geschreven staat (Jesaja 48:13): “Ook mijn hand heeft de aarde gegrond, en mijn rechterhand heeft de hemelen uitgespannen.” Deze rechterhand is het “et”. “Kol” (alle): om alle andere kronen in te sluiten. “Hadevarim” (de woorden): die aan elkaar verbonden zijn. “Haelle” (deze): alle smaken, alle geheimen, alle verborgenheden, decreten en straffen. “Lemor” (zeggende): om een erfenis voor allen te zijn, zoals er geschreven staat (Deuteronomium 33:4): “De Tora heeft Mozes ons geboden, als erfenis van de gemeente van Jakob.” Als je zegt: om te onthullen wat niet voor elke mens nodig is om te onthullen, staat er: “Ik ben de HEER, uw God”: zoals Ik verborgen en gesloten ben, zo zullen deze woorden verborgen en gesloten zijn in uw hart.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Een andere uitleg: “En God sprak”: één. “Et, kol, de woorden, deze, zeggende”: dit zijn vijf andere trappen. Rabbi Jehoeda zei: “En God sprak” is gevoera. “Et” is de rechterzijde. “Kol” is het ene en het andere. [“Deze”: dat zijn die die onthuld worden, zoals er geschreven staat: “en het hele volk zag de stemmen.”]",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "[Een andere uitleg: “kol”] Rabbi Jitschak zei: om Abraham in te sluiten, zoals er geschreven staat (Genesis 24:1): “En de HEER zegende Abraham in alles.” “De woorden”: om de andere kronen in te sluiten die verborgen zijn. “Deze”: dat zijn die die onthuld worden, en er staat: “en het hele volk zag de stemmen.” “Zeggende”: dit is wat geschreven staat (Spreuken 12:4): “Een kundige vrouw is een kroon voor haar man”, en er staat (Jeremia 3:1): “zeggende: Als een man zijn vrouw wegzendt…”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Jitschak zei: Waarom is de Tora gegeven in vuur en duisternis? Er staat (Deuteronomium 4:11): “En de berg brandde van vuur tot het hart van de hemel: duisternis, wolk en donkerte.” Omdat ieder die zich met de Tora bezighoudt, bevrijd wordt van het andere vuur, het vuur van de Gehinnom, en van de duisternis die de andere volken voor Israël verduisteren. Want door de verdienste van Abraham werd Israël bevrijd van het vuur van de Gehinnom, zoals geleerd is: de Heilige, gezegend zij Hij, zei tegen Abraham: Telkens wanneer uw kinderen zich met de Tora bezighouden, zullen zij van deze bevrijd worden; en als niet, dan heerst het vuur van de Gehinnom over hen, en zij zullen onder de volken tot slaven worden. Hij zei tegen Hem: Met twee tangen worden deze zaken niet opgetild; maar als het U behaagt, zullen zij van het vuur van de Gehinnom bevrijd worden en onder de volken tot slaven zijn, totdat zij naar U terugkeren. Hij zei tot hem: Dat is inderdaad juist. Dit is wat geschreven staat (Deuteronomium 32:30): “tenzij hun Rots hen verkocht had”; wie is de Rots? Dat is Abraham, zoals er geschreven staat (Jesaja 51:1): “Let op de rots waaruit gij gehouwen zijt”; en “de HEER had hen overgeleverd”: dat is de Heilige, gezegend zij Hij, die door zijn hand gebonden was.",
+          "notes": [],
+          "uncertainties": [
+            "de zin over “twee tangen” is letterlijk weergegeven; de bedoeling is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Jehoeda zei: Van de dag dat Israël uit Egypte trok tot de dag dat de Tora gegeven werd, waren het vijftig dagen. Waarom? Rabbi Jehoeda zei: Vanwege de jaren van de jubeljaar, zoals er geschreven staat (Leviticus 25:10): “En gij zult het vijftigste jaar heiligen.” Het werd geleerd: Rabbi Sjimon zei: Dat jubeljaar heeft Israël uit Egypte geleid. En als je zegt: het jubeljaar zelf, nee, maar van de zijde van het jubeljaar; en van de zijde van het jubeljaar werd het oordeel over de Egyptenaren opgewekt. Daarom waren die vijftig dagen de jubel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Het werd geleerd: Tegenover deze vijftig keer worden in de Tora de wetten en gebruiken van Egypte genoemd en herdacht, en al die verwijzingen zijn hun lof:",
+          "notes": [],
+          "uncertainties": [
+            "de vertaling van “שבחי” als lof is niet zeker; de context kan ook “lofprijzing” of “bijzonderheden” betekenen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פג ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "84a",
+      "title": "II 84a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…“Die u uit Egypte heeft uitgeleid” (Deuteronomium 5:15), “en hij heeft u uitgeleid” (Exodus 13:9), “want met sterke hand heeft Hij u uitgeleid.” Al die vermeldingen zijn vijftig, en niet meer, omdat alles met het jubeljaar wordt gekroond en alles van de zijde van het jubeljaar komt. Daarom wordt de Tora, die van de sterkte komt, aan de rechterzijde gekroond, zoals er geschreven staat (Deuteronomium 33:2): “Van zijn rechterhand een vurige wet voor hen.” Het werd geleerd: er waren vijf stemmen, en alle werden in hen onthuld en in hen opgenomen, en in dit gekroond.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Sjimon zei: Op het moment dat Israël de Tora aannam, kroonde dit jubeljaar de Heilige, gezegend zij Hij, met zijn kronen, zoals een koning die tussen zijn troepen gekroond wordt, zoals er geschreven staat (Hooglied 3:11): “Gaat uit en aanschouwt, dochters van Sion, koning Salomo, met de kroon waarmee zijn moeder hem gekroond heeft.” Wie is zijn moeder? Dat is het jubeljaar. En het jubeljaar werd gekroond met vreugde, liefde en volmaaktheid, zoals er geschreven staat (Psalm 113:9): “De moeder van de kinderen is verheugd.” Wie is “de moeder van de kinderen”? Rabbi Sjimon zei: Dat is het jubeljaar. Rabbi Jehoeda zei: Hierover staat geschreven (Spreuken 23:25): “Laat uw vader en uw moeder zich verheugen, en laat zich verblijden wie u gebaard heeft.” Wie zijn “uw vader en uw moeder”? Rabbi Jehoeda zei: Zoals het is uitgelegd in het Boek der Verborgenheid (Sifra di-Tsnioetha), zoals er geschreven staat (Leviticus 18:7): “De ontbloting van uw vader en de ontbloting van uw moeder zult gij niet ontbloten.” Wee hem die hun naaktheid ontbloot.",
+          "notes": [
+            "“Boek der Verborgenheid” is de titel van een werk dat in de Zohar wordt aangehaald; de naam is in de bron niet verder uitgelegd."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Het werd geleerd: Rabbi Jitschak zei: Op het moment dat de Heilige, gezegend zij Hij, zich op de berg Sinaï openbaarde, beefde de berg. Toen Sinaï beefde, beefden alle andere bergen van de wereld, en zij gingen op en neer, totdat de Heilige, gezegend zij Hij, zijn hand over hen uitstrekte en zij tot rust kwamen. Er ging een stem uit die verkondigde (Psalm 114:5): “Wat is het, zee, dat gij vlucht? Jordaan, dat gij terugkeert? Bergen, dat gij springt als rammen?” En zij kwamen en zeiden (Psalm 114:7): “Voor het aangezicht van de Heer beef, aarde.” Rabbi Jitschak zei: “Van het aangezicht van de Heer” – dat is de moeder, zoals er geschreven staat: “de moeder van de kinderen is verheugd”; “van het aangezicht van de Heer der aarde” – dat is de onderste moeder; “van het aangezicht van de God van Jakob” – dat is de Vader, zoals er geschreven staat (Exodus 4:22): “Israël is mijn eerstgeboren zoon.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Hierover staat geschreven: “met de kroon waarmee zijn moeder hem gekroond heeft.” Wat is “met de kroon”? Rabbi Jitschak zei: Zoals er geschreven staat (1 Samuël 23:26): “En Saul en zijn mannen omsingelden David”, omdat hij omkranst is met wit, rood en groen, in alle kleuren, die allemaal in hem zijn opgenomen en in hem glanzen. Rabbi Jehoeda zei: “met de kroon waarmee zijn moeder hem gekroond heeft”: wie kroonde? Zoals er geschreven staat (Jesaja 49:3): “Israël, door wie Ik mij verheerlijk”; en er staat (Jesaja 60:7): “en het huis van mijn heerlijkheid zal Ik verheerlijken.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Jitschak zei: De Tora is gegeven in zwart vuur op wit vuur, om het rechter in het linker in te sluiten, en het linker dat weer rechts wordt, zoals er geschreven staat (Deuteronomium 33:2): “Van zijn rechterhand een vurige wet voor hen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Abba zei: Op het moment dat de donderwolk van de Sinaï uitging, steeg er vuur op en werd met die wolk getooid, zichtbaar als kohl; het ging op en neer, en alle geuren en welriekende kruiden van de hof van Eden stegen op met die wolk, in de gedaante van wit, rood en zwart. Dat is wat geschreven staat (Hooglied 3:6): “Wie is dat, die opstijgt uit de woestijn als rookzuilen, geurig van mirre en wierook, van allerlei kruidenpoeder van de koopman?” Wie was die wolk? Rabbi Jitschak zei: De Sjechina, die daar onthuld werd, zoals er staat (Hooglied, ibid.): “Wie is dat, die opstijgt uit de woestijn als rookzuilen?” Rabbi Jehoeda zei: Waarom heeft u dit alles nodig? De tekst is compleet: “En de berg Sinaï was geheel in rook, omdat de HEER erop was neergedaald in vuur; zijn rook steeg op als de rook van een oven” (Exodus 19:18). Gelukkig is het volk dat dit zag en dit wist.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Chijja zei: Toen de letters op de stenen tafelen gegraveerd werden, waren zij aan twee zijden zichtbaar, van deze kant en van die kant; en de tafelen waren van saffierstenen, en zij werden gegraveerd en bedekt met wit vuur, en de letters waren van zwart vuur, en zij werden aan beide zijden gegraveerd, van deze kant en van die kant. Rabbi Abba zei: De tafelen waren in hun ogen, en de letters vlogen en werden gezien in twee vuren, wit vuur en zwart vuur, om rechts en links samen te tonen, zoals er geschreven staat (Spreuken 3:16): “Lang leven is in haar rechterhand, in haar linkerhand rijkdom en eer.” En staat er niet: “uit zijn rechterhand een vurige wet voor hen”? Maar het was van de zijde van de gevoera en het was in het rechter opgenomen; daarom wit vuur en zwart vuur.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Het werd geleerd: er staat (Exodus 32:16): “En de tafelen waren het werk van God.” (Het werk van God, zeker.) Rabbi Jehoeda zei: Er staat “de tafelen”, één. Het waren er twee, en zij verschijnen als één, en de tien woorden zijn erop gegraveerd. Vijf opgenomen in vijf, zodat alles rechts is. “Het werk van God zijn zij”: zeker.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Rabbi Jitschak zei: Zij waren van saffierstenen…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "84b",
+      "title": "II 84b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…Het waren twee stenen, en de stenen waren gesloten. De Heilige, gezegend zij Hij, blies er met een adem op, en zij gingen open, en er werden twee tafelen gegraveerd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Jehoeda zei: Zij waren als saffier (dat een kostbare steen was), want er staat: “het werk van God zijn zij.” Men zei hem: Als dat zo is, is deze saffier, die een kostbare steen is boven andere stenen, dan niet het werk van de Heilige, gezegend zij Hij? Men zei: Hoe hebben wij dan “het werk van God zijn zij” verklaard? “Zij” precies. Kom en zie: er staat “en de tafelen, het werk van God”, de tafelen zijn beschreven, en er staat niet: “en de stenen, het werk van God is het.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Sjimon zei: Dat is alles één, maar deze twee tafelen bestonden al voordat de wereld geschapen was, en zij werden op de vrijdagavond (erev sjabbat) weggenomen; en de Heilige, gezegend zij Hij, maakte ze, en zij waren zijn werk.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Waarvan werden zij gemaakt? Het werd geleerd: van die hoge dauw die uit de Heilige Oude stroomt. Toen hij stroomde en naar de akker van heilige appels werd getrokken, nam de Heilige, gezegend zij Hij, twee druppels daarvan; zij bevroren en werden twee kostbare stenen. Hij blies erop, en zij breidden zich uit tot twee tafelen. Dit is wat geschreven staat: “het werk van God zijn zij.” En het schrift is het schrift van God, zoals er geschreven staat (Deuteronomium 9:10): “geschreven met de vinger van God.” Het werd geleerd: “de vinger van God”: die vinger steeg op tot tien, zoals er gezegd is: “dit is de vinger van God”, en elke vinger steeg op tot tien, totdat de hele hand volmaakt was, zoals er geschreven staat (Exodus 14:31): “En Israël zag de grote hand.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Jehoeda zei: “Gegraveerd op de tafelen” (Exodus 32:16): de stenen waren doorboord en verschenen aan twee zijden. “Gegraveerd” – uitgehouwen graveerwerk. Rabbi Abba zei: Van deze kant verschijnt de andere kant, en van hieruit wordt genoemd wat over de Andere Kant geschreven staat.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Elazar zei: Zij waren door een wonder geschreven, zodat alle mensenkinderen zouden zeggen en getuigen dat dit zeker het schrift van God is. Want alle mensen van de wereld konden hen niet kennen zoals zij waren; volgens het inzicht van hen die zeggen dat zij doorboord waren: staat er “gegraveerd in de tafelen”? Er staat: “op de tafelen.” Maar het werd zo geleerd: vijf stemmen zijn voor de rechterzijde en vijf voor de linkerzijde, en die van de linkerzijde zijn in de rechterzijde opgenomen, en vanuit de rechterzijde verschijnen die van de linkerzijde. En hier is alles de rechterzijde, en deze zijn in die opgenomen. Wie aan deze kant stond, zag de andere kant en las die letters, want wij hebben geleerd: de linkerzijde werd rechterzijde, zoals er geschreven staat: “Van zijn rechterhand een vurige wet voor hen”; daarom is het zeker het schrift van God.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Hoe dan? Wie aan deze kant was, las bij die: “Ik ben de HEER, uw God”, en uit die letters zag en las hij: “Gij zult niet doden”; hij las: “Gij zult geen andere goden hebben”, en hij zag en las: “Gij zult niet echtbreken”; hij las: “Gij zult de naam van de HEER, uw God, niet ijdel gebruiken”, en hij zag en las: “Gij zult niet stelen”, en alles van deze kant; en zo voor alle (geboden). Dan van de andere kant, en alles is zo in elkaar opgenomen. Dit is wat geschreven staat (Exodus 32:16): “het schrift van God is het”: zeker het schrift van God.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "En Mozes ging af naar het volk en sprak tot hen. Rabbi Josi zei: Wat is deze uitspraak, dat er staat “en hij sprak tot hen”, en er niet staat wat hij zei? Rabbi Jitschak zei: Kom en zie: het is de gang van de wereld: wanneer vreugde of verdriet een mens treft, kan hij het, voordat hij het weet, niet dragen, want het hart vliegt op dat ogenblik weg; en wanneer hij het weet, staat hij in zijn standvastigheid en kan hij het dragen. Hoeveel te meer hier (var.: en hier is het niet zo): want Mozes vertelde hun alles wat daarna zou komen, en versterkte hun harten met woorden, en zij konden het niet dragen; hoeveel te meer als hij hun niets had gezegd. Daarom: “en hij sprak tot hen” eerst, en hun harten werden versterkt, en daarna “en God sprak.” Ook met dit alles konden zij het niet dragen, want wij hebben geleerd: Rabbi Jehoeda zei in naam van Rabbi Chijja, in naam van Rabbi Josi: toen zij een woord van de Heilige, gezegend zij Hij, hoorden, vlogen hun zielen weg, en de zielen van Israël stegen op tot de troon van zijn heerlijkheid om daar aan te kleven. De Tora sprak voor de Heilige, gezegend zij Hij: Zal ik gegraveerd worden, tweeduizend jaar voordat de wereld geschapen werd? Om te beschermen is er in mij geschreven…",
+          "notes": [],
+          "uncertainties": [
+            "“למגנא” (om te beschermen, als schild) is onzeker; de bedoeling wordt hier alleen benaderd."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פד ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "85a",
+      "title": "II 85a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…(Leviticus 17:10) “Elke man van het huis Israël en van de vreemdeling die in uw midden verblijft”, (Leviticus 24:15) “Spreek tot de kinderen van Israël, zeggende”, (Leviticus 25:55) “Want de kinderen van Israël zijn mij tot dienaren.” Waar zijn dan de kinderen van Israël? Op dat moment bracht de Tora de zielen van Israël, ieder naar zijn plaats terug. De Tora werd sterk en greep hen aan in hun zielen, om Israël terug te brengen, zoals er geschreven staat (Psalm 19:8): “De wet van de HEER is volmaakt, zij verkwikt de ziel”: verkwikt de ziel werkelijk.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פה א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Het werd geleerd: er staat (1 Kronieken 29:23): “En Salomo zat op de troon van de HEER als koning”, zoals er geschreven staat (1 Koningen 10:19): “Zes treden had de troon.” Rabbi Abba zei: De maan stond in volmaaktheid, zoals wij geleerd hebben: in de dagen van Salomo stond de maan in volmaaktheid. Wanneer? (Var.: Het werd geleerd: er staat (2 Kronieken 9:22): “En de wijsheid van Salomo overtrof alles.” Wat is “overtrof”? Rabbi Abba zei: De maan stond in volmaaktheid; wat is “in volmaaktheid”?) Dat zij stond bij de vijftien, zoals wij geleerd hebben: Abraham, Izak, Jakob, Juda, Perez, Chetsron, Ram, Amminadab, Nachsjon, Salmon, Boaz, Obed, Isaï, David, Salomo. Toen Salomo kwam, stond de maan in volmaaktheid; dit is wat geschreven staat: “Salomo zat op de troon van de HEER als koning”, en er staat: “zes treden had de troon”; alles op dezelfde wijze als hierboven.",
+          "notes": [
+            "de maan is in de Zohar een beeld van de koninklijke, vrouwelijke trede (Malchoet)."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פה א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "In de dagen van Tsidkia stond de maan in gebrek en werd zij verminderd, zoals er gezegd is (Jesaja 13:10): “en de maan laat haar licht niet schijnen”, zoals wij geleerd hebben: in de dagen van Tsidkia werd de maan verminderd, en verduisterden de aangezichten van Israël. Ga en tel: Rechabeam, Abia, Asa, Jehosjafat, Jehoram, Achazja, Joas, Amatsja, Ozias, Jotam, Achaz, Chizkia, Menasse, Amon, Josia, Tsidkia. En toen Tsidkia kwam, werd de maan verminderd en stond zij in gebrek, zoals er geschreven staat (Jeremia 52:11): “en de ogen van Tsidkia verblindde hij.” Toen (Klaagliederen 2:1): “Hij heeft van de hemel op de aarde neergeworpen.” Deze “aarde” werd weggevoerd van voor de hemel en van hem verwijderd, en deze aarde werd donker (dat wil zeggen: de maan stond in gebrek).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פה א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Het werd geleerd: Toen Israël aan de berg Sinaï stond, begon de maan te schijnen, zoals er geschreven staat (Psalm 18:10): “Hij boog de hemelen en daalde neer.” Wat is “daalde neer”? Dat de zon dicht bij de maan kwam, en de maan begon te schijnen, zoals er geschreven staat (Numeri 2:3): “Het vaandel van het leger van Juda, aan de oostzijde.” Aan de berg Sinaï werd Juda aangesteld als “rufinus” (titel, onduidelijk) in het koningschap, zoals er geschreven staat (Hosea 12:1): “Juda zwierf nog met God, en met de heiligen, trouw.” (Var.: Rabbi Jitschak zei hieruit: “En Juda zwierf nog met God”: zijn heerschappij was op het moment dat deze God zijn koninkrijk op de berg Sinaï liet heersen; op dat moment regeerde het koninkrijk van Juda.) Wat is “en met de heiligen, trouw”? Toen de Heilige, gezegend zij Hij, tot Israël zei: “En gij zult mij een koninkrijk van priesters zijn en een heilig volk” (Exodus 19:6), was Juda trouw om het koninkrijk te ontvangen, en begon de maan te schijnen.",
+          "notes": [],
+          "uncertainties": [
+            "de titel “rufinus” is in de bron onduidelijk en wordt niet vertaald."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פה א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Ik ben de HEER, uw God, die u heb uitgeleid…” (Exodus 20:2). Rabbi Elazar opende: “Hoor, mijn zoon, de tucht van uw vader, en verlaat de wet van uw moeder niet” (Spreuken 1:8). “Hoor, mijn zoon, de tucht van uw vader” – dat is de Heilige, gezegend zij Hij; “en verlaat de wet van uw moeder niet” – dat is de gemeente van Israël. Wie is de gemeente van Israël? Dat is Binah, zoals er geschreven staat (Spreuken 2:2): “om de woorden van inzicht (binah) te begrijpen.” Rabbi Jehoeda zei: “De tucht van uw vader” – dat is Chochma; “en verlaat de wet van uw moeder niet” – dat is Binah. Rabbi Jitschak zei: Dit en dat zijn één woord, dat is gesplitst; wij hebben geleerd dat de Tora uit de hogere Chochma voortkomt. Rabbi Josi zei: Zij komt voort uit Binah, zoals er geschreven staat: “om de woorden van inzicht te begrijpen”, en er staat: “en verlaat de wet van uw moeder niet.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פה א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Jehoeda zei: De Tora is samengesteld uit Chochma en Binah, zoals er geschreven staat: “Hoor, mijn zoon, de tucht van uw vader, en verlaat de wet van uw moeder niet.” Rabbi Abba zei: Zij is uit alles samengesteld. Want omdat zij uit deze twee is samengesteld, is zij uit alles samengesteld: uit genade (chesed), uit oordeel, uit ontferming, uit alle volmaaktheid die voor een zaak nodig is. Als koning en koningin zich verenigen, verenigt zich alles; op de plaats waar deze zich bevinden, bevindt zich alles.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פה א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Josi zei: “Anochi” (ik) – dat is de Sjechina, zoals er geschreven staat (Genesis 46:4): “Ik zal met u naar Egypte afdalen.” “HaSjem Elohecha” [dat is de gemeente van Israël, zoals er geschreven staat: “en verlaat de wet van uw moeder niet”] (var.: alles stijgt op naar boven, om alles één te maken).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פה א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Jitschak zei: “Anochi” is de Sjechina, en de cantilleringsteken vormen hier een scheiding, zoals gij zegt (Genesis 27:19): “Ik ben Esau, uw eerstgeborene.” “HaSjem Elohecha” – dat is de Heilige, gezegend zij Hij, zoals er geschreven staat (Deuteronomium 4:36): “Uit de hemel deed Hij u zijn stem horen”, en er staat: “Gij hebt gezien dat Ik vanuit de hemel met u gesproken heb.” “Uit de hemel” – [uit de hemel zelf, dat is de Heilige, gezegend zij Hij]. “Die u uit het land Egypte heeft uitgeleid” – “die” (asjer): de plaats die alles gelukkig prijst (osjrin), want alles prijst hem.",
+          "notes": [],
+          "uncertainties": [
+            "de muzikale tekens (te’amim) en hun scheiding zijn in het Nederlands niet goed weer te geven; de vertaling volgt de betekenis."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261507,
+            "revision": 854380,
+            "section": "דף פה א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    }
+  ]
+}
