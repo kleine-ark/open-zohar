@@ -1,0 +1,896 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 1,
+  "chapters": [
+    {
+      "id": "245b",
+      "title": "I 245b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…het lichaam, om daarin het werk voor de hele wereld te tonen, zoals het lichaam dat het vat is voor de nesjama om daarin werk te verrichten; en deze zijn op dezelfde wijze als de verborgen banden van boven. Een andere nesjama, dat is de nesjama van de tsaddikim hier beneden: de nesjamot van de tsaddikim komen voort uit die hogere nesjamot, uit de nesjama van de noekva en uit de nesjama van de dekoera; daarom staan de hogere nesjamot van de tsaddikim boven alle krachten en heerscharen van boven.",
+          "notes": [
+            "De dekoera (het mannelijke) en de noekva (het vrouwelijke) zijn in de Zohar de twee zijden van de goddelijke polariteit."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמה ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Als je zegt: deze hogere (zielen) komen van de twee zijden, waarom dalen zij dan naar deze wereld en waarom stijgen zij er weer uit op? Het is als bij een koning wiens zoon geboren werd. Hij stuurde hem naar een dorp om hem op te voeden en groot te brengen, totdat hij (hem) groot zou worden en men hem de wegen van het paleis van de koning zou leren. Toen de koning hoorde dat zijn zoon groot en volwassen was, wat deed hij? Uit liefde voor zijn zoon stuurde hij de Matrona, zijn moeder, om hem te halen, en hij liet hem in zijn paleis binnen, en hij verheugde zich elke dag met hem. Zo baart de Heilige, gezegend zij Hij, een zoon bij de Matrona; en wat is die? Een hoge, heilige nesjama. Hij stuurde hem naar het dorp van deze wereld, opdat hij daar groot zou worden en men hem de wegen van het paleis van de koning zou leren. Toen de koning wist dat zijn zoon in dit dorp was opgegroeid en het tijd was hem naar zijn paleis te halen, wat deed hij? Uit liefde voor zijn zoon stuurde hij de Matrona om hem, en liet hem in zijn paleis binnen. De nesjama stijgt niet op uit deze wereld voordat de Matrona voor haar komt, en zij voert haar binnen het paleis van de koning, en zij zit daar voor altijd.",
+          "notes": [
+            "De matrona (matronita) is in de Zohar de Sjechina, de vrouwelijke aanwezigheid van de Heilige, gezegend zij Hij."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמה ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En bij dit alles is het in de wereld zo: dat zijn de dorpelingen die hier zijn, nadat de zoon van de koning van hen is gescheiden. Eén wijze was daar; hij zei tegen hen: Waarom zijn jullie hier? Is hij niet de zoon van de koning, en past het niet dat hij tussen jullie blijft, behalve in het paleis van zijn vader? Zo zag Mozes, die wijs was, de dorpelingen die hier waren, en daarom zei hij (Deuteronomium 14:1): Jullie zijn kinderen van JHWH, jullie Elohim; snijd jullie niet in het vlees. Kom en zie: als alle tsaddikim dit wisten, zouden zij verheugd zijn op de dag dat zij uit deze wereld worden opgenomen. Is het niet een hoge eer dat de Matrona voor hen komt en hen naar het paleis van de koning brengt, zodat de koning zich elke dag over hen verheugt? Want de Heilige, gezegend zij Hij, verlustigt zich alleen in de nesjamot van de tsaddikim.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמה ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: de opwekking van de liefde van Knesset Jisraël tot de Heilige, gezegend zij Hij, wordt in haar opgewekt door de nesjamot van de tsaddikim hier beneden, omdat zij komen van de zijde van de koning, van de dekoera-zijde. Deze opwekking bereikt de noekva van de dekoera-zijde en wekt de liefde op; het blijkt dat de dekoera liefde en innige genegenheid tot de noekva opwekt, en dan verbindt de noekva zich in liefde met de dekoera. Zo is ook het verlangen van de noekva om lagere wateren uit te storten om de hogere wateren te ontvangen, en dat is alleen door de nesjamot van de tsaddikim. Gezegend zijn de tsaddikim in deze wereld en in de komende wereld, want op hen rusten de hogere en de lagere (werelden). Daarom staat er zonder nadere bepaling geschreven (Spreuken 10:25): De tsaddik is het fundament van de wereld.",
+          "notes": [
+            "Knesset Jisraël is in de Zohar de gemeenschap van Israël, ook als de vrouwelijke zijde van de Heilige."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמה ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En het geheim van alles: de tsaddik is het fundament van boven en het fundament van beneden, en Knesset Jisraël is omvat door de tsaddik van boven en van beneden. De tsaddik van deze zijde en de tsaddik van die zijde beërven haar, zoals geschreven staat (Psalm 37:29): De rechtvaardigen zullen het land beërven, zij zullen het land zeker beërven. Kom en zie: de tsaddik beërft dit land en stort er elke dag zegeningen over uit, en hij geeft er verwennerijen en genoegens in, door de hoge stroom die erover vloeit. Dit is al verklaard, en het geheim van wat geschreven staat (Genesis 49:20): Uit Asjer komt zijn brood vet, en hij geeft lekkernijen van een koning. En bovendien een ander woord, zoals geschreven staat (Hooglied 6:9): De dochters zagen haar en prezen haar gelukkig; daarom zei Lea (Genesis 30:13): Met mijn geluk, want de dochters hebben mij gelukkig geprezen. En kom en zie: uit de komende wereld wordt een stroom naar deze tsaddik getrokken, om verwennerijen en genoegens aan dit land te geven, dat het brood van ellende is, en het wordt voor hen pannag. Dat is wat geschreven staat: Uit Asjer komt zijn brood vet, en hij geeft lekkernijen van een koning, zeker. En dit is al verklaard:",
+          "notes": [
+            "Pannag is een fijn gebak of een soort tarwe, genoemd in Ezechiël 27:17."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמה ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "246a",
+      "title": "I 246a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Kom en zie: “Uit Asjer komt zijn brood vet”, dat is de plaats die allen gelukkig prijzen. En wat is dat? De komende wereld, die de hogere en de lagere (werelden) gelukkig prijzen en begeren. ‘Zijn brood vet’, wie? Tot hier is niet verklaard wie die plaats is, maar er is brood en er is brood, zoals er boom en boom is: er is een boom die leeft, en een boom waaraan de dood hangt; er is brood dat ‘brood van ellende’ heet, en er is brood dat ‘pannag’ heet. En wie is dit (lechem) ‘vav’? Dat is ‘lachmo’, te lezen als ‘lechem’ met een vav, en daarom staat geschreven (Exodus 16:4): Zie, Ik zal voor jullie brood uit de hemel doen regenen, uit de hemel zeker. Daarom: “Uit Asjer komt zijn brood vet”, het brood van de vav, want daaruit wordt deze boom gevoed, en de vav versiert hem, zoals geschreven staat (Hooglied 3:11): met de kroon waarmee zijn moeder hem heeft getooid. En wanneer hij dat neemt, zal hij zeker de lekkernijen van een koning geven. En wie is die koning? Dit is Knesset Jisraël, want daaruit wordt zij gevoed, en hij geeft haar door de hand van de tsaddik. Jij bent de heilige trede die staat; en vandaar naar de andere treden beneden, en alle zijn zoals die boven.",
+          "notes": [
+            "Letterspeling: ‘lachmo’ (zijn brood) wordt gelezen als ‘lechem’ (brood) met een vav (ו)."
+          ],
+          "uncertainties": [
+            "‘Jij’ is hier een vrouwelijke aanspreekvorm; de tekst laat niet nader zien tot welke trede die verwijst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "In het boek van Rav Hamnuna de Oude stond zo: “Uit Asjer komt zijn brood vet” is het sjabbatsbrood, dat pannag is voor één op twee, zoals geschreven staat (Exodus 16:22): Zij verzamelden dubbel brood. Wat is ‘dubbel brood’? Het is: twee broden, het brood uit de hemel en het brood uit de aarde; dat is het pannag-brood, en dat is het brood van de arme. Op de sjabbat wordt het lagere brood met het hogere brood verenigd, en daarom wordt het gezegend en is het het ‘dubbele brood’. Verder zei hij: het dubbele brood van de sjabbat neemt van de hoge sjabbat, die voor allen stroomt en verlicht, en het brood wordt met het brood verbonden, en het is ‘dubbel’. Overal is het geheim van het brood de noekva; daarom staat er ‘sjamna’ (haar vet, vrouwelijk) en niet ‘sjamen’, en er staat (Genesis 39:6): behalve het brood dat hij at, dat is zijn vrouw. En als je zegt (1 Samuël 9:7): want het brood is op uit onze zakken, en er staat niet ‘azelat’ (zij ging), dan noemen wij ook andere voeding brood, en de woorden worden herkend: wie is de andere voeding, en wie is het brood zelf? Het brood van boven is overal mannelijk, het brood van beneden overal vrouwelijk. Wij vinden dat het soms mannelijk wordt geschreven en soms vrouwelijk; het is allemaal één woord, het ene zo als het andere, en alles is goed.",
+          "notes": [
+            "‘Lechem misjne’ (dubbel brood) is de term uit Exodus 16:22."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kom en zie: Asjer is het teken boven en het teken beneden in de inrichting van het geheel, en alle twaalf stammen; de zee staat over hen en wordt daardoor ingericht, zoals geschreven staat (1 Koningen 7:25): en de zee boven haar. En het geheim van het woord: het is boven ingericht en beneden ingericht op aarde; boven is het ingericht met de inrichtingen die men kent, naar de hogere wereld, en beneden is het ingericht met die twaalf stammen naar wat boven is. Daarom is de Sjechina boven en de Sjechina beneden, om hunnentwil, van Israël (andere lezing: in hen), en met de twaalf stammen (andere lezing: en met de twee stammen) (andere lezing: en met de twee zijden) is zij omvat en ingericht. Asjer staat in haar inrichting als de andere stammen, en als Mozes het niet had onthuld, zou het niet bekend zijn, zoals geschreven staat (Deuteronomium 33:24): en hij dompelt zijn voet in olie, om te tonen waar zijn verbinding is, op de plaats waar die grote zalving van boven stroomt. Daarom staat geschreven: Gezegend boven de zonen is Asjer, enzovoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Sjimon opende en zei: “Naftali is een losgelaten hinde, die schone woorden geeft” (Genesis 49:21). Dit is al gezegd: de hogere wereld is de wereld van de dekoera; zodra het woord uit Knesset Jisraël opstijgt en omhoog gaat, is alles dekoera. Waaruit weten wij dat? Uit de ‘olah’ (het brandoffer): waarom heet het ‘olah’? Omdat het naar boven opstijgt van de noekva, en daarom (Leviticus 1:3): een brandoffer, een mannelijk dier zonder gebrek, zal hij offeren, enzovoort. Waarom ‘zonder gebrek’ (tamim)? Moeten wij het nauwkeurig nemen, dat hij ‘zonder gebrek’ zegt? Wat is ‘tamim’? Zoals geschreven staat (Genesis 17:1): Wandel voor Mijn aangezicht en wees tamim. Wanneer is hij tamim? Op het ogenblik (andere lezing: op de plaats) dat hij besneden wordt, want de dekoera bestaat niet en wordt niet herkend dan op die plaats die ‘tamim’ heet. En wie is dat? Dat is het ‘et’-teken dat staat, waardoor de dekoera van de noekva wordt herkend, zoals geschreven staat (Genesis 6:9): Noach was een rechtvaardig man, zonder gebrek. Daarom ‘een mannelijk dier zonder gebrek’: want daardoor wordt dit deel herkend, en men zal het niet verminken.",
+          "notes": [],
+          "uncertainties": [
+            "Het ‘et’-teken (את) kan hier het teken of het woord ‘jij’ zijn; de tekst laat dat open."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En als je zegt: maar er staat (Leviticus 4:32): een vrouwelijk dier zonder gebrek!? Dat is zeker zo: zoals de tsaddik ‘tamim’ wordt genoemd, zo wordt de gerechtigheid (tsedek) ‘tamima’ genoemd, in de vrouwelijke vorm, omdat alles uit haar wordt genomen. Daarom is het een olah, die opstijgt van de noekva naar de dekoera; vanaf die plaats en daarboven is alles dekoera, en vanaf de noekva…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "246b",
+      "title": "I 246b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…en beneden is alles noekva; dit is al verklaard.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "En als je zegt: zo is ook de noekva boven. Maar het einde van het lichaam laat over het hele lichaam zien dat het mannelijk is: het hoofd van het lichaam is noekva, tot het afdaalt naar het einde; en wanneer het einde zichtbaar wordt, maakt het alles mannelijk. Maar hier zijn het hoofd en het einde noekva, want alle inrichting van het lichaam is noekva.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Kom en zie: in dit woord ligt één hoog geheim. Wij zien dat Jakob Jozef zegende tussen zijn broers, toen de Heilige, gezegend zij Hij, de vier banieren aan de Sjechina gaf, met de twaalf stammen om zich mee in te richten; hij verminderde Jozef onder hen en plaatste Efraïm op zijn plaats. Waarom is Jozef van hen verwijderd? Als je zegt: vanwege zijn zonden, nee, want hij is gezegend. Maar het geheim van het woord: Jozef was het teken van de dekoera, zoals geschreven staat (Genesis 49:22): Jozef is een vruchtbare tak, een vruchtbare tak aan de bron; en er staat (Genesis 49:24): van daar is de herder, de steen van Israël. Van daar wordt deze steen van Israël gevoed; die steen is Knesset Jisraël, en daarover zei David (Psalm 118:22): De steen die de bouwers verwierpen, is hoofdsteen geworden. En omdat Jozef het teken van de dekoera is, wordt hij Jozef de tsaddik genoemd, want hij is zeker een tsaddik, ‘van daar de herder, de steen van Israël’. En omdat alle inrichtingen van de Sjechina noekvot zijn, is Jozef van daar verwijderd en is Efraïm onder hem aangesteld, en hij is de noekva voor haar inrichting. Omdat hij zo is, is hij aangesteld aan de westzijde, de plaats waar de noekva woont, en dat teken van de dekoera werd van haar inrichting verwijderd, omdat zij de noekva-wereld is en niet de dekoera-wereld, en al haar inrichtingen verlangen naar het vrouwelijke. Daarom werd Jozef, die de tsaddik is, van haar inrichting verwijderd, en is Efraïm onder hem aangesteld. Daarom zijn alle twaalf stammen inrichtingen van de Sjechina, en allen verlangen naar wat boven is, behalve de trede van de tsaddik, die alle kenmerken van de dekoera maakt en niet wil dat men haar tegenspreekt (andere lezing: hem).",
+          "notes": [
+            "In de Zohar hoort Jozef bij de dekoera-zijde en Efraïm bij de noekva-zijde."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Naftali is een losgelaten hinde, die schone woorden geeft”, dat is wat geschreven staat (Hooglied 4:3): Je spreken is lieflijk, omdat de stem tot het spreken spreekt; en er is geen stem zonder spreken, en geen spreken zonder stem. Dit is het algemene dat moet worden gespecificeerd, en het bijzondere dat tot het algemene moet worden teruggebracht. Dit is de stem die uit het zuiden komt en van het zuiden naar het westen spreekt; zij erft beide zijden, en dat is wat geschreven staat (Deuteronomium 33:23): En over Naftali zei hij, enzovoort: het westen en het zuiden zal hij erven. Boven is het mannelijk, beneden is het vrouwelijk; daarom is ‘Naftali, een losgelaten hinde’ beneden het vrouwelijke, zoals dit boven het mannelijke is. Zoals geschreven staat: ‘die schone woorden geeft’: er staat ‘hannotein’ (de gevende, mannelijk) en niet ‘hannotenet’ (de gevende, vrouwelijk).",
+          "notes": [
+            "De tekst wijst op de mannelijke vorm hannotein; de vrouwelijke vorm hannotenet staat er niet."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie: de Gedachte is het begin van alles. Omdat zij de Gedachte is, is zij van binnen verborgen en wordt zij niet gekend. Wanneer deze Gedachte zich verder uitbreidt, komt zij tot de plaats waar de roeach woont, en wanneer zij die plaats bereikt, wordt zij Binah genoemd; en zij is niet meer verborgen zoals tevoren. Hoewel zij verborgen is, breidt deze roeach zich uit en brengt een stem voort, samengesteld uit vuur, water en geest, die noord, zuid en oost zijn; en deze stem is het algemene van alle andere krachten. Deze stem spreekt tot het spreken, en die geeft het woord de juiste vorm, want de stem wordt uitgezonden vanuit de plaats van de roeach en komt om het woord te spreken, om begrijpelijke woorden voort te brengen. Wanneer je de treden beschouwt: zij is de Gedachte, zij is het Begrip, zij is de stem, zij is het spreken, en alles is één. Zij is de Gedachte die het begin van alles is, en er is geen scheiding, maar alles is één en één verbinding; die is werkelijk de Gedachte, verbonden met de Ein, en zij wordt nooit gescheiden. Dit is wat geschreven staat (Zacharia 14:9): JHWH is één, en Zijn Naam is één.",
+          "notes": [],
+          "uncertainties": [
+            "De Ein (het niets) is hier de verborgen oorsprong, zoals Ein Sof in de begrippenlijst; de tekst is hier kort."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Daarom staat er ‘die schone woorden geeft’: dat is het lichaam, het einde van het lichaam; dat is wat geschreven staat: ‘Jozef is een vruchtbare tak, een vruchtbare tak aan de bron.’ Waarom twee keer? Maar ‘vruchtbare tak’ boven en ‘vruchtbare tak’ beneden. En waarom is hij niet ‘vruchtbare tak’ beneden in de inrichting van de Matrona? Omdat de dochters die over de muur klimmen er moeten zijn om haar in te richten, en geen zonen, zoals gezegd wordt (Spreuken 31:29): Vele dochters hebben kracht getoond, enzovoort. Vele dochters hebben kracht getoond: dat zijn de twaalf stammen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Kom en zie: de heilige malchoet ontvangt de volledige heilige malchoet pas wanneer zij zich met de aartsvaders verbindt; en wanneer zij zich met de aartsvaders verbindt, wordt zij in volledige opbouw gebouwd, vanuit de…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמו ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "247a",
+      "title": "I 247a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…de hogere wereld, die de wereld van het mannelijke is. De hogere wereld wordt zeven jaar genoemd, omdat alle zeven jaar daarin zijn. Als aanwijzing dient (1 Koningen 6:38): ‘en hij bouwde het in zeven jaar’; dat is de hogere wereld. Er staat niet ‘in zeven jaar’, zoals er staat (Exodus 31:17): ‘want in zes dagen heeft JHWH de hemel en de aarde gemaakt’; er staat niet ‘in zes’. En er staat (Genesis 2:4): ‘Dit zijn de voortbrengselen van de hemel en de aarde, toen zij geschapen werden’, waarbij het woord ‘behibaram’ wordt gelezen als ‘be-Avraham’, door Abraham. Abraham wordt zes dagen genoemd, en daarmee is de hogere wereld gebouwd, zoals hier ‘en hij bouwde het in zeven jaar’. Deze worden de wereld van het mannelijke genoemd, en daarmee is de wereld gebouwd.",
+          "notes": [
+            "‘behibaram’ (toen zij geschapen werden) en ‘be-Avraham’ (door Abraham) klinken hetzelfde; de tekst speelt op die klank."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Op dezelfde manier zijn er beneden zeven jaar, het geheim van de lagere wereld. Dit is het geheim van wat geschreven staat (1 Koningen 8:65): ‘zeven dagen en zeven dagen, veertien dagen’. Wanneer er staat ‘zeven dagen en zeven dagen’, weten wij niet dat het veertien zijn; het is om de hogere wereld en de lagere wereld te tonen. En deze zeven dagen en zeven dagen zijn: deze zijn mannelijk en deze zijn vrouwelijk.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Over deze vrouwelijke krachten van deze wereld staat geschreven (Spreuken 31:29): ‘Vele dochters hebben kracht betoond’. Dat zijn de twaalf stammen, die kracht betoond hebben, zoals geschreven staat (Numeri 2:9): ‘Allen die geteld zijn voor het kamp van Juda, enzovoort’, en zo allemaal. Als je zegt ‘vele’, terwijl het er twaalf zijn en niet meer, afgezien van de kracht die zij betoond hebben, wat betekent ‘vele’? Maar zoals geschreven staat (Genesis 18:20): ‘het geschreeuw van Sodom en Gomorra, want het is groot’; ‘rabba’ betekent hetzelfde als ‘gadla’, groot geworden. Zo betekent ‘rabot’ grote, verheven boven alles. Deze worden de grote levende wezens genoemd, die kracht betonen. De kracht die zij betonen en waarop de kleine levende wezens steunen, worden de kleine met de grote genoemd, om samen verbonden te worden, om de matrona daarmee te versieren, om de hogeren en de lageren daarmee te verheugen, zoals gezegd wordt (Psalm 104:26): ‘deze Leviathan, die U schiep om met hem te spelen’. Daarom ‘vele dochters hebben kracht betoond’ (andere lezing: maar u bent boven hen allen uitgestegen; en zoals gezegd wordt (1 Koningen 7:25): ‘staand op twaalf runderen, drie naar het noorden gericht en drie enzovoort’, en er staat: ‘en de zee erboven van boven’; dat betekent: maar u bent boven hen allen uitgestegen).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Daarom ‘dochters klommen op de muur’: ‘banot tsa’ada’, er had ‘tsa’adot’ moeten staan. Maar dat oog dat hierboven staat: wie is het oog van het oordeel? Hij staat op het oog, en dat is het oog van het stappen, en zij stapte om dochters voor haar inrichting te nemen. Dat is ‘dochters die stappen’ en niet zonen: zij keek naar haar inrichting en niet naar zonen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "‘En zij verbitterden hem’: dat is door de blik van liefde naar hem, zoals geschreven staat (Hooglied 6:5): ‘Wend je ogen van mij af, want zij overweldigen mij’; daarom ‘en de heren van de pijlen haatten hem’. ‘En zijn boog bleef in kracht’: de boog, wat is de boog? Dat is zijn gemalin. ‘In kracht’: zij kleedde sterkte over hem aan, zodat haar kracht niet verzwakte, want zij wist dat Jozef niet zou afwijken van die trede waarin jij staat, naar rechts of naar links. ‘En zij werden …’: wat is ‘wajifozoe’? Zoals geschreven staat (Psalm 19:11): ‘die meer begeerlijk zijn dan goud, ja dan veel fijn goud’, en er staat (Job 28:17): ‘haar ruil is niet met gouden vaten’. Zijn armen werden kostbaar gemaakt met de hoogste parel, uit de handen van de Machtige van Jakob, uit de twee zijden waarmee Jakob zich sterk maakte, en daar vandaan ‘de herder, de steen van Israël’. Van daar wordt die kostbare steen gevoed, en ook van de twaalf zijden wordt die kostbare steen gevoed, namelijk noord en zuid. Zij wordt tussen hen geschonken, door hen gezegend en door hen gevoed, via de hand van de Rechtvaardige (andere lezing: via de trede van de Rechtvaardige).",
+          "notes": [
+            "‘paz’ is fijn goud; ‘wajifozoe’ is van dat woord afgeleid."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie: aan Jozef werd een andere zegen toegevoegd, zoals er staat: ‘van de El van je vader, en Hij helpt je’, enzovoort. Dit vers is moeilijk: waarom staat er ‘van de El van je vader’, en niet ‘de El van je vader helpt je’? En wat is ‘van de El van je vader’, en daarna ‘helpt je’? En ‘ve-et Sjaddai’ had ‘ve-El Sjaddai’ moeten zijn, zoals geschreven staat (Genesis 43:14): ‘en El Sjaddai geve jullie barmhartigheid voor de man’? En ‘ve-jevarekha’, ‘en Hij zegent je’: had het niet ‘jevarekha’ moeten zijn, ‘Hij zegent je’?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Maar het is zo: hij erft hem van boven en van beneden. Van boven erft hij hem: ‘van de El van je vader’, dat is de hoge erfenis, de plaats die hemel genoemd wordt; ‘en Hij helpt je’, opdat deze plaats niet verandert in een andere plaats, en zijn hulp komt van deze plaats en niet van een andere. ‘Ve-et Sjaddai’: wat betekent ‘ve-et Sjaddai’? Het is een andere, lagere trede, want wij hebben geleerd: overal waar ‘et JHWH’ staat, betekent dat de Sjechina, zoals (Jesaja 6:1): ‘en ik zag et JHWH’. Het woord ‘et’ omvat: ‘et’ sluit dag in nacht in en nacht in dag, zoals geschreven staat ‘ve-et Sjaddai’, want van daar komen de zegeningen voort om de werelden te zegenen. Waarom zegt hij dan niet ‘ve-El Sjaddai’? Want ook dat zou dezelfde betekenis hebben, zoals wij zeiden, waar geschreven staat ‘ve-El Sjaddai geve u barmhartigheid’: het is allemaal één plaats. Waarom heeft hij de lamed weggelaten en de tav geschreven?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Maar het geheim is dit: wanneer die paden uit boven voortkomen,…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "247b",
+      "title": "I 247b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…Het algemene van de Torah erft de hemelen, zoals gezegd wordt ‘et de hemelen’; het algemene van de twee-en-twintig letters. Vandaar komt de mondelinge Torah voort, die aarde wordt genoemd, zoals wij zeiden ‘et de aarde’: het algemene van de twee-en-twintig letters. De hemelen omvatten alles tezamen; dan wordt de maan met alles versierd en zit zij in volmaaktheid, en de zegeningen stromen dan van daar. Daarom ‘ve-et Sjaddai ve-jevarekha’, zodat er voortdurende en grotere bestendigheid is, want op elke plaats waar een vav als toevoeging staat, is er toevoeging en bestendigheid. Tot hier het algemene; daarna maakt hij het bijzondere, zoals geschreven staat: ‘zegeningen van de hemel’, enzovoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "‘De zegeningen van je vader zijn sterker geworden dan de zegeningen van mijn voorouders.’ De zegeningen van je vader zijn zeker sterker geworden, want Jakob erfde de lof van alles meer dan de vaderen, omdat hij in alles volmaakt was. En alles gaf hij aan Jozef. Waarom? Omdat het zo passend was: de Rechtvaardige neemt alles op en erft alles tegelijk, en alle zegeningen rusten in hem. Hij giet de zegeningen uit van het hoofd naar boven en beneden, en alle aspecten van het lichaam worden toegerust om zegeningen erin te gieten; dan wordt het een rivier die uit Eden voortkomt. Wat is ‘uit Eden’? Op elk moment zitten alle aspecten in één verbinding, in het genot en het verlangen van boven naar beneden, en al hun genot en verlangen stromen erin, en het wordt een rivier die zeker uit Eden stroomt en voortkomt. Verder: uit Eden stroomt alles voort uit de hoge wijsheid om getrokken te worden; het maakt een rivier en wordt getrokken tot die trede; en dan is alles in zegeningen, en alles is één.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "‘Tot de begeerte van de eeuwige heuvels.’ Wat is de begeerte van die eeuwige heuvels? Dat zijn twee vrouwelijke krachten, de ene boven en de andere beneden, en elk van beide wordt ‘eeuwig’ genoemd. De begeerte van alle aspecten van het lichaam is gericht op die twee moeders: de begeerte om uit de hogere moeder te zuigen, de begeerte om zich te verbinden met de lagere moeder; en de begeerte is één. Daarom zullen zij allen naar behoren zijn: ‘zij zullen op het hoofd van Jozef zijn’, enzovoort, om die trede van de Rechtvaardige te zegenen en alles naar behoren te ontvangen. Gelukkig zijn zij die rechtvaardigen worden genoemd, want een rechtvaardige wordt alleen genoemd wie deze trede bewaart, die de heilige ‘et’ is. Gelukkig zijn zij in deze wereld en in de komende wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Zij gingen uit de grot. Rabbi Sjimon zei: laat ieder van ons een woord zeggen, en laten wij op weg gaan. Rabbi Elazar begon en las daarna het vers voor: ‘Benjamin is een wolf die scheurt’, enzovoort. ‘Benjamin is een wolf die scheurt’: waarom een wolf? Omdat dat zo op de troon is afgebeeld, want alle grote en kleine dieren zijn daarop afgebeeld, zoals geschreven staat (Psalm 104:25): ‘kleine dieren samen met grote’; en de troon die Salomo maakte, werd zo afgebeeld naar het model van boven. Verder: ‘een wolf die scheurt’, omdat het altaar in het deel van Benjamin lag, en het altaar is een wolf. Als je zegt dat Benjamin de wolf is, nee; maar het altaar dat in zijn deel lag, dat is de wolf, want die at elke dag vlees, en Benjamin voedde hem, omdat het in zijn deel lag; als het ware voorzag hij die wolf en voedde hem. Verder: ‘een wolf die scheurt, een wolf die voedt’: wie is dat? Dat zijn de heren van de tegenstanders die daarboven staan om aan te klagen; en zij allen worden genoten en versterkt door het offer, en de opwekking wordt boven gewekt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "‘In de morgen eet hij tot de Ad.’ Wat betekent ‘in de morgen eet hij tot de Ad’? Maar in de morgen van Abraham werd de wereld opgewekt, en op het uur van het welgevallen werd het gevonden: het offer maakt een opwekking en rust, en stijgt op tot de Ad, die plaats waarvan geschreven staat (Deuteronomium 30:2): ‘en je keert terug tot JHWH, je Elohim’. Wat betekent ‘in de morgen’? Dat is Abraham, zoals wij zeiden, want er staat (Genesis 22:3): ‘en Abraham stond vroeg op’, op het moment van het welgevallen. Op dat uur at het offer geen ander; en wie at die plaats die Ad heet? Dat is de hoge troon, die de eeuwigheid der eeuwigheden is, zoals geschreven staat: ‘Ad, Ad’, enzovoort. De tijd van eten is in de morgen van de Ad, en dit ‘ad’ wordt zo hierboven genoemd, zoals geschreven staat (Jesaja 26:4): ‘Vertrouw op JHWH tot in de eeuwigheid der eeuwigheden’. En ‘in de morgen’ is zeker het offer voor JHWH; hij eet tot de Ad, en niet tot een ander.",
+          "notes": [],
+          "uncertainties": [
+            "de bron schrijft de letters ‘ajin-dalet’. De afkortingsregel (enzovoort) past hier niet, omdat de tekst het als naam van een hoge trede gebruikt; daarom ‘Ad’."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "De tanna stijgt op, en de opwekking van de liefde bindt zich vast, wekt boven op, en dit staat tegenover dat…",
+          "notes": [],
+          "uncertainties": [
+            "‘tanna’ is hier onzeker; de zin is in de bron afgebroken."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמז ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "248a",
+      "title": "I 248a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Vuur (andere lezing: een lamp) brandt en licht met deze opwekking van beneden; de priester wordt opgewekt, de Levieten prijzen en tonen vreugde, en dan wordt wijn gegoten om zich met water te verbinden. De wijn licht op en toont vreugde; daarom is de wijn goed beneden, om vreugde te tonen aan de andere wijn van boven, en alles wordt opgewekt om de linker met de rechter te verbinden. En het brood, dat fijn meel is: het koninkrijk dat de opwekking opwekt, nemen zij links en rechts en verbinden het met het lichaam. Dan stroomt de hoge olie en wordt zij op de hand van de Rechtvaardige opgevangen. Daarom moet men de opwekking van het fijne meel met de olie maken, en alles verbindt zich tezamen; dan is er het genot en de rust van één eenheid, en het genot en de rust van die eenheid worden opgevangen in beide kronen, en dit verbindt zich met dat. De maan licht op, verbindt zich met de zon, en alles zit in genot. Dan is er een offer voor JHWH en niet voor een ander. Daarom: ‘in de morgen eet hij tot de Ad’, en niet voor een ander. (andere lezing: tot) eet tot de Ad, wordt verzadigd en verbindt zich eerst in zijn verbindingen. Wanneer is dat ‘in de morgen’? Wanneer men eerst de heilige Naam wil zegenen, en daarna worden de anderen gezegend. Daarom is het een mens verboden zijn naaste in de ochtend te zegenen, voordat hij de Heilige, gezegend zij Hij, heeft gezegend, want hij wil eerst zelf gezegend worden. Dat is ‘in de morgen eet hij’, en daarna worden de anderen gezegend.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "‘En ’s avonds verdeelt hij de buit’: want het offer dat in de avond was, werd allemaal aan de Heilige, gezegend zij Hij, gebracht, en de opwekking stijgt daar op. Omdat Hij gezegend is, bond Hij knopen met alle andere hogere legers, en verdeelde de zegeningen aan ieder naar wat voor hem passend en gepast was; zo worden de werelden verzadigd, en de hogeren en de lageren worden gezegend. Dit is het geheim van wat geschreven staat (Hooglied 5:1): ‘ik heb mijn bos met mijn honing gegeten’, eerst. Daarna verdeelde Hij over allen, en zei: ‘eet, vrienden; drink en word dronken, geliefden’. Hij gaf zegeningen aan allen en verdeelde ze aan ieder naar wat passend voor hem was. Daarom: ‘en ’s avonds verdeelt hij de buit’, want de heilige Naam wordt eerst gezegend, en nu verdeelt Hij zegeningen over alle werelden. Opdat je niet zegt dat het offer aan hen wordt gebracht en niet aan een andere macht: alles wordt tot de Heilige, gezegend zij Hij, gebracht; Hij giet zegeningen uit en verdeelt zegeningen over alle werelden. Daarom ‘een offer voor JHWH en niet voor een ander’. Rabbi Sjimon zei: mijn zoon, je hebt goed gesproken. Verder: de andere opwekking van het offer is er allemaal om zegeningen aan te trekken en zegeningen op te wekken die alle werelden zullen zegenen. Eerst ‘een offer voor JHWH en niet voor een ander’; nu: ‘brengt jullie offer’, opdat alle werelden tezamen verbonden worden, zich vereenigen, en de hogeren en de lageren gezegend worden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Abba begon en zei, en las daarna het vers: ‘Al deze zijn de twaalf stammen van Israël’, enzovoort. ‘Al deze zijn de stammen van Israël’: had het niet ‘deze zijn de stammen van Israël’ moeten zijn? Wat betekent ‘al deze’? Maar om ze te verbinden (andere lezing: om ze te zegelen) op de plaats waar alle zegeningen vandaan stromen: twaalf, twaalf zeker, de knopen van de inrichting van de matrona, en zij is met hen verbonden. Dit is wat geschreven staat: ‘twaalf’; en ‘dit is wat hun vader tot hen sprak, en hij zegende hen’, want op deze plaats rust het spreken. Verder: ‘wat hij sprak’: hier is één knoop om beneden en boven te verbinden, boven naar beneden en beneden naar boven; beneden met deze twaalf stammen, en zij is met hen verbonden. ‘Wat hij sprak’: dat is de verbinding van mannelijk en vrouwelijk, een knoop naar beide zijden, van beneden en van boven. Tenslotte bindt Hij ze op de plaats daarboven, mannelijk en vrouwelijk tezamen, zoals geschreven staat: ‘ieder naar zijn zegen’, enzovoort. Wat is ‘naar zijn zegen’? Maar ‘naar zijn zegen’ is zijn gemalin: ‘ieder naar zijn zegen’, beiden tezamen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Hij begon en zei (Psalm 134:3): ‘Moge JHWH u zegenen vanuit Sion en het goede van Jeruzalem zien’, enzovoort. ‘Moge JHWH u zegenen vanuit Sion’: vanwege hem stromen de zegeningen uit om de tuin te besproeien, en hij omvat alle zegeningen en geeft ze aan haar. Daarna: ‘en het goede van Jeruzalem zien’, om te tonen dat alle zegeningen komen van mannelijk en vrouwelijk, zoals dit (Numeri 7:24): ‘JHWH zegene u en bewake u’: ‘JHWH zegene u’ van het mannelijke, ‘en bewake u’ van het vrouwelijke. ‘Jevarekha JHWH’ van het woord ‘zakhar’, mannelijk, en ‘vejishmerekha’ van het woord ‘sjamar’, bewaken; en alles is één woord, omdat uit beiden de zegeningen tot in de eeuwigheid voortkomen. Daarom,…",
+          "notes": [],
+          "uncertainties": [
+            "de bron geeft voor het eerste citaat Psalm 134:3, maar ‘en het goede van Jeruzalem zien’ staat in Psalm 128:5. Het citaat ‘JHWH zegene u en bewake u’ wordt door de bron aan Numeri 7:24 toegeschreven; de zegen staat in Numeri 6:24."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "248b",
+      "title": "I 248b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…ieder naar zijn zegen zegende hij hen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Jehoeda begon en zei het vers: ‘Toen Jakob klaar was zijn zonen te gebieden’, enzovoort. ‘Toen Jakob klaar was zijn zonen te gebieden’: had het niet ‘zegenen’ moeten zijn? Maar hij gebood hen bij de Sjechina, zich met haar te verbinden; daarna gebood hij hen over de zaak van de grot, die dicht bij de hof van Eden ligt, waar Adam de eerste begraven is. Kom en zie: die plaats wordt Kiryat Arba genoemd. Waarom? Omdat daar vier paren begraven zijn: Adam en Eva, Abraham en Sara, Izaak en Rebekka, Jakob en Lea. Hier is een vraag, want wij hebben geleerd dat de vaderen een heilige rathikha zijn, en de rathikha is niet minder dan vier. Wij hebben ook geleerd dat de Heilige, gezegend zij Hij, koning David bij hen voegde, en zij werden een volledige rathikha, zoals geschreven staat (Psalm 118:22): ‘de steen die de bouwers verwierpen’, enzovoort; koning David werd bij hen gevoegd om een volledige rathikha te zijn. Als dat zo is, zou David (andere lezing: om zich te verbinden) begraven moeten worden onder de vaderen, zodat Kiryat Arba bij hem zou zijn. Waarom werd hij niet bij hen begraven?",
+          "notes": [
+            "‘rathikha’ is een vaste groep van ten minste vier, hier de heilige rathikha van de vaderen."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Maar koning David had een plaats die voor hem passend was voorbereid. En wie is dat? Sion, om zich daarmee samen te verbinden. En Adam, die midden onder de vaderen begraven is: zie, zij zijn bij hem begraven, omdat hij de eerste koning was. Zijn koningschap werd van hem weggenomen en aan koning David gegeven, en van de dagen van Adam bleef koning David bestaan, want over Adam was duizend jaar besloten, en daarvan werden zeventig jaar van hem weggenomen: de dagen van koning David; en hij gaf ze. En hoe zouden de vaderen opstaan totdat koning David komt? Maar hij kreeg zijn plaats toegewezen zoals het hem toekwam; daarom werd hij niet bij de vaderen begraven. Verder: de vaderen verblijven op de plaats van het mannelijke, en David op de plaats van het vrouwelijke; en de vrouwelijke vaderen werden met hen begraven. David werd begraven en verbonden op de plaats van het mannelijke, wat hem past. ‘En hij trok zijn voeten op het bed’: omdat hij op de plaats van de levenden zat. Toen hij uit de wereld wilde scheiden, trok hij zijn voeten naar het bed, en hij werd verzameld en ging uit de wereld heen, zoals geschreven staat: ‘en hij verscheidde en werd verzameld tot zijn volk’.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Hij begon en zei (Psalm 84:3): ‘Mijn ziel verlangt en smacht zelfs naar de voorhoven van JHWH.’ Dit woord hebben de metgezellen al uitgelegd. Maar kom en zie: er zijn lagere woningen en er zijn hogere woningen. De hogeren wonen daar niet (andere lezing: woningen). Wie zijn dat? Dat zijn de binnenhuizen; en de buitenhuizen worden de voorhoven van JHWH genoemd, omdat zij bestaan in liefde en verlangen naar de vrouwelijke. Kom en zie: wanneer de ziel opstijgt, wekt zij alles op naar de vrouwelijke, want zij is verenigd met volkomen verlangen en verbonden daarmee. Jakob is niet gestorven; daarom wordt van hem niet gezegd dat hij stierf, maar ‘en hij verscheidde en werd verzameld tot zijn volk’. Zie wat er staat: ‘en hij trok zijn voeten op het bed’, want de zon werd verzameld naar de maan. De zon sterft niet, maar wordt uit de wereld verzameld en gaat naar de maan. Kom en zie: op het moment dat Jakob verzameld werd, lichtte de maan op, en het verlangen van de hogere zon werd naar haar opgewekt, want wanneer de zon opstijgt, wekt zij een andere zon op; deze hechtten zich aan elkaar, en de maan lichtte op. Rabbi Sjimon zei: je spreekt goed. Maar dit is gezegd: de hogere wereld van het mannelijke verbindt zich met de lagere, die de wereld van het vrouwelijke is, en de lagere verbindt zich met de hogere, en alles is zo.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Het is gezegd dat er twee werelden zijn, zoals geschreven staat (1 Kronieken 16:36): ‘van eeuwigheid tot eeuwigheid’. Hoewel het twee vrouwelijke krachten zijn, wordt de ene ingericht in het mannelijke en de andere in het vrouwelijke: de ene is Sjeba en de andere is Bat-Sjeba; de ene is moeder en de andere is moeder. De ene wordt de moeder van de zonen genoemd, en de andere wordt de moeder van Salomo genoemd, zoals geschreven staat (Hooglied 3:11): ‘Gaat uit en aanschouwt, dochters van Sion, koning Salomo’, enzovoort. ‘In koning Salomo’: in de koning van wie alle vrede is; deze is de moeder van Salomo, zoals geschreven staat (1 Koningen 1:11): ‘Bat-Sjeba, de moeder van Salomo’. Er staat ook (1 Koningen 5:10): ‘en de wijsheid van Salomo werd groot’: de wijsheid van Salomo, dat is de moeder van Salomo.",
+          "notes": [
+            "‘Sjeba’ betekent zeven; de tekst speelt op dat getal."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Er staat (Spreuken 31:1): ‘De woorden van Lemuel, de koning; de last die zijn moeder hem leerde.’ Dit vers: wat zijn geheim is, is niet bekend. Maar ‘de woorden van Lemuel, de koning’: woorden die gezegd zijn omwille van El…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "249a",
+      "title": "I 249a",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…dat hij koning is. En wie is dat? ‘El die elke dag toornig is’ (Psalm 7:12), en El Sjaddai, zoals gezegd, Lemuel, zoals er staat (Job 40:5): ‘lemo fi’, en ‘Lemuel, de koning’, die Bat-Sjeba is: ‘de last die zijn moeder hem leerde’, toen hij zich in Gibeon in de droom van de nacht aan hem openbaarde.",
+          "notes": [],
+          "uncertainties": [
+            "‘lemo fi’ (naar zijn mond) is letterlijk de bronwoordvorm; het citaat wordt door de bron aan Job 40:5 toegeschreven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie: Jakob werd verzameld naar de maan, en bracht daarmee vrucht voort in de wereld. Er is geen generatie in de wereld waarin niet het ‘ibba’ van Jakob aanwezig is, omdat hij een opwekking van boven opwekte, zoals geschreven staat (Genesis 49:33): ‘hij trok zijn voeten op het bed’, dat zeker het bed van Jakob is. Gelukkig is het deel van Jakob, want hij is volmaakt boven en beneden, zoals geschreven staat (Jeremia 30:10): ‘En gij, vrees niet, mijn knecht Jakob, spreekt JHWH’, enzovoort, ‘want Ik ben met u’. Er is niet gezegd ‘want gij zijt met mij’, maar ‘want Ik ben met u’; en dit is al gezegd.",
+          "notes": [],
+          "uncertainties": [
+            "‘ibba’ is hier onzeker; de bron gebruikt het woord zonder verdere uitleg."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Jitschak begon en zei: ‘En zij kwamen tot de dorsvloer van Atad’, enzovoort; en er staat: ‘En de Kanaänitische bewoner van het land zag de rouw op de dorsvloer van Atad’, enzovoort. Deze verzen moet men bestuderen: wat kan het ons schelen dat zij tot de dorsvloer van Atad kwamen? En waarom werd deze rouw aan Egypte toegeschreven, terwijl het ‘rouw van Israël’ had moeten zijn? Waarom ‘aan Egypte’? Maar zo zeiden zij: op de tijd dat Jakob in Egypte was, werd het land om zijn wil gezegend, en de Nijl stroomde en bevloeide het land; bovendien hield de hongersnood op om Jakobs wil. Daarom bedreven de Egyptenaren rouw, en werd het op hen toegepast.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Hij begon en zei (Psalm 106:2): ‘Wie kan de grote daden van JHWH uitspreken, al zijn lof doen horen?’ Dit vers is uitgelegd. Maar wat betekent ‘jimlal’, zal uitspreken? Het had ‘jedabber’ moeten zijn, want beide betekenen spreken. En als je zegt dat dat de gewone manier van het vers is, want verzen zijn zo: nee, want alles komt om één woord te tonen. Ook hier komt het om een woord te tonen: ‘Wie zal de grote daden van JHWH uitspreken’ (andere lezing: de grote daden van JHWH), zoals geschreven staat (Deuteronomium 23:26): ‘en je plukt aren’, met het woord ‘melilot’, aren, van dezelfde wortel als ‘jimlal’. ‘De grote daden van JHWH’, omdat zij talrijk zijn, want alle strengheid van oordeel komt van daar. Daarom: wie kan één decreet van die grote daden die de Heilige, gezegend zij Hij, heeft verricht, opheffen en voorbijgaan?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Verder: ‘Wie zal uitspreken en spreken’: alles is één, ‘spreken’, want er zijn vele grote daden die geen telling hebben: zo vele heren van oordelen, zo vele heren van schilden, zo vele bewakers van de wetten; en met spreken kan men ze niet noemen. Waarmee kennen zij die allemaal? Met vertelling, die een geheim van wijsheid bevat, want met spreken en zeggen kan men hen niet leren kennen; met vertelling kennen zij hen, zoals geschreven staat (Psalm 145:4): ‘het ene geslacht prijst het andere je werken, en je machten zullen zij verkondigen’. Met dit geheim kennen zij het. Maar je grote daad, die de lagere grote daad is, zullen zij spreken, zoals geschreven staat (Psalm 145:11): ‘en je machten zullen zij spreken’. ‘Hij laat zijn lof horen’: want er zijn vele oordelen (andere lezing: treden) die bekend zijn en zich in de lof verenigen, en zo veel legers en machten die zich daarin verenigen, zoals geschreven staat (Job 25:3): ‘Is er een getal voor zijn scharen?’ Daarom: wie kan al zijn lof horen?",
+          "notes": [],
+          "uncertainties": [
+            "‘gardinei namosin’ (bewakers van de wetten) is in de bron niet zeker te lezen; de vertaling volgt de context."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie: de Egyptenaren waren allen wijs. Uit de zijde van de strengheid komen vele legers en vele machten voort, en vele treden op treden, tot zij de lagere treden bereiken. De Egyptenaren waren tovenaars en wijzen daarin, en kenden de verborgenheden van de wereld. Zij zagen dit: dat in de tijd dat Jakob in de wereld leefde, er geen volk was dat over zijn zonen heerste, en zij wisten dat zij in de toekomst veel tijd onder de Israëlieten dienstbaar zouden zijn. Toen Jakob stierf, verheugden zij zich, en zij bekeken wat het einde zou zijn, tot zij bij de dorsvloer van Atad kwamen, dat is het decreet van het oordeel dat heerst. ‘Atad’ heeft samen de getalwaarde veertien, die de waarde van ‘jad’, hand, is, zoals gezegd wordt (Exodus 14:31): ‘en Israël zag de grote hand’, enzovoort. Toen zij bij die plaats kwamen, zagen zij de krachten die uit deze atad voortkwamen. Waarom heet het atad? Zoals uit een braamstruik takken uitgaan naar deze kant en naar die kant, zo gaan ook uit de hand vingers naar deze kant en naar die kant, en elke vinger stijgt op met vele krachten, vele oordelen en vele wetten. Toen ‘hielden zij daar een klaagzang, een grote en zeer zware’ (Genesis 50:10), ‘daarom noemde men die plaats Abel-Mizrajim’. Zeker, dit zware rouw is voor de Egyptenaren, en niet voor een ander.",
+          "notes": [
+            "‘atad’ heeft de getalwaarde veertien, gelijk aan ‘jad’ (hand)."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Sjimon legde de passage uit terwijl zij in de grot zaten. Hij zei: ik zie dat vandaag een huis in de stad zal instorten, en dat twee Romeinse huishoudens van aanklagers zullen worden weggenomen. Als ik in de stad zou zijn, zou het huis niet instorten. Zij keerden terug naar binnen in de grot en gingen zitten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Sjimon begon en zei (Jesaja 10:30): ‘Juich met je stem, dochter van Gallim’, enzovoort …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "249b",
+      "title": "I 249b",
+      "volume": 1,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "‘Juich met je stem’: dit vers is gezegd over de Knesset Jisraël, omdat zij de Heilige, gezegend zij Hij, met een lofstem prijst; daarom ‘juich met je stem’. Hieruit leren wij: wie de Heilige, gezegend zij Hij, met de stem wil prijzen, heeft een liefelijke stem nodig, die aangenaam is voor de anderen die hem horen; en zo niet, dan zal hij niet opstaan om de stem te verheffen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie de Levieten die van deze zijde komen, zoals geschreven staat (Numeri 8:25): ‘en vanaf vijftig jaar keert hij terug van de dienst van het leger’, enzovoort. Waarom? Omdat hun stem laag is (andere lezing: hun trede, en als) en niet aangenaam is voor de oren, zoals die van zijn broeders. Dan verplaatst men hem van die dienst van het leger (andere lezing: van de legers) daarboven, die staan om te zingen bij deze dienst, en om de heilige Naam te eren zoals het betaamt. Legers daarboven, legers en machten bij de lagere, om de heilige Naam te prijzen en hen te bezingen. Daarom keert hij terug van de dienst van het leger, en omdat de Knesset Jisraël de Heilige, gezegend zij Hij, prijst, zei het vers: ‘juich met je stem’.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "‘Dochter van Gallim’: dochter van de vaderen. Verder: de komende wereld wordt ‘Gallim’ genoemd, omdat alles daarin bestaat en daarin heuvels van heuvels zijn samengevoegd, en daaruit komt alles voort. Verder: ‘dochter van Gallim’, zoals geschreven staat (Hooglied 4:12): ‘een gesloten bron’, en al die bronnen en fonteinen komen allemaal voort uit de komende wereld; de Knesset Jisraël is een dochter van Gallim.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: dit vers is moeilijk. Eerst staat er ‘juich met je stem’, om te zingen en stemmen te verheffen; daarna staat er ‘luister’. Waarom ‘juich met je stem’ als er ‘luister’ staat? Maar ‘juich’ is om te prijzen en te zingen. Kom en zie: als Israël begint te prijzen en te zingen voor de Heilige, gezegend zij Hij, dan staat er ‘luister’. Waarom? Omdat Israël hem prijst en bezingt, daarom staat er ‘juich met je stem’. En er staat ‘luister, Laisja’: omdat zij van de zijde van de strengheid komt, zoals gezegd wordt (Spreuken 30:30): ‘de lisj, de sterkste onder de dieren’; en deze Laisja is strengheid om krachten en machten te breken. ‘Arme Anatot’: omdat zij als een spiegel is zonder licht, (andere lezing: op haar) zeker arm; zij heeft zelf geen licht voor de maan, maar alleen wat de zon haar geeft. Anatot is een dorp, en daar wonen arme priesters die bij de deuren (andere lezing: van de Levieten) terugkeren, en niemand let op hen. Want alle mannen van dat dorp waren in de ogen van het volk gering, en hun huizen waren armer dan die van alle volk, behalve wat men hun gaf, als de armen (andere lezing: de geringen) van het volk, de geringen van het volk. Daarom heeft de maan geen licht uit zichzelf, maar op het moment dat de zon zich met haar verbindt, licht zij op.",
+          "notes": [
+            "‘lisj’ betekent leeuw (Spreuken 30:30); de tekst speelt op de naam Laisja en op dat woord."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie: er staat (1 Koningen 2:26): ‘En tot Abjatar de priester zei de koning: ga naar Anatot, naar je akker, want je bent een man des doods.’ Was hij ‘man des doods’ genoemd omdat hij met Adonia had samengespannen? Nee: omdat het een arme plaats was, waaraan de maan verbonden was, die de arme Anatot is. En als je zegt (datzelfde vers): ‘Heb ik niet geleden in alles waarin mijn vader leed?’, daarom werd hij niet gedood. Maar Abjatar, omdat het een arme plaats was, had David in zijn gunst, voordat David tot koning opsteeg, toen Saul hem achtervolgde en zijn wegen die van een arme waren; (andere lezing: daarna) Abjatar op dezelfde manier. En toen Salomo regeerde, toen de maan in volmaaktheid stond, en er vreugde was, en rijkdom voor alles, werd Abjatar er niet mee bedacht. Zeker, het veld van Anatot was het geheim van dit woord; en Jeremia, die het bezit verwierf, was er om het hoge geheim te erven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie: wanneer de maan regeert, wordt zij ‘veld van appelen’ genoemd, en wanneer zij in haar armoede is, het veld van Anatot. Daarom maakt het lagere lof haar rijk en volmaakt, zoals David al zijn dagen zich inspande haar volmaakt te maken, en zingend te bezingen en te prijzen beneden. En toen David uit de wereld verscheidde, liet hij haar volmaakt achter, en Salomo nam haar op in rijkdom in volmaaktheid. De maan kwam uit haar armoede en trad binnen in rijkdom, en door deze rijkdom heerste hij over alle koningen van de aarde. Daarom staat (2 Kronieken 9:20): ‘geen zilver werd in de dagen van Salomo voor iets geteld’; het was allemaal goud, dat vermeerderd werd. En in die tijd staat geschreven (Job 28:6): ‘en stofgoud is van hem’, want het stof van boven werd door de zon beschouwd, en door de blik van de zon en haar kracht maakt het stof goud en vermeerdert het. Kom en zie: de bergen van het licht van de kracht van de zon zijn daar, het stof…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-3.json",
+            "pageId": 261504,
+            "revision": 2950275,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    }
+  ]
+}

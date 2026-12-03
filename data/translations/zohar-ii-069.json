@@ -1,0 +1,976 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 2,
+  "chapters": [
+    {
+      "id": "152a",
+      "title": "II 152a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…hangt in de lucht. Toen de Heilige, gezegend zij Hij, bepaalde dat het woord “dai” (genoeg) met een jod eindigt, bleef de letter tet alleen over, hangend in de lucht boven die plaats. De tet is de letter die het leven doet stralen. Daarom: wie in zijn droom een tet ziet, voor hem is dat een goed teken, en het leven wordt voor hem bereid. En omdat de tet boven die plaats hing, had de dood daar geen heerschappij.",
+          "notes": [],
+          "uncertainties": [
+            "De zin over het woord “dai” is elliptisch; ik lees hem als: het woord “dai” eindigt op een jod."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Toen de Heilige, gezegend zij Hij, de wereld wilde doen bestaan, wierp Hij één steen in het water en graveerde daarin het geheim van tweeënzeventig (andere lezing: tweeëntwintig) letters. Vandaar begon die steen te gaan, en hij vond geen plaats om op te blijven staan, behalve het heilige land (andere lezing: de Tempel). Het water volgde hem, tot die steen onder het altaar kwam; daar bleef hij steken, en de hele wereld bleef bestaan. En als je zegt: als in die plaats het leven woont, waarom is dan de Tempel daar niet gebouwd, om leven te geven aan wie er wonen? Maar hier, op deze plaats, bleef de steen bestaan vanwege de letter die daarop rust; in de Tempel rusten alle letters, en daarmee werd Hij alleen geschapen, net als de hele wereld.",
+          "notes": [],
+          "uncertainties": [
+            "Het slot is onzeker: het voornaamwoord “Hij” kan op de Heilige of op de wereld slaan."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En het heilige land (andere lezing: de Tempel) geeft leven en verzoening aan zijn bewoners in de komende wereld. Die plaats is anders: zij geeft leven aan die plaats in deze wereld, en niet in de komende wereld. De Tempel is daarentegen het omgekeerde daarvan, omdat Israël een deel heeft in de komende wereld en niet in deze wereld. Daarom staat de Tempel om zonden te verzoenen en om Israël te verdienen voor de komende wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: de tet is het licht dat overal leven geeft. Daarom opende de schrift met “dat het goed was”, zoals geschreven staat: “Elohim zag het licht, dat het goed was” (Genesis 1:4). Van deze letter (andere lezing: van deze plaats) vlucht de verderfelijke engel. Zeg niet “vlucht”: hij krijgt alleen geen toestemming om daar binnen te gaan. De tet verschilt van de kof: de kof past zich nergens goed in (andere lezing: de letter chet past zich niet goed in). Het kenmerk is: “Een man van de tong zal niet vast gevestigd zijn op aarde” (Psalm 140:12). De tet vestigt zich overal, en zij is zo gevormd dat zij zich naar behoren vestigt. Daarom: in iedere plaats waar de tet is, is er geen ruimte voor de kof om zich daar te vestigen, en heerst de Andere Kant helemaal niet over deze plaats. Zij geeft het leven van deze wereld aan wie onder deze letter woont, en die gaat niet naar buiten. Wanneer hij naar buiten gaat, krijgt de Andere Kant de macht over hem. Zoals deze letter over die plaats heerst, zo heerst de andere letter in de plaats van de hel. En wie is dat? De letter kof.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "In het boek van Rav Hamnoena de Oude staat: hier zijn twee letters, chet en tet. Daarom werden zij niet gegraveerd op de onyxstenen, de stenen van volmaaktheid, en de stammen van Israël werden deze twee letters onthouden, zodat er in hun midden geen afdruk van “chet-tet” zou zijn. In de plaats van de Tempel hangen alle letters van het alfabet, gegraveerd met de geheimen van de heilige Namen, vastgebonden met borduursel. En alle werelden hierboven en beneden worden verwarmd (andere lezing: uitgehouwen) door het geheim van de letters, en de geheimen van de Heilige (andere lezing: van de heilige Naam) hoog worden erop gegraveerd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "In de Tabernakel werden letters gegraveerd en getekend zoals het hoort, want Bětzalel kende de wijsheid om de letters samen te voegen waarmee hemel en aarde geschapen zijn. Door zijn wijsheid (andere lezing: door deze wijsheid) werd de Tabernakel door zijn hand gebouwd, en hij werd uit het hele volk Israël uitverkoren. Zoals hij boven was uitverkoren, zo wilde de Heilige, gezegend zij Hij, dat hij beneden zou worden uitverkoren. Boven staat geschreven: “Zie, Ik heb Bětzalel bij name geroepen” (Exodus 31:2); beneden: “Zij zien dat JHWH Bětzalel bij name heeft geroepen” (Exodus 35:30). Zijn naam wordt bij een hoog geheim zo genoemd: Bětzalel, in de schaduw van El. En wie is dat? Dit is de rechtvaardige die in de schaduw van El zit, degene die de Hoge El wordt genoemd, en hij zit zoals die El. Die El draagt de zes richtingen, en die rechtvaardige draagt ze ook. Die El verlicht boven, deze rechtvaardige verlicht beneden. Die El is het geheel van alle zes richtingen, en die rechtvaardige is het geheel van alle zes richtingen. Ben Uri: de zoon van het eerste licht dat de Heilige, gezegend zij Hij, schiep bij het werk van Genesis. Ben Chur, een andere uitleg: de zoon van wit uit alle kleuren; deze werd aangesteld over de stam van Juda, alles zoals het hoort. Alle kleuren zijn goed voor de droom, behalve de tekhelet, zoals gezegd, omdat zij de troon is voor het oordeel over de zielen. Deze trede is één wit, maar op het moment dat zij staat in de oordelen van de zielen, dan is zij de kleur tekhelet, en dat hebben wij verklaard. En dit…",
+          "notes": [],
+          "uncertainties": [
+            "De naam “Ben Chur” en de uitleg daarvan (“van alles de vrijheid”) zijn onzeker; ik heb de Hebreeuwse woorden zo dicht mogelijk gevolgd."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "152b",
+      "title": "II 152b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…hebben wij verklaard. Op het moment dat een mens deze kleur ziet, herinnert hij zich de geboden van zijn Meester te doen, net als bij de koperen slang: toen de Israëlieten die zagen, vreesden zij voor de Heilige, gezegend zij Hij, en bewaarden zij zichzelf voor alle zonden. Op het moment dat die vrees voor de Heilige, gezegend zij Hij, boven hen opsteeg, werden zij meteen genezen. Wat deed hen vrezen voor de Heilige, gezegend zij Hij? Die koperen slang, dat teken waarnaar zij keken. Zo ook de tekhelet: “En gij zult het zien en gedenken alle geboden van JHWH” (Numeri 15:39). Dat komt door de vrees voor Hem. Daarom staat de tekhelet in de Tabernakel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Jitschak zei: Wat de Meester zei, dat de tekhelet de troon van het oordeel is, en wanneer zij in deze kleur staat, is zij de troon voor het oordeel over de zielen. Wanneer is zij in barmhartigheid? Hij zei tegen hem: op het moment dat de cherubim hun gezichten naar elkaar keren en de gezichten elkaar aanschouwen. Zodra de cherubim elkaar aanschouwen, worden alle kleuren geordend, en verandert de kleur tekhelet in een andere kleur. De groene kleur verandert in de kleur goud (andere lezing: wit). Daarom keert, door de omkering van de kleuren, het oordeel om in barmhartigheid, en weer barmhartigheid in oordeel, en alles is een omkering van kleuren. Zoals Israël hun inrichting voor de Heilige, gezegend zij Hij, ordent, zo staat alles en zo wordt het geordend. Daarom staat geschreven: “Israël, door wie Ik Mij verheerlijk” (Jesaja 49:3): in die kleuren die in elkaar verweven zijn, de schoonheid van alles (hier ontbreekt tekst in de bron) :",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En gij zult een tafel maken van acaciahout, enzovoort. Rabbi Jitschak opende: “En gij zult eten en verzadigd worden, en gij zult JHWH, uw Elohim, zegenen, enzovoort” (Deuteronomium 8:10). Hoe gelukkig zijn de Israëlieten, dat de Heilige, gezegend zij Hij, hen heeft uitgekozen en hen uit alle volken tot Zich heeft gebracht. Om Israëls wil geeft de Heilige, gezegend zij Hij, voedsel en verzadiging aan de hele wereld. En als Israël er niet was, zou de Heilige, gezegend zij Hij, de wereld geen voedsel geven. En nu Israël in ballingschap is, des te meer ontvangen zij voedsel in de verhouding één op twee.",
+          "notes": [],
+          "uncertainties": [
+            "De uitdrukking “één op twee” is onzeker; ik lees die als de helft van vroeger."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "In de tijd dat Israël in het heilige land was, daalde voedsel neer van een hoge plaats, en zij gaven een deel van de tmietsoet aan de volken die afgoderij dienden; alle volken werden alleen gevoed met de tmietsoet. En nu Israël in ballingschap is, is het op een andere manier omgekeerd.",
+          "notes": [
+            "De tmietsoet is het fijnste, de kern van het voedsel."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Een gelijkenis: Een koning bereidde een maaltijd voor de leden van zijn huishouden. Zolang zij de wil van de koning doen, eten zij de maaltijd met de koning, en geven zij aan de honden een deel: botten om op te knagen. Wanneer de huisgenoten de wil van de koning niet doen, geeft de koning de hele maaltijd aan de honden, en neemt hij de botten bij hen weg.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Zo ook: zolang Israël de wil van hun Meester doet, eten zij aan de tafel van de koning, en de hele maaltijd wordt voor hen bereid. Van hun vreugde geven zij de botten, dat is de tmietsoet, aan de dienaars van de afgoderij. Zolang Israël de wil van hun Meester niet doet, gaan zij de ballingschap in, en de maaltijd is voor de honden, en de tmietsoet wordt van hen weggenomen. “Zo zullen de kinderen van Israël hun brood onrein eten onder de volken” (Ezechiël 4:13), want zij eten de tmietsoet van hun afgoden. Wee het kind van de koning dat zit en wacht op de tafel van de dienaar; wat van de tafel overblijft, eet hij.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Koning David zei: “Gij richt voor mij een tafel tegenover mijn vijanden; gij hebt mijn hoofd met olie gezalfd, mijn beker vloeit over” (Psalm 23:5). “Gij richt voor mij een tafel”: dit is de maaltijd van de koning. “Tegenover mijn vijanden”: dat zijn de honden die voor de tafel zitten en wachten op hun deel van de botten; hijzelf zit bij de koning, in het comfort van de maaltijd aan de tafel. “Gij hebt mijn hoofd met olie gezalfd”: dit is het begin van de maaltijd. Al het vet, de vettigheid en de bereiding van de maaltijd worden eerst gegeven aan de geliefde van de koning; wat overblijft, wordt daarna aan de honden gegeven en aan wie de tafel dienen. “Mijn beker vloeit over”: de beker is altijd voor de geliefde van de koning gevuld, zodat hij niet hoeft te vragen. En om dit geheim waren de Israëlieten altijd bij de andere volken.",
+          "notes": [],
+          "uncertainties": [
+            "De slotzin is onzeker; “bij de andere volken” kan ook “onder de andere volken” betekenen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Chijja ging naar Rabbi Sjimon in Tiberias, en met hem waren Rabbi Jakob, zoon van Idi, en Rabbi Jisa de Jongere. Terwijl zij liepen, zei Rabbi Jisa tegen Rabbi Chijja: “Zeg, wat geschreven staat: ‘Aan de zonen van Barzillai de Gileadiet zult gij goedheid bewijzen, en zij zullen eten aan uw tafel, enzovoort’ (1 Koningen 2:7). Als het zo is, dan is alle goedheid en waarheid dat zij aan zijn tafel eten en niet meer, aangezien hier staat: ‘en zij zullen eten aan uw tafel’?! En verder: is het niet de eer van de koning dat een ander mens eet…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנב ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "153a",
+      "title": "II 153a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…aan de tafel van de koning! En dit zou alleen nodig zijn voor de koning zelf, terwijl al zijn grote mannen rondom hem staan, lager dan hij?!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Chijja zei: “Ik heb hier niets van gehoord, en ik zal het niet zeggen.” Hij zei tegen Rabbi Jakob, zoon van Idi: “En jij, heb jij hier iets van gehoord?” Die zei: “Jullie die elke dag zuigen aan de honing van de hoge zalfolie, hebben niets gehoord; hoeveel te meer ik!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Hij zei tegen Rabbi Jisa: “En jij, heb jij hier iets van gehoord?” Die zei: “Hoewel ik de jongste ben, en pas enkele dagen geleden bij jullie gekomen ben en vroeger niets verdiend heb, heb ik het gehoord.”",
+          "notes": [],
+          "uncertainties": [
+            "Het woord “rabia” kan hier ook “leraar” betekenen; ik lees het als “de jongste”."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Hij opende en zei: “Hij geeft brood aan alle vlees, want Zijn goedertierenheid is eeuwig” (Psalm 136:29). Wat zag David dat hij de grote lofzang met dit vers afsloot? Maar er zijn drie heersers boven, door wie de Heilige, gezegend zij Hij, bekend wordt, en zij zijn Zijn kostbare geheim. Dit zijn: de hersenen, het hart en de lever.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En zij zijn omgekeerd ten opzichte van deze wereld. Naar boven: de hersenen nemen eerst, dan geven zij aan het hart; het hart neemt en geeft aan de lever; daarna geeft de lever een deel aan alle bronnen en kanalen beneden, ieder naar wat het past. Naar beneden: de lever neemt eerst, daarna brengt hij alles naar het hart, en het hart neemt het goede deel van de spijs. Zodra het neemt en sterk wordt door de kracht en de wil die het neemt, geeft het en wekt het de hersenen op. Daarna keert de lever terug en verdeelt het voedsel over alle bronnen van het lichaam.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "(Op de dag dat een mens door vasten wakker wordt, wekt hij boven op precies dezelfde wijze; op de dag van verzadiging is het niet zo.) Op de vastendag nadert de mens eten en drinken tot de hoge lever. En wat nadert hij? Zijn vet, zijn bloed en zijn wil. Die lever neemt alles met wil; zodra alles bij hem is, neemt hij het en brengt alles naar het hart, dat over hem heerst. Zodra het hart neemt en sterk wordt door de wil, brengt het alles naar de hersenen, die de hoogste heerser over het hele lichaam is. Daarna keert de lever terug en verdeelt de delen over alle bronnen en kanalen beneden. In een andere tijd nemen de hersenen (andere uitleg: alles) eerst, en geven zij daarna aan het hart, en het hart aan de lever, en de lever aan alle bronnen en kanalen beneden. Wanneer hij dan het voedsel van deze wereld wil verdelen, geeft hij eerst aan het hart, dat de koning op aarde is; en de tafel van de koning wordt eerder gewekt dan die van alle andere mensen. Gelukkig is hij die gerekend wordt tot de tafel van de koning, want hij is bekend geworden om het goede dat van boven komt (en daarom). Dat is de goedheid en waarheid die David deed voor de zonen van Barzillai, zoals geschreven staat: “En zij zullen aan uw tafel eten.” En als je zegt dat aan de tafel van de koning iemand anders dan hijzelf eet: nee, de koning eet eerst, en daarna het hele volk. Zij die met de koning eten op het moment dat hij eet, zijn degenen die hem het dierbaarst zijn van allen, en zij worden van de tafel van de koning gerekend. En als je zegt: is het niet geschreven: “Aan de tafel van de koning eet hij altijd” (2 Samuël 9:13)? Dat komt omdat zijn hele voedsel geen andere berekening kent dan de tafel van de koning, want daarvandaan komt zijn voedsel en zijn spijs. Dit is: “Aan de tafel van de koning eet hij altijd.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Chijja kwam en kuste hem op zijn hoofd. Hij zei: “Gij zijt een leraar, en de hoge wijsheid rust in uw hart.” Terwijl zij dat zeiden, zagen zij Rabbi Chizkia aankomen. Rabbi Chijja zei: “Zeker, in dit gezelschap zal de Heilige, gezegend zij Hij, zich bij ons voegen, want hier zullen nieuwe woorden van de Tora worden vernieuwd.” Zij gingen zitten om te eten en zeiden: “Ieder van ons zal in deze maaltijd een woord van de Tora spreken.” Rabbi Jisa zei: “Het is een gelegenheidsmaaltijd, maar toch wordt het een maaltijd genoemd. En niet alleen dat: deze wordt de maaltijd genoemd waarvan de Heilige, gezegend zij Hij, genot heeft, en daarom staat geschreven: ‘Dit is de tafel die voor JHWH staat’ (Ezechiël 41:22), want woorden van de Tora zullen rondom deze plaats gaan.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Chijja opende en zei: “Gij zult eten en verzadigd worden, en gij zult JHWH, uw Elohim, zegenen, enzovoort” (Deuteronomium 8:10). Zou een mens de Heilige, gezegend zij Hij, dan niet zegenen voordat hij gegeten heeft tot verzadiging en zijn buik vol is?! (een andere uitleg: in sommige lezingen ontbreekt ‘als het zo is’)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "153b",
+      "title": "II 153b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Hoe verklaren wij “En gij zult eten en verzadigd worden” en daarna “en zegenen”? Ook als een mens alleen een olijf eet, maar zijn wil erop gericht is, en hij die spijs tot oorzaak van zijn verzadiging maakt, dan heet dat verzadiging, zoals geschreven staat: “U opent Uw hand en verzadigt alle levende wezens naar welbehagen” (Psalm 145:16). Er staat niet “alle levende wezens tot eten”, maar “naar welbehagen”. De wil die op die spijs gericht is, heet verzadiging. En ook als er voor de mens niets anders is dan dat ene beetje, zo groot als een olijf en niet meer, rust de wil van verzadiging erop. Daarom staat “verzadigt alle levende wezens naar welbehagen”: welbehagen staat er, niet eten. Daarom is het zeker “en zegenen”, en is de mens verplicht de Heilige, gezegend zij Hij, te zegenen, om vreugde naar boven te brengen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Chizkia opende na dit vers en zei: “En gij zult eten en verzadigd worden.” Hieruit volgt dat het voor een dronkaard toegestaan is de zegen over het voedsel uit te spreken, wat niet geldt voor het gebed. Het gebed is niet zo, want een goed gebed bestaat zonder eten. Waarom? Omdat het gebed opstijgt naar een hoogste plaats waar geen eten is en geen drinken. Daarom hebben wij geleerd: “In de komende wereld is er geen eten en geen drinken, enzovoort”, maar de lagere graden hebben het wel. Bij de zegen over het voedsel vindt men een andere, goede gestalte, die bij de verzadiging te vinden is, want de zegen over het voedsel is op een plaats waar eten en drinken zijn, en daaruit komen voedsel en verzadiging naar beneden. Daarom moet men de verzadiging en vreugde vóór Hem tonen. (En daarom is dit de plaats waar eten en drinken zijn, en daaruit komt voedsel naar beneden, en moet men verzadiging en vreugde vóór Hem tonen.) Op de plaats waar het gebed niet zo is, want dat stijgt veel hoger op; daarom bidt een dronkaard geen gebed. Bij de zegen over het voedsel mag een dronkaard de zegen over het voedsel uitspreken, blijkens dit vers: “En gij zult eten en verzadigd worden, en zegenen.” “En gij zult eten”: dit is eten; “en verzadigd worden”: dit is drinken, want verzadiging is in de wijn te vinden: wijn is werkelijk verzadiging, en dat is de dronkaard. Zo staat geschreven: “en zegenen.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Het woord ‘et’ is precies: het betekent dat de zegen over het voedsel vreugde en verzadiging nodig heeft, over het goede land. Wat is het goede? De verzadiging, zoals gezegd: “Dan hadden wij brood tot verzadiging, en het ging ons goed” (Jeremia 44:17). Daarom is vreugde en verzadiging nodig.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Jisa opende en zei: “En gij zult een tafel maken van acaciahout, enzovoort.” Deze tafel staat binnen in de tabernakel, en de hoge zegen rust erop; daaruit komt voedsel voor de hele wereld. Deze tafel mag niet één ogenblik leeg zijn: er moet altijd voedsel op staan, want de zegen wordt niet gevonden op een lege plaats. Daarom moet er altijd brood op liggen, zodat de hoogste zegen er altijd op te vinden is. Uit die tafel komen zegeningen en voedsel voor alle andere tafels in de wereld, die er door gezegend worden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "De tafel van ieder mens moet zo voor hem staan op het moment dat hij de Heilige, gezegend zij Hij, zegent, zodat de zegen van boven erop rust. Zij mag niet leeg lijken, want de zegeningen van boven rusten niet op een lege plaats, zoals geschreven staat: “Vertel mij, wat heb je in het huis?” (2 Koningen 4:2), wat de metgezellen hebben uitgelegd. Een tafel waarover geen woorden van de Tora gesproken zijn (andere lezing: is niet, en men zegent over dat voedsel de Heilige, gezegend zij Hij, niet), over die staat geschreven: “Want alle tafels zijn vol braaksel, vuil, zonder plaats” (Jesaja 28:5). Over die tafel is het verboden de zegen uit te spreken. Waarom? Omdat er tafel en tafel is.",
+          "notes": [],
+          "uncertainties": [
+            "De bron verwijst naar Jesaja 28:5; in de Hebreeuwse tekst staat dit vers in 28:8."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Er is een tafel die voor de Heilige, gezegend zij Hij, daarboven wordt gedekt; daarop worden voortdurend woorden van de Tora gerangschikt, en letters van de woorden van de Tora worden erin opgenomen (andere lezing: is niet; dit is de zegen over het voedsel, waarin verzen en woorden van de Tora zijn). De letters van de woorden van de Tora zijn daarin opgenomen; hij verzamelt ze tot zich en omvat ze allemaal in zich. Daarmee wordt hij volmaakt, en hij verheugt zich en heeft vreugde. Van deze tafel staat geschreven: “Dit is de tafel die voor JHWH staat” (Ezechiël 41:22): “voor JHWH”, en niet “vanvóór JHWH”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Er is een andere tafel, die geen deel heeft in de Tora en geen aandeel in de heiligheid van de Tora. Die tafel heet “braaksel, vuil”, en dit is “zonder…”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנג ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "154a",
+      "title": "II 154a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…plaats’. Die heeft helemaal geen deel in de zijde van de heiligheid. Daarom: de tafel waarover geen woorden van de Tora gesproken zijn, is de tafel van braaksel, de tafel van de Andere Kant. In die tafel is geen deel in het geheim van de hoge Elohim.",
+          "notes": [],
+          "uncertainties": [
+            "De bron schrijft hier ta‘wa achara; dat kan ook “de andere begeerte” of “de andere dwaling” betekenen. Ik heb het gelezen als de Andere Kant."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Over de tafel waarover woorden van de Tora gesproken zijn, neemt de Heilige, gezegend zij Hij, die tafel en plaatst haar op haar eigen deel. En niet alleen dat: de grote aangestelde Soeriël neemt al die woorden en legt het beeld van die tafel voor de Heilige, gezegend zij Hij. Alle woorden van de Tora die erover zijn uitgesproken, stijgen op naar die tafel, en zij wordt versierd (andere lezing: gereed gezet) voor de heilige Koning. Dit blijkt uit wat geschreven staat: “Dit is de tafel die voor JHWH staat”: zij wordt versierd (andere lezing: gereed gezet) voor de Heilige, gezegend zij Hij. De tafel van de mens staat om hem te reinigen van al zijn zonden. Gelukkig is hij voor wie deze twee op zijn tafel staan: woorden van de Tora en een deel voor de armen van die tafel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Wanneer die tafel van voor de mens wordt opgeruimd, verschijnen er twee heilige engelen, één aan de rechterkant en één aan de linkerkant. De ene zegt: “Dit is de tafel van de heilige Koning van die-en-die, die voor Hem wordt gedekt. Moge deze tafel altijd gedekt zijn met hoge zegeningen, en moge de hoge olie en de grote overvloed, de Heilige, gezegend zij Hij, erop rusten.” En de andere zegt: “Dit is de tafel van de heilige Koning van die-en-die, die voor Hem wordt gedekt. Dit is de tafel die door de hogen en de lagen gezegend wordt. Moge deze tafel voor de Oude der Dagen gedekt zijn, in deze wereld en in de komende wereld.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Abba: toen de tafel voor hem werd opgeruimd, bedekte hij haar en zei: “Ruim deze tafel op met ingetogenheid, zodat zij niet met verlangen staat voor de gezanten van de koning.” De tafel van een mens verdient voor hem de komende wereld, verdient voor hem het voedsel van deze wereld, verdient voor hem erkend te worden ten goede voor de Oude der Dagen, en verdient voor hem kracht en overvloed te vermeerderen waar het nodig is. Gelukkig is het deel van die mens in deze wereld en in de komende wereld.",
+          "notes": [],
+          "uncertainties": [
+            "Het woord bechasufa kan ook “met schaamte” betekenen; ik heb het gelezen als “met verlangen”."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Jakob zei: Er staat geschreven: “En het gebeurde dat allen die hem van tevoren kenden, zagen dat hij met de profeten profeteerde” (1 Samuël 10:11). Is ook Saul onder de profeten? Was Saul dan vroeger de uitverkorene van JHWH? Er staat immers: “Hebben jullie gezien wie JHWH heeft uitverkoren?” (1 Samuël 10:24). Er staat niet “die uitverkiest”, maar “die uitverkoren heeft”, van vroeger. En toen hij kwam en tussen de profeten binnenging en onder hen profeteerde, waarom verbaasden zij zich? Maar toen de Heilige, gezegend zij Hij, hem uitverkoos, koos Hij hem alleen tot koning, niet tot profeet, want deze twee werden niet tegelijk aan één mens in de wereld gegeven, behalve aan Mozes, de trouwe hoge profeet, die tot profetie en koningschap tegelijk kwam; aan geen andere mens werden beide tegelijk gegeven. En als je zegt: Samuël verwierf beide, profetie en koningschap? Nee: tot profetie verwierf hij het, want er staat: “En heel Israël, van Dan tot Beër-Sjeba, wist dat Samuël een betrouwbare profeet was” (1 Samuël 3:20). Tot profeet, niet tot koning. Hij was profeet en rechter, want als hij koning was geweest, zouden de Israëlieten geen koning hebben gevraagd. Hij was alleen een betrouwbare profeet, en hij was de rechter van Israël, zoals geschreven staat: “En hij richtte Israël” (1 Samuël 7:16). Daarom verbaasden zij zich over Saul toen hij in de profetie was.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "En als je zegt: waarom rustte de profetie op hem, nu hij tot koning gekozen was? Maar de twee had hij niet tegelijk ontvangen. En omdat de Heilige, gezegend zij Hij, hem profetie gaf, en hij Hem daarvoor dankte voordat hij koning was, en omdat het koningschap moest rusten op de opwekking van de Heilige Geest, was de opwekking van de profetie eerder. Maar toen hij naar het koningschap opsteeg, was er geen profetie meer in hem; alleen de opwekking van de geest van verstand om waarheid te oordelen werd in hem gewekt, want zo paste het bij de koning. Terwijl hij tussen die profeten was, rustte de profetie op hem; nadat hij van hen gescheiden was, was er geen profetie meer in hem. En wie geeft mij de opwekking van de Heilige Geest om onder de betrouwbare profeten te zijn, de leerlingen van Rabbi Sjimon bar Jochai, door wie de hogen en de lagen beven? Wat te meer dat ik onder jullie zou zijn:",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Hij opende en zei: “En gij zult een tafel maken, enzovoort.” Deze tafel is van beneden, om het brood van het aangezicht erop te leggen. Wat is groter, het een of het ander, het brood of de tafel? Als je zegt dat alles één is…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "154b",
+      "title": "II 154b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…één is (andere lezing: als je zegt dat het brood groter is, want de tafel wordt ten behoeve van dat brood geordend), en bovendien staat de tafel beneden en het brood erop: nee. Maar de tafel is de hoofdzaak in haar eigen ordening, om de zegeningen van boven te ontvangen en voedsel voor de wereld te geven. Uit het geheim van die tafel komt het voedsel voor de wereld voort, zoals het van boven is gegeven. En het brood is de vrucht en het voedsel dat uit deze tafel voortkomt, om te laten zien dat uit deze tafel broden, vruchten en voedsel voor de wereld voortkomen. Als er geen wijnstok gevonden wordt, zijn de druiven, die de vruchten zijn die eruit voortkomen, niet te vinden; als er geen boom is, zal er geen vrucht in de wereld te vinden zijn. Daarom is de tafel de hoofdzaak, en het voedsel dat eruit voortkomt is het brood van het aangezicht. De priesters verzamelden de vruchten van de tafel van sabbat tot sabbat (andere lezing: van de ene sabbat tot de andere), om te laten zien dat het hoge voedsel uit die tafel voortkomt. Door het brood dat de priesters verzamelden, werd alle voeding en al het voedsel dat zij aten en dronken gezegend, zodat de boze lust er geen aanklacht tegen kon inbrengen, want de boze lust wordt alleen gevonden in eten en drinken, zoals geschreven staat: “Opdat ik niet verzadigd word en verloochen” (Spreuken 30:9). Uit eten en drinken groeit de boze lust in het binnenste van de mens. Dit brood, het voedsel dat uit de tafel voortkomt, zegent het voedsel van de priesters, zodat er geen aanklager gevonden wordt die hen kan beschuldigen, om het hart volkomen te dienen voor de Heilige, gezegend zij Hij. Dit is voor de priesters meer nodig dan voor de hele wereld. Daarom is de tafel de hoofdzaak, en het brood en het voedsel dat eruit voortkomt is dat brood. Deze tafel moet zo geordend worden dat zij in de noordzijde wordt opgesteld, zoals geschreven staat: “En de tafel zult gij aan de zijde van het noorden zetten.” Waarom? Omdat daar het begin van de vreugde is: de linkerkant neemt altijd eerst van de rechterkant, daarna wekt zij de Nukva op, en daarna brengt de rechterkant zich naar haar toe en hecht zich aan haar.",
+          "notes": [
+            "De Nukva is het vrouwelijke aspect in de mystieke leer."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Water is van de rechterkant, en dat is vreugde. Het geeft het direct aan de linkerkant, en dat water hecht zich aan haar en brengt haar vreugde. Daarna wordt zij verenigd met de rechterkant en wekt zij de Nukva op door die vreugde. En dit is het teken: wie water met zijn rechterhand uit een vat neemt, moet eerst met de linkerhand op de grond gieten, en niet van links naar rechts; want het water wordt van rechts door links genomen, en daarom wordt water alleen aan de linkerkant gevonden. Zodra het water tot haar genomen is, wekt het de Nukva op door dat water. Daarom hebben wij geleerd: “De krachten van de regens.” En daarom: “En de tafel zult gij aan de zijde van het noorden zetten”, want van die zijde worden de vruchten meer gevonden dan van de andere zijde, door de opwekking van zijn vreugde in het begin, zoals geschreven staat: “Zijn linkerhand is onder mijn hoofd, en zijn rechterhand omhelst mij” (Hooglied 2:6).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "De tafel van de mens moet in de reinheid van het lichaam gevonden worden, zodat hij zijn voedsel alleen in de reinheid van zijn lichaam nadert. Daarom moet de mens zich eerst zuiveren voordat hij van het voedsel van de zuivere tafel eet, want het voedsel dat voor hem gereed is gemaakt, daarin heeft de Heilige, gezegend zij Hij, behagen gevonden, zodat hij niet naar die tafel van braaksel gaat, wat het geheim is van de Andere Kant; en de Andere Kant zal van het voedsel van deze tafel niets ontvangen. Nadat de mens gegeten en zich verlustigd heeft, moet hij een deel van de tmietsoet aan die zijde geven. Wat is dat? Het water van de handwassing na de maaltijd (mayim acharonim), die vuiligheid van de vingers, die aan die zijde een deel moet krijgen dat hij nodig heeft. Daarom zijn zij zonde, zonde zijn zij; en waar zonde woont, is het de plicht van de mens dit deel te geven. Daarom hoeft men helemaal niet te zegenen, want zegen hoort niet bij die zijde. Daarom moet de mens het voedsel op zijn tafel niet aan dat braaksel geven, en zeker niet aan zijn buik; en zeker niet aan wat voor de mens rein is (andere lezing: goed), en voor de gezondheid en het welzijn van zijn lichaam. Daarom is de tafel om in reinheid aan te eten, zoals gezegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Deze tafel, die in de Tempel staat, is er om voedsel erop te vinden en voedsel eruit te halen; daarom mag zelfs…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנד ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "155a",
+      "title": "II 155a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…één ogenblik niet leeg blijven. De andere tafel is de tafel van de leegte, en voor haar hoeft geen plaats in de heilige ruimte te worden gegeven. Daarom mag de tafel van de Tempel zelfs één ogenblik niet zonder voedsel zijn, en mag er geen slechte plaats gevonden worden, want de hoge zegen wordt niet gevonden op een slechte plaats. Dit is de tafel die voor de Heilige, gezegend zij Hij, staat; de tafel van de mens, waarover hij de Heilige, gezegend zij Hij, zegent, moet zo ook niet leeg zijn, want er is geen zegen op een lege plaats.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "De broden die op de tafel van de Heilige, gezegend zij Hij, staan, zijn er twaalf; en wij hebben het geheim van de broden verklaard: het is het geheim van de aangezichten (panim). Daarom wordt het “brood van het aangezicht” genoemd, want het voedsel en de verzadiging van de wereld komen uit die hoge aangezichten. Daarom is dit brood het innerlijkste van alles; het ligt in het hoogste geheim, zoals het hoort. Het brood van het aangezicht is het voedsel van die aangezichten. Het voedsel en de verzadiging die naar de wereld gaan, komen uit hen voort en rusten op die tafel. Omdat deze tafel voedsel en verzadiging ontvangt van die hoge aangezichten, en zij voedsel en verzadiging uit die innerlijke aangezichten tevoorschijn brengt, is het voedsel dat zij voortbrengt dat brood, zoals wij gezegd hebben. Warmte kwam dichterbij en warmte werd er vandaan weggenomen; en wij hebben uitgelegd wat geschreven staat: “op de dag dat het werd weggenomen” (1 Samuël 21:7). Daarom heeft de mens de geheimen van deze tafel te bewaren, in al die aspecten, zoals gezegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "(In de bron staat hier geen tekst.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Elazar opende en zei: “Laat je kleren te allen tijde wit zijn, en laat de olie op je hoofd niet ontbreken” (Prediker 9:8). Dit vers is al uitgelegd en besproken. Maar kom en zie: de Heilige, gezegend zij Hij, schiep de mens met het geheim van de wijsheid, maakte hem met grote kunst, en blies in zijn neus de levensadem (nesjama), om de geheimen van de wijsheid te kennen en te overwegen, om de eer van zijn Meester te kennen, zoals geschreven staat: “Ieder die bij Mijn naam genoemd wordt, en die Ik voor Mijn eer geschapen heb, die Ik gevormd en gemaakt heb” (Jesaja 43:7). “Voor Mijn eer geschapen”: precies.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En het geheim hiervan: “Voor Mijn eer geschapen.” Wij hebben geleerd dat de lagere eer het geheim van de heilige troon is; zij wordt boven alleen ingericht uit de inrichting van de mensenkinderen, wanneer het rechtvaardige en vrome mensen zijn die weten hoe ze de inrichtingen moeten aanbrengen. Dit is wat geschreven staat: “Voor Mijn eer geschapen”: die eer van Mij, om haar met sterke zuilen in te richten en met de inrichting en versiering van beneden te versieren, omdat deze Mijn eer wordt verheven door de verdienste van de rechtvaardigen op aarde. Daarom “geschapen”, zoals die hoge eer met deze inrichtingen in haar.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Schepping (bria) is aan de linkerkant, vorming (jetsira) aan de rechterkant, zoals gezegd: “Die het licht vormt en de duisternis schept” (Jesaja 45:7). Making (assia) is in het midden, zoals gezegd: “Ik, JHWH, maak alles”, en er staat: “Die vrede maakt en het kwaad schept”, en er staat: “Die vrede maakt in Zijn hoogten” (Job 25:2). Daarom: “geschapen, gevormd, ook gemaakt” naar de hoge inrichting. Daarom, omdat de mens op aarde is en die eer moet inrichten, heb Ik in hem inrichtingen van de hoge eer gelegd, die ook daarin schepping bevatten. Daarom “geschapen”: in die hoge eer is vorming, daarom “gevormd”. Deze inrichting heb Ik aan de mens gegeven, om op aarde te zijn zoals die hoge eer; in die hoge eer is making, daarom wordt ook van de mens geschreven “gemaakt”, om te zijn zoals die hoge eer, die de lagere eer inricht en bereidt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Hoe weten wij dat die hoge eer deze drie bevat? Omdat er van gezegd wordt: “Die het licht vormt, de duisternis schept, vrede maakt.” “Het licht vormt”: dit is vorming; “de duisternis schept”: dit is schepping; “vrede maakt”: dit is making. Dat is de hoge eer, die inricht, schept en in alle behoeften voorziet voor de lagere eer. Zo schiep de mens op aarde, die als die hoge eer is, om deze eer in te richten en om van alle kanten omvat te worden. De hoge eer heeft deze drie; de mens beneden heeft deze drie; en de lagere eer omvat zichzelf van boven en van beneden, om aan alle kanten volmaakt te zijn. Gelukkig is de mens die door zijn daden verdient zo te zijn!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Daarom staat geschreven: “Laat je kleren te allen tijde wit zijn, en laat de olie op je hoofd niet ontbreken” (Prediker 9:18). Wat betreft de hoge eer: die heilige, grote zalfolie wordt haar niet onthouden, vanwege het geheim van de komende wereld. Zo ook voor de mens wiens daden voortdurend wit worden: die…",
+          "notes": [],
+          "uncertainties": [
+            "De bron verwijst naar Prediker 9:18; het vers zelf staat in de Hebreeuwse tekst in 9:8. Het begin van de zin over de zalfolie is elliptisch en de vertaling volgt de bron zo dicht mogelijk."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "155b",
+      "title": "II 155b",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…de heilige, grote zalfolie zal hem niet voortdurend onthouden worden. Waardoor verdient een mens zich te verheugen in dat hoge genot, aan zijn tafel, zoals hij de arme zielen aan zijn tafel verkwikt? Zoals geschreven staat: “En de verdrukte ziel verzadig je” (Jesaja 58:10). Wat staat erna? “Dan zul je je verlustigen in JHWH, enzovoort.” Zo zal ook de Heilige, gezegend zij Hij, hem overgieten met al die genoegens van de heilige, grote zalfolie, die voortdurend stroomt en wordt uitgegoten naar die hoge eer. Er staat: “En de verdrukte ziel verzadig je”; wat staat erna? “Dan zul je je verlustigen in JHWH, enzovoort.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Josi en Rabbi Chijja gingen op de weg, en er volgde hen een muilezeldrijver. Rabbi Josi zei tegen Rabbi Chijja: “Wij moeten ons bezighouden met woorden van de Tora, want de Heilige, gezegend zij Hij, gaat voor ons uit (andere lezing: want de Sjechina gaat voor ons uit, zoals geschreven staat: ‘Gerechtigheid gaat voor Hem uit’ (Psalm 85:13)). Daarom is het tijd om met ons op deze weg een inrichting voor Hem (andere lezing: voor haar) te maken.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Chijja opende en zei: “Het is tijd om voor JHWH te handelen; zij hebben Uw Tora vernietigd” (Psalm 119:126). Dit vers is door de metgezellen uitgelegd en verklaard. Maar “het is tijd om voor JHWH te handelen”: op elk moment dat de Tora in de wereld standhoudt en de mensenkinderen zich erop toeleggen, verheugt de Heilige, gezegend zij Hij, zich als het ware in de werken van Zijn handen, en verheugen zich alle werelden, en hemel en aarde blijven bestaan in hun bestaan. En niet alleen dat: de Heilige, gezegend zij Hij, verzamelt al Zijn gevolg en zegt tegen hen: “Zie het heilige volk dat Ik op aarde heb, door wie Mijn Tora getooid wordt; zie de werken van Mijn handen, van wie jullie zeiden: ‘Wat is de mens, dat Gij aan hem denkt?’ (Psalm 8:5).” En wanneer zij de vreugde van hun Meester over Zijn volk zien, openen zij en zeggen: “En wie is als Uw volk, Israël, één natie op aarde?” (2 Samuël 7:23). Op het moment dat Israël van de Tora wordt afgehouden, is de kracht van de Heilige, zo zeggen wij, als het ware verzwakt, zoals geschreven staat: “De Rots die u voortbracht, hebt gij vergeten” (Deuteronomium 32:18), en dan staat geschreven: “en het hele hemelse leger staat bij Hem” (2 Kronieken 18:18). Daarom: “Het is tijd om voor JHWH te handelen”: die rechtvaardigen die overblijven, hebben de plicht de lendenen te gorden en de werken van die tijd te doen, omdat de Heilige, gezegend zij Hij, door de rechtvaardigen sterk wordt, en Zijn woningen en bewoners bewoond worden. Waarom? Omdat zij Uw Tora vernietigd hebben, en de mensenkinderen zich er niet naar behoren mee bezighouden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "De muilezeldrijver die achter hen liep, zei tegen hen: “Als ik van jullie één vraag mag stellen die ik graag wil weten?” Rabbi Josi zei: “Zeker, de weg is voor ons bereid; stel je vraag.” Hij zei: “Als dit vers ‘er is te doen’ of ‘het zal gedaan worden’ zei, zou ik ook zo denken: wat is ‘tijd’? En verder: ‘te doen voor JHWH’? Er had ‘voor het aangezicht van JHWH’ moeten staan!? Wat is ‘te doen voor JHWH’?”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Josi zei: “Op veel manieren wordt de weg voor ons bereid. De ene keer waren wij twee, en nu zijn wij drie, en de Sjechina is erbij gevoegd. En de andere: ik dacht dat ik niet meer was dan een verdorde boom, en jij groen als een olijfboom. En de derde: je hebt het juiste gevraagd, en nu je een woord bent begonnen, zeg het.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Hij opende en zei: “Het is tijd om voor JHWH te handelen; zij hebben Uw Tora vernietigd. Het is tijd om voor JHWH te handelen.” Er is tijd en er is tijd: “Een tijd om lief te hebben en een tijd om te haten” (Prediker 3:8). De tijd boven is het geheim van het geloof; deze heet de tijd van welbehagen. Dat is de tijd waarin de mens verplicht is zich voortdurend tot JHWH te verhouden, zoals geschreven staat: “Gij zult JHWH, uw Elohim, liefhebben” (Deuteronomium 6:5). Daarom “een tijd om lief te hebben”: dat is de tijd waarin de mens verplicht is lief te hebben. Er is ook een andere tijd, het geheim van “andere goden”, en de mens is verplicht die te haten en zijn hart niet achter hen aan te laten gaan; daarom “een tijd om te haten”. Daarom staat geschreven: “Spreek tot Aäron, je broeder, dat hij niet op elk moment het heiligdom binnengaat” (Leviticus 15:2). Op het moment dat Israël zich met de Tora en de geboden van de Tora bezighoudt, wordt die tijd, het geheim van het heilige geloof, in zijn orde geplaatst en met volmaaktheid versierd zoals het hoort; en op het moment dat Israël van de Tora wordt afgehouden, is die tijd, zo zeggen wij, niet in zijn orde, en wordt hij niet in volmaaktheid of licht gevonden. Dan is “het is tijd om voor JHWH te handelen”: wat is “handelen”? Zoals geschreven staat: “Die Elohim geschapen had om te maken” (Genesis 2:3). Wat is “om te maken”? De lichamen van de schedim (demonen), waarvoor die dag geheiligd was, werden niet gemaakt, en bleven “om te maken”: geesten zonder lichamen. Zo ook hier: “het is tijd om te maken” bleef zonder inrichting en zonder volmaaktheid. Waarom? Omdat zij Uw Tora vernietigd hebben, omdat Israël beneden van de woorden van de Tora is afgehouden, want die tijd is zo: hij stijgt op of daalt neer om Israëls wil.",
+          "notes": [],
+          "uncertainties": [
+            "De bron geeft Leviticus 15:2; de woorden staan in Leviticus 16:2. De zin over de schedim is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Josi en Rabbi…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנה ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "156a",
+      "title": "II 156a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…Chijja kusten hem op zijn hoofd. Rabbi Josi zei: “Zeker, jij bent het niet waard om als drijver achter ons aan te lopen. Gezegend is deze weg, dat wij het mochten horen; gezegend is de generatie waarin Rabbi Sjimon woont, zodat zelfs tussen de bergen wijsheid daar gevonden wordt.” Rabbi Josi en Rabbi Chijja daalden af, en de drie gingen samen verder op de weg.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנו א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "De muilezeldrijver opende en zei: “Maar ik, mijn gebed is tot U, JHWH, op de tijd van welbehagen; Elohim, in de grootheid van Uw goedertierenheid, antwoord mij met de waarheid van Uw redding” (Psalm 69:14). Wij hebben geleerd: wanneer wordt het een tijd van welbehagen genoemd? Op het moment dat de gemeente bidt. Dat is goed en zo is het zeker, want dan ordent de gemeente en richt zij de inrichting van die tijd in; dan is het de tijd van welbehagen, en dan is het nodig een verzoek te doen, zoals geschreven staat: “Elohim, in de grootheid van Uw goedertierenheid, antwoord mij met de waarheid van Uw redding”; want dan is het nodig een verzoek te doen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנו א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Maar ik, mijn gebed is tot U, JHWH”: hier is het geheim van de eenheid (jichoed). “Ik”: dit is koning David, de plaats die verlossing heet. “Mijn gebed”: dit is gebed, en hier staat het naast de verlossing, die één is. Wanneer hij de verlossing aan het gebed koppelt, dan is het tijd van welbehagen. De tijd van welbehagen is ook algemeen één; één tijd, één welbehagen. Zij zijn met elkaar verbonden en zijn één geworden. Koning David wilde in dit vers één eenheid vestigen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנו א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En als je zegt: waarom is dit vers in het middaggebed van de sabbat opgenomen? Het past dat het op de sabbat in het middaggebed (Minchah) staat, en niet in het gebed van de werkdag. Want het middaggebed van de sabbat is zeker niet als dat van de werkdag. Op werkdagen hangt op het moment van Minchah het oordeel over de wereld, en dan is het geen tijd van welbehagen. Maar op de sabbat is alle toorn voorbij, en alles is samengevoegd. Hoewel het oordeel wordt opgewekt, is het verzoet. Daarom is het vers van de eenheid nodig, om alle trappen te verenigen; want wanneer de eenheid er is, is het oordeel verbonden en opgenomen in barmhartigheid, en alles is verzoet. Dan staat geschreven “tijd van welbehagen”: de tijd van welbehagen omvat alles tegelijk, het oordeel wordt op dat moment verzoet, en er is vreugde in alles. Mozes verliet de wereld op het moment van het middaggebed van de sabbat, toen de tijd van welbehagen werd gevonden; op dat uur was er goede wil boven en verdriet beneden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנו א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Daarom worden op de sabbat vanaf het moment van het middaggebed de poorten gesloten. Welke poorten worden gesloten? De poorten van het bet midrasj, om te gedenken aan Mozes, de Trouwe Herder; omdat de Tora om zijnentwil op dat moment stilgelegd werd, werd het bet midrasj van Mozes stilgelegd, des te meer de andere. Wie ziet dat de poorten van het bet midrasj van Mozes gesloten zijn, terwijl niet alle andere gesloten zijn? De Tora van Mozes treurt op dat moment daarover; wie treurt er niet? Daarom zijn alle poorten van de bet midrasjim gesloten, en alles is nodig om de Heilige, gezegend zij Hij, te rechtvaardigen op de wijze van lof, en dat is: “Uw gerechtigheid is als de bergen van El” (Psalm 36:7).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנו א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Drie zijn het die in deze tijd uit de wereld zijn gegaan, en zij zijn allen in Mozes begrepen: één is Mozes, de hoge trouwe profeet; één is Jozef de rechtvaardige; en één is koning David. Daarom zijn hier drie rechtvaardige oordelen: één is dat van Jozef, die aan al deze voorafging; dit is: “Uw gerechtigheid is als de bergen van El, Uw oordelen zijn een grote vloed” (Psalm 36:7). Dit is Jozef, die alleen als de bergen van El is, boven alle hoge bergen. En één is Mozes, de trouwe profeet; hiervan staat geschreven: “Uw gerechtigheid, Elohim, reikt tot de hoogte, Gij die grote dingen hebt gedaan” (Psalm 71:19), want hij omvat alle zijden, rechts en links. En één is koning David; hiervan staat geschreven: “Uw gerechtigheid is gerechtigheid tot in eeuwigheid, en Uw Tora is waarheid” (Psalm 119:142). “Tot in eeuwigheid”: dat is koning David. Dan is in deze tijd alles samengebracht: de schriftelijke Tora en de mondelinge Tora. Daarom worden in deze tijd de poorten van de Tora gesloten, en worden in deze tijd de poorten van de hele wereld gesloten. Op het moment dat Jozef de rechtvaardige stierf, verdroogden de bronnen en fonteinen, en alle stammen vielen in ballingschap; de hogen openden en zeiden: “Uw gerechtigheid is als de bergen van El, Uw oordelen zijn een grote vloed.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנו א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Op het moment dat Mozes stierf, werd de zon in het middaglicht verduisterd, en de schriftelijke Tora sloot haar licht, het licht van de heldere spiegel van de rivier (aspaklarja). Op het moment dat koning David stierf, trok de maan haar licht in…",
+          "notes": [],
+          "uncertainties": [
+            "De woorden “aspaklarja” en “van de rivier” zijn onzeker; ik heb ze zo dicht mogelijk bij de bron gehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-2.json",
+            "pageId": 261509,
+            "revision": 3022644,
+            "section": "דף קנו א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    }
+  ]
+}
