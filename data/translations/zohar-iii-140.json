@@ -1,0 +1,1232 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 3,
+  "chapters": [
+    {
+      "id": "189a",
+      "title": "III 189a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Jullie metgezellen, die Rabbi Sjemaja de vrome niet hebben gediend, zeggen: van de vijf soorten graan is er geen deel voor de andere kant. Maar dat is niet zo! Want alles wat in de aarde wordt vermalen, heeft wel een deel aan de andere kant! En wie heeft daaraan deel? Het kaf dat de wind wegblaast, zoals geschreven staat: “Zo niet de goddelozen, maar zij zijn als kaf dat de wind wegblaast” (Psalm 1:4). Dat is de wind van de Heilige. En er staat geschreven: “De wind gaat erover heen, en het is er niet meer” (Psalm 103:16) enzovoort. Omdat de wind van de Heilige het verstrooit naar alle zijden van de wereld, wordt het niet meer gevonden.",
+          "notes": [],
+          "uncertainties": [
+            "De naam ר' שמעיה (Rabbi Sjemaja) staat zo in de bron en wijkt af van Rabbi Sjimon; hier is die naam aangehouden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Dit hoort bij het vrouwelijke. Wat is het mannelijke? Stro. Kaf en stro gaan samen. Daarom is het vrijgesteld van de tiende, want zij hebben geen deel aan de heiligheid. De he (ה) van het graan is het graan in zijn zuiverheid, zonder stro en kaf. Chet-tet (ח\"ט), mannelijk en vrouwelijk, is kaf en stro; de he is de zuiverheid van het graan. Daarom is de volmaakte boom de tarwe, en de boom waarvan de eerste mens at, was tarwe, want alles berust op het geheim en op het woord tarwe.",
+          "notes": [
+            "Het woord חטה (chittah, tarwe) klinkt als חטא (chata, zondigen); de uitleg rust op die overeenkomst."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Elazar was verbaasd, en de metgezellen waren verbaasd. Rabbi Elazar zei: Zeker, zo is het!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Het jongetje zei: Zo is het zeker, het vers waarmee wij begonnen! Want gerst kwam eerder in de wereld, en zij wordt doorgaans als voedsel voor het vee bereid. Zij is het geheim van de duizend bergen die elke dag groeien, en zij eet ze. Zij wordt het brood van de heffing genoemd, de spijs van die heffing, en zij wordt in de nacht ingekort, want er staat geschreven: “En wanneer de zon is ondergegaan, is hij rein, en daarna mag hij van de heilige gaven eten, want dat is zijn brood” (Leviticus 22:7). “Van de heilige gaven” is de heffing. “Van de heilige gaven” en niet heilige gaven, want het woord “heilig” zonder meer wordt niet heffing genoemd. Want wij hebben in de Misjna geleerd dat de strengheid van het heilige groter is dan die van de heffing.",
+          "notes": [],
+          "uncertainties": [
+            "De zin over het ‘inkorten in de nacht’ (ואתקצר) is onduidelijk; de vertaling volgt de bron letterlijk."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Het heilige land was onder de heerschappij van de Heilige, gezegend zij Hij, en de andere heerschappij kwam daar niet binnen! Hoe wordt het land op de proef gesteld, of het in trouw standhoudt en zich niet verbindt met de andere heerschappij? Door het brengen van deze heffing van gerst! Zoals in het geheim van de overspelige vrouw.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Abba zei: Zeker is het zwaard scherp voor u! Het jongetje zei: Zeker, ik ben met schild en wapenrusting gewapend, om mij daarvoor te beschermen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Abba zei: Het heilige land heeft geen andere heerschappij, en die kwam daar niet binnen. Waar kwamen kaf en stro vandaan?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Het jongetje begon en zei: “Elohim schiep de mens naar Zijn beeld, enzovoort” (Genesis 1:27), en er staat geschreven: “Elohim zei tot hen: Wees vruchtbaar en word talrijk” (Genesis 1:28). En als de slang niet op Chawa was gekomen, zou de mens dan geen nakomelingen in de wereld hebben voortgebracht? Of als Israël niet had gezondigd in de zaak van het kalf, zouden zij dan geen nakomelingen hebben voortgebracht? Maar zeker: als de slang niet op Chawa was gekomen, zou de mens meteen nakomelingen hebben voortgebracht, want het decreet werd meteen bij zijn schepping vastgesteld, zoals geschreven staat: “Wees vruchtbaar en word talrijk en vul de aarde.” En die nakomelingen zouden allemaal rein zijn, zonder enige bezoedeling. Zo ook: het heilige land, waar de andere heerschappij niet binnenkwam, heeft kaf en stro die niet van die zijde zijn. Maar buiten het land is dat kaf en stro van de andere kant, die het heilige volgt zoals een aap de mensen volgt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Rabbi Elazar en de metgezellen kwamen en kusten hem. Hij zei tegen hen: Het lijkt mij dat wij verkwikt zijn door oorlogswapens, het brood van de tafel! Rabbi Elazar zei: Zeker, zo is het! Want alle soorten oorlog zijn in uw hand, en zij slagen in uw hand. Zij kwamen en kusten hem zoals eerder.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Hij begon en zei: “En in de wijnstok waren drie ranken, enzovoort” (Genesis 40:10). Tot hier is het visioen van de zaak, want van hier af is het zijn visioen, zoals geschreven staat: “En de beker van Farao was in mijn hand” (Genesis 40:11). Maar het visioen van de zaak was om Jozef, om hem het goede nieuws te brengen, zodat Jozef het zou horen en weten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Wij hebben geleerd dat er zeven firmamenten zijn, en dat dat zeven paleizen zijn. En het zijn zes. En het zijn vijf. En alle komen voort uit de oude, heilige, hoge wijn! Die wijn trok Jakob van verre naar zich toe en perste hem uit de druiven van die wijnstok. Toen trok Jakob naar zich die wijn die voor hem zichtbaar werd, en hij verheugde zich en dronk. Dit is wat geschreven staat: “En hij bracht hem wijn, en hij dronk” (Genesis 27:25). Hier zijn boven en beneden samengevoegd, en daarom trok hij het woord van ver weg en trok het met een beweging van twee bewegingen. Het woord ‘lo’ (לו), met een vav, is ‘hem’ beneden en ‘hem’ boven.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "12",
+          "nl": "Chanoch Metatron zei: “En hij bracht hem wijn”: dat betekent dat er water in die wijn werd gegoten. En als er geen water in was gegoten, had hij het niet kunnen verdragen. Chanoch Metatron sprak goed! Daarom trok hij lo met twee smaken, want het hangt aan twee zijden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 12
+          }
+        },
+        {
+          "id": "13",
+          "nl": "Die wijn gaat van trede tot trede, en allen proeven hem, totdat de rechtvaardige Jozef hem proeft, die de trouwe geliefde is. Dit is wat geschreven staat: “…Als de goede wijn die recht naar mijn geliefde gaat” (Hooglied 7:10).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט א",
+            "occurrence": 1,
+            "paragraph": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "189b",
+      "title": "III 189b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Wat is “als de goede wijn”? Dat Jakob kwam en er water in goot: dat is de goede wijn, en zo is het, zoals Chanoch Metatron zei.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Elazar was verbaasd, en Rabbi Abba was verbaasd. Zij zeiden: Zie, deze wijn van u is de nezach (de eeuwigheid, de overwinning) van de heilige engel, uit de mond van de Heilige Geest! Hij zei tegen hen: Tot nu toe wachtte die wijnstok om vrucht te dragen. En deze wijnstok is een wijnstok die bekend is in de heiligheid, want er is een andere wijnstok die een vreemde wijnstok wordt genoemd. Haar druiven zijn geen druiven, maar hard, bindend voor het hart, bijtend als een hond. Die druiven worden de ontaarde ranken van een vreemde wijnstok genoemd (Jeremia 2:21). Maar van deze wijnstok staat geschreven: “En in de wijnstok”, de bekende, die alle heiligen hebben geproefd! Oude wijn, goede wijn, de wijn waarin Jakob water goot, totdat allen die weten hoe wijn te proeven hem proefden, en het was goed voor de smaak. En toen die wijnstok bij hem kwam, strekte hij drie ranken uit, en dat zijn de drie gedaanten van de aartsvaders waardoor hij geheiligd werd. Er is geen heiligheid dan in de wijn, en geen zegen dan in de wijn, op een plaats waar vreugde woont.",
+          "notes": [],
+          "uncertainties": [
+            "Het woord נצחת (nezach) heeft hier de betekenis van eeuwigheid of overwinning; de vertaling laat beide zien."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En zij bloeide” is als een bruid die zich heeft getooid en in liefde binnentreedt in de vreugde van die wijn die met water is vermengd. Dan “ging de bloesem omhoog”: haar liefde steeg op naar haar geliefde, en zij begon te zingen en in liefde binnen te gaan. Dan worden die zachte druiven vol en rijp van die oude goede wijn, de wijn die Jakob met water vermengde. Daarom moet wie zegent over de wijn en bij “op het land” komt, er water in gieten, want anders heeft hij geen zegen voor “Ontferm U, JHWH, over Israël, Uw volk”, dan met water in de wijn. En anders: wie zou het kunnen verdragen?! Dit was het goede nieuws voor Jozef, want daarvan hing de zaak af.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Chanoch Metatron zei: “Drie ranken” komt zeker overeen met de drie aartsvaders. Maar heeft zij er niet vier? Daarom is dit wat geschreven staat: “En zij bloeide”, op het moment dat zij opsteeg en met haar vleugels begon op te vliegen; dan “ging de bloesem omhoog”: dat is die vierde, die overbleef, die met haar opsteeg en er niet van gescheiden werd. Dit is wat geschreven staat: “En hij reed op een cherub” (2 Samuël 22:11). “En hij vloog”: wanneer hij vliegt. “Als zij bloeide”: wanneer zij bloeit. Chanoch Metatron sprak goed, en zo is het!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Elazar was verbaasd, en Rabbi Abba was verbaasd. Zij zeiden: Heilige engel! Gezant van boven! Zie, deze wijn van u is de nezach in het geheim van de heilige Geest! Alle metgezellen kwamen en kusten hem. Rabbi Elazar zei: Gezegend is de Barmhartige, die mij hierheen heeft gezonden!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Het jongetje zei: Metgezellen! Brood en wijn zijn het voornaamste van de tafel! Alle andere spijs trekt zich daarachter aan. En zie, de Tora verkwikt hen, en zij zijn van haar. De Tora vraagt het van u, met liefde vraagt zij het en zegt tot u: “Eet van mijn brood en drink van de wijn die ik heb gemengd” (Spreuken 9:5). En omdat de Tora voor u gereedstaat en zij dit van u vraagt, moet u haar wil doen. Breng het tot stand, omdat zij voor u gereedstaat, zodat u haar wil doet. Zij zeiden: Zeker, zo is het! Zij gingen zitten, aten en verheugden zich met haar. Toen zij gegeten hadden, bleven zij aan de tafel zitten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Hij begon en zei: “En Moab zei tot de oudsten van Midian, enzovoort” (Numeri 22:4). Er staat niet: “De oudsten van Moab zeiden tot de oudsten van Midian”, maar: “En Moab zei.” De volken namen raad van de oudsten, en de oudsten lieten zich door hen meeslepen, en zij gaven hun raad. Welke raad gaven zij hun? Zij namen een kwade raad voor zichzelf. Zij zeiden tegen Moab: “Een grote kwaad hebben wij onder ons verwekt, en wie? Mozes, hun meester. Over een priester die onder ons was, die hij grootbracht en in zijn huis koesterde, en aan wie hij zijn dochter tot vrouw gaf. En niet alleen dat, maar hij gaf hem geld en stuurde hem naar Egypte om het hele land te verwoesten. En hijzelf en zijn hele huis lieten zich door hem meeslepen. Als wij die meester van hen uit de wereld kunnen wegnemen, zullen al zijn volk meteen uit de wereld worden weggerukt.” En alle kwade raad van die zaak van Pe’or was van Midian.",
+          "notes": [],
+          "uncertainties": [
+            "Het woord לשיצאה is onduidelijk; de vertaling ‘te verwoesten’ volgt de context."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Kom en zie: alles was van Midian. En al hun raad was tegen Mozes gericht. En met hun raad huurden zij Bileam in. Toen zij zagen dat Bileam niet kon, namen zij voor zichzelf een andere kwade raad: zij lieten hun vrouwen en dochters meer ontuchtig worden dan Moab! Want over de vrouwen van Midian staat geschreven: “Zie, zij zijn voor de kinderen van Israël geweest, enzovoort” (Numeri 31:16), en alles was van Midian.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קפט ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "190a",
+      "title": "III 190a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Zij namen raad met hun vorstin, dat haar dochter ontuchtig zou worden, want zij dachten Mozes met hun netten te vangen, met allerlei toverkunsten. Zij tooiden haar, zodat zij het hoofd van hen zou vangen. Maar de Heilige, gezegend zij Hij, doet wijzen achteruitgaan. Zij zagen dat het hoofd in hun net gevangen was en wisten het niet. Zij zagen en zagen niet. Zij zagen het hoofd van het volk met haar vallen, en vele duizenden anderen, en zij dachten dat het Mozes was. Zij lieten haar begaan en droegen haar op: over Mozes, dat zij zich met geen ander mocht verenigen dan met hem.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Zij zei tegen hen: Hoe zal ik het weten? Zij zeiden: “Degene voor wie u ziet dat alles staat, met hem moet u zich verenigen en niet met een ander!” Toen Zimri, de zoon van Salu, kwam, stonden vierentwintigduizend uit de stam van Simeon voor hem op, omdat hij hun leider was. Zij dacht dat hij Mozes was en verenigde zich met hem. Toen alle anderen dit zagen, deden zij wat zij deden, en gebeurde wat gebeurde. En alles was van Midian, op vele manieren. Daarom werd Midian gestraft.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En de Heilige zei tegen Mozes: “Wreek de kinderen van Israël aan de Midianieten” (Numeri 31:2). Ga jij kijken, dat past bij jou! Moab laat Ik met rust, totdat er twee parels uit hen zijn voortgekomen. Zie, David, de zoon van Isaï, die zal de wraak van Moab voltrekken en de pot schoonwassen die vol vuil is van Pe’or. Dit is wat geschreven staat: “Moab is mijn wasbak” (Psalm 60:10), zeker. En zolang die twee parels niet waren voortgekomen, werden zij niet gestraft. Toen zij voortkwamen, kwam David en waste de pot schoon van hun vuil, en allen werden gestraft. Midian in de dagen van Mozes, Moab in de dagen van David.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Kom en zie: de goddelozen van Midian hebben, met dit alles, hun kwaad niet losgelaten. Toen zij zagen dat Jozua stierf en al die oudsten die door hun handen wonderen zouden verrichten, zeiden zij: “Nu is het onze tijd!” Wat deden zij? Zij gingen naar Amalek. Zij zeiden: “U moet onthouden wat de kinderen van Israël en hun meester Mozes en Jozua, zijn leerling, u hebben aangedaan, om u uit de wereld uit te roeien! Nu is het de tijd dat er niemand meer is die over hen waakt, en wij zijn bij u!” Dit is wat geschreven staat: “Midian en Amalek en de kinderen van het Oosten verzamelden zich, enzovoort” (Richteren 6:33), en: “Vanwege Midian maakten de kinderen van Israël zich de schuilplaatsen, enzovoort” (Richteren 6:2).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Er was in de wereld niemand die zo kwaad deed als Midian! En als u zegt: zoals Amalek, dat kwam door de ijver voor het verbond! Want zij kwamen dicht bij het verbond! Daarom heeft de Heilige, gezegend zij Hij, een ijver gekoesterd die niet vergeten zal worden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Zij zeiden: Zeker, zo is het! En hier is in de wereld in het geheel geen twijfel:",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Hij begon en zei: “En JHWH zei tot mij: Benauw Moab niet, enzovoort” (Deuteronomium 2:9). “En JHWH zei tot mij”: heb ik tot nu toe niet geweten dat de Heilige met Mozes sprak en met niemand anders, zoals geschreven staat: “En JHWH zei tot mij”? “Tot mij” waarom? Maar aan Mozes gebood de Heilige, gezegend zij Hij, Moab geen kwaad te doen, maar aan een ander niet. Aan David werd dit niet geboden! Daarom staat er “tot mij”. “Benauw Moab niet”: zelfs niet hun kleine grondgebied. Want uit hen zal iemand voortkomen die aan Israël de wraak zal geven en hun wraak zal nemen, en dat is David, die uit Rut de Moabietische voortkwam. “En span geen strijd tegen hen aan”: dit alles werd aan Mozes geboden; voor anderen is het toegestaan.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Als u zegt dat het aan Jozua en de oudsten die na hem lang leefden was toegestaan: nee! Want zij waren allen van het gerechtshof van Mozes, en wat aan Mozes verboden was, was voor hen verboden. En bovendien waren die goede parels nog niet voortgekomen. Want in de dagen van de Richters kwam Rut voort, en zij was de dochter van Eglon, de koning van Moab. Eglon stierf, hij die door Ehud werd gedood, en een andere koning verrees. En zij, zijn dochter, bleef achter en was in het huis van een voedster en op de velden van Moab. Toen Elimelech daar kwam, nam hij haar tot vrouw voor zijn zoon. En als u zegt dat Elimelech haar daar bekeerde: nee! Maar zij leerde alle gewoonten van het huis, spijs en drank, en later, toen zij met Noomi meeging, zei zij: “Uw volk zal mijn volk zijn, en uw Elohim mijn Elohim” (Rut 1:16). Naäma, uit de kinderen van Ammon, kwam voort in de dagen van David.",
+          "notes": [],
+          "uncertainties": [
+            "Het woord לשיצאה in de zin over het verwoesten van het land is onduidelijk; zie ook de notitie bij 189b.7."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Toen rustte de Heilige Geest op David. Hij zei tot hem: David! Toen Ik de hele wereld had afgemeten, en zelfs de woestenijen, waren Israël het toegemeten erfdeel. Ik herinner Mij wat Moab deed in het erfdeel van Mijn bezit! Wat staat er van Moab geschreven? “En hij mat hen met het touw” (2 Samuël 8:2), in dat erfdeel van JHWH. Allen die van dat zaad waren, werden door dat touw vastgehouden. Er staat geschreven: “vol het touw”: wat is “vol het touw”? Dat is wat geschreven staat: “De hele aarde is vol van Zijn heerlijkheid.” En het zei: Dit is voor het in leven laten, en dit is voor het doden. Dat touw hield de mensen vast die zich voor het doden lieten zien. Daarom greep hij het touw en spande het over wat zij in dat erfdeel van JHWH hadden gedaan.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Gideon heeft van Midian al dat zaad uitgeroeid, zodat er van al degenen die Israël met raad of met een ander woord kwaad hadden gedaan, niemand van hen overbleef. En al wie Israël kwaad hebben gedaan, die bewaarde de Heilige, gezegend zij Hij, als vijanden, en Hij nam wraak op hen. Maar als sommigen van hen bestemd zijn om goed voort te brengen…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "190b",
+      "title": "III 190b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…in de wereld: Hij houdt Zijn toorn en Zijn gelaat lang over hen, totdat dat goede in de wereld voortkomt, en daarna neemt Hij wraak en oordeel over hen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Elazar zei: Zo is het zeker, en dit is de zuivering van de zaak!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Het jongetje zei: Van nu af aan, metgezellen: maak de oorlogswapens gereed in uw handen en ga ten strijde!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Elazar begon en zei: “Looft JHWH, u Zijn engelen, helden van kracht, enzovoort” (Psalm 103:20). Koning David was gereed om de Heilige, gezegend zij Hij, te zegenen; hij was gereed met de hemelse heirscharen, die de sterren en de sterrenbeelden en de andere heirscharen zijn, en hij voegde zijn ziel bij hen om de Heilige, gezegend zij Hij, te zegenen. Dit is wat geschreven staat: “Looft JHWH, al Zijn werken, op alle plaatsen van Zijn heerschappij; loof JHWH, mijn ziel” (Psalm 103:22). Hij bezegelde in zijn ziel alle zegeningen. Hij was gereed voor de engelen in de hoogte om Hem te zegenen, zoals geschreven staat: “Looft JHWH, Zijn engelen, enzovoort.” Voordat Israël kwam, deden de engelen in de hoogte het doen en voltooiden zij het handelen. Toen Israël kwam en op de berg Sinaï stond en zei: “Wij zullen doen en horen”, namen zij het doen van de dienende engelen over en werden zij in Zijn woord opgenomen. Vanaf toen was het doen op aarde: Israël alleen, en de heilige engelen alleen. Israël voltooit en vervolmaakt het doen. Daarom staat er eerst “helden van kracht, die Zijn woord doen”, en daarna “om naar de stem van Zijn woord te luisteren”. Gelukkig zijn de kinderen van Israël, die het doen van hen hebben overgenomen, en het is in hen bevestigd!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Het jongetje zei: “Bewaar uzelf en slaag met uw wapens! Heeft Israël alleen deze lof genomen, en niet een ander?” Hij zei: “Deze lof hebben wij gevonden, en geen ander.” Het jongetje zei: “Omdat uw zwaard niet slaagt, of omdat u het niet zoals het hoort zwaait, laat het zwaard over aan wie de strijd aangaat!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "De hoge lof die niet alleen aan de hoge engelen werd gegeven, maar samen met Israël: wat is dat? Heilig. Zegen werd aan hen alleen gegeven, zoals aan Israël werd gegeven; maar heilig werd aan hen niet alleen gegeven, maar samen met Israël, want zij heiligen de heiligheid alleen met Israël. En als u zegt: Maar er staat geschreven: “En de een riep tot de ander en zei” (Jesaja 6:3)? Wanneer? Op het moment dat Israël beneden heiligt! En zolang Israël beneden niet heiligt, zeggen zij geen heiligheid! Want de heiligheid stijgt op uit drie werelden en niet van twee. En dat is: “En de een riep” is één; “tot de ander” is twee; “en zei” is drie. Die drie werelden corresponderen met drie heiligheden. Daarom is de lof van Israël dat zij de heiligheid beneden alleen opnemen.",
+          "notes": [],
+          "uncertainties": [
+            "Het woord ולא מתרין is onduidelijk; de vertaling ‘en niet van twee’ volgt de bron."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Elazar zei: Zo is het zeker, en deze woorden hebben wij vastgesteld. En verder hebben wij vastgesteld dat uit dit vers drie heiligheden beneden aan Israël zijn overgedragen: “U zult u heiligen en heilig zijn, want Ik ben heilig, JHWH” (Leviticus 11:44). “U zult u heiligen” is één; “heilig zijn” is twee; “want Ik ben heilig, JHWH” is drie. Hier is heiligheid aan hen overgedragen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Hij zei tegen hem: Goed! En u herinnerde zich de speer niet, totdat ik hem van uw schouder nam en in uw hand legde! Van nu af aan: denk aan de speer die in uw hand is! Keer terug naar de plaats die u verliet!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Rabbi Elazar zei: De woorden waarin wij zijn, zijn woorden van zegen. “Zegenen”: wat is “zegenen”? Het trekken van zegeningen uit de plaats waaruit alle zegeningen voortkomen, totdat zij een berekha worden, door de grote hoeveelheid van het getrokkene. En uit de grote hoeveelheid water in die berekha ontspringen direct veel vissen van het water in vele soorten. En wat is dat getrokkene? JHWH: het trekken van het licht dat schijnt uit die spiegel van de rivier, die van boven naar beneden wordt getrokken.",
+          "notes": [
+            "Het woord ברכה betekent zowel ‘zegen’ als ‘vijver’; de uitleg speelt op die dubbele betekenis."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Dit wordt gezegd tot de hoge engelen, die in de huizen van de hoge hoogheid zijn: “Looft JHWH” (Psalm 103:20). Wij, die beneden wonen, waarom “looft het ‘et’ (את) van JHWH”? Omdat wij dit ‘et’ over ons moeten trekken, en daarmee gaan wij binnen bij de Koning om Zijn gelaat te tonen. Daarom zei David: “Ik zal in gerechtigheid Uw aangezicht aanschouwen” (Psalm 17:15): ik, in gerechtigheid, zeker!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Daarom is het begin van het gebed “Looft JHWH”, om dit ‘et’ op ons hoofd te trekken. En wanneer wij dit ‘et’ op ons getrokken hebben, moeten wij bidden en lof spreken. Daarom is het verboden iemand te zegenen voordat de mens zijn gebed heeft gebeden en dit ‘et’ op zijn hoofd heeft getrokken. En als hij eerst een mens zegent, heeft hij die mens een ‘bama’ (hoogte) op zijn hoofd getrokken, op de plaats van dit ‘et’. Daarom staat er bij de hoge engelen “Looft JHWH”, en wij “et JHWH” als toevoeging.",
+          "notes": [],
+          "uncertainties": [
+            "Het woord במה (bama, hoogte of offerplaats) is hier onzeker; de vertaling houdt het woord aan."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "12",
+          "nl": "Het jongetje zei: Zeker, ik weet dat uw wapens goed zijn! Herinner u ze en vergeet ze niet! Zeker, de kracht van een mens die de strijd aangaat, is met speer en zwaard!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצ ב",
+            "occurrence": 1,
+            "paragraph": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "191a",
+      "title": "III 191a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Maar wat is “helden van kracht, die Zijn woord doen, om naar de stem van Zijn woord te luisteren”? Rabbi Elazar zei: Dat heb ik al gezegd! Het jongetje zei: Ik weet dat de kracht van uw arm verzwakt is! Nu is het de tijd niet om te wachten, maar om steen na steen met de slinger te raken, zoals u zegt: “met een slinger en met een steen” (1 Samuël 17:50), dat wil zeggen de een na de ander, in snelle opeenvolging. Rabbi Elazar verheugde zich, en Rabbi Abba verheugde zich, en de metgezellen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Het jongetje begon en zei: “Zwart ben ik, maar schoon, dochters van Jeruzalem, enzovoort. Let niet op mij, dat ik donker ben, enzovoort” (Hooglied 1:5-6). Deze woorden hebben wij al uitgelegd. Maar op het moment dat zij, in de liefde, veel klein was tegenover haar liefde, kleiner werd door de grote beklemming van de liefde die zij niet kan dragen, totdat van haar niets meer zichtbaar was dan de kleinheid van één punt. En wat is zij? Jod (י). Toen werd zij bedekt van al haar legers en kampen, en zij zei: “Zwart ben ik”, want deze letter heeft geen wit binnenin zoals de andere letters, en dit is “zwart ben ik”, en ik heb geen plaats om jullie onder mijn vleugels te brengen. “Als de tenten van Kedar”: wij hebben geleerd, dit is de jod, die geen wit binnenin heeft. “Als de gordijnen van Salomo”: dit is de vav. Daarom: “Let niet op mij”: u zult mij in het geheel niet zien, want ik ben een klein punt.",
+          "notes": [
+            "De letters jod (י) en vav (ו) worden hier als beeld gebruikt: de jod is klein en heeft geen wit binnenin, de vav is een streep."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Wat doen haar sterke mannen, haar helden? Zij brullen als sterke leeuwen, zoals u zegt: “De jonge leeuwen brullen naar de prooi” (Psalm 104:21). En uit de stemmen en het sterke gebrul van de brullende leeuwen, de sterke mannen van haar leger, hoorde haar geliefde van boven en wist dat zijn liefde, in liefde, gelijk de hare was, zonder dat zij in haar gedaante en schoonheid zich in het geheel had getoond. Dan komt uit de stemmen en het gebrul van die mannen van haar leger haar liefste geliefde uit zijn paleis, met veel geschenken, met veel wat hij bij zich had, met geuren en welriekende kruiden. Hij kwam tot haar en vond haar klein en zwart, zonder gedaante en schoonheid in het geheel. Hij trad naar haar toe, omarmde haar en kuste haar, totdat zij langzaam uit de geuren en welriekende kruiden wakker werd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En in de vreugde van de liefde met hem werd zij opgebouwd en in haar orde gemaakt, in haar gedaante, in haar schoonheid, de he (ה) als voorheen! En dit deden de sterke helden voor haar. En zij brachten haar terug in haar gedaante en schoonheid. Door hun kracht en macht is dit tot stand gebracht. Daarom staat er geschreven: “helden van kracht, die Zijn woord doen”: die Zijn woord doen, zeker! Die dit “woord” (דבר) ordenen en het terugbrengen tot de eerste gedaante!",
+          "notes": [
+            "Het woord dabar (דבר) betekent ‘woord’, en de tekst speelt op het ordenen of herstellen van dat woord."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Toen zij was ingericht en in haar mooie gedaante was gemaakt zoals voorheen, stonden toen die en alle andere heirscharen klaar om te horen wat zij zei. En zij stond als koning in haar leger. Dit is “die Zijn woord doen”, zeker!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Zo ook hier beneden: wanneer het geslacht schuldig is, wordt zij bedekt en maakt zij zichzelf klein, totdat van haar hele gedaante alleen één punt zichtbaar is. En wanneer de helden van kracht en de rechtvaardigen van de waarheid komen, zogezegd ‘doen’ zij dit ‘woord’, en zij gaat langzaam stralen, en zij wordt in haar gedaante gemaakt, in haar schoonheid, de he als voorheen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "De metgezellen kwamen en kusten haar. Rabbi Elazar zei: Als de profeet Ezechiël dit had gezegd, zou het een verbazing in de wereld zijn! Rabbi Elazar nam hem en kuste hem zoals voorheen. Het jongetje zei: Ik zal zegenen! Zij zeiden: U bent gezegend, en het past u te zegenen! Hij zei: Hoe heilig zijn jullie! Hoeveel zegeningen zijn voor jullie bereid van de heilige moeder, omdat jullie mij niet hebben belet te zegenen!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Hij begon en zei: “Wie koren achterhoudt, het volk vervloekt hem; maar zegen is op het hoofd van wie verkoopt” (Spreuken 11:26). Dit vers is naar zijn letterlijke zin. Maar wij hebben geleerd: elke mens is verplicht tot het dankgebed na de maaltijd. En als hij het niet kent, zeggen zijn vrouw of zijn kinderen het voor hem. En een vloek komt over die man die niet weet te zegenen, totdat hij het nodig heeft dat zijn vrouw en kinderen voor hem zegenen. En als hij het weet, moet hij zijn zoon onderwijzen en hem een beker geven om te zegenen. En wie hem belet om onderwezen te worden, over hem zal het volk vervloeken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Wie koren achterhoudt en de Heilige niet zegent en niet in de geboden wordt onderwezen: het volk zal hem vervloeken. “Zal vervloeken” had er moeten staan, of “zal vervloeken, volken”? Want “lè-am” (לאם) is enkelvoud, zoals er staat: “het ene volk zal sterker zijn dan het andere” (Genesis 25:23). Wat is “zij zullen hem aan het volk vervloeken”? Maar er staat “lè-am”: aan de heilige Moeder zullen zij deze mens vervloeken, die die zoon heeft belet de Heilige te zegenen.",
+          "notes": [
+            "Het woord לאם (lè-am) betekent zowel ‘aan het volk’ als ‘aan de moeder’; de uitleg speelt op die dubbele lezing."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Ik was de enige zoon van mijn moeder. Geef mij een beker, dan zal ik de heilige Koning zegenen, die in het huis van mijn moeder mannen gaf die ontzag hadden, tot wie ik sterke woorden sprak en die ik heb overtuigd! Daarom zal ik zegenen!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "191b",
+      "title": "III 191b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Voordat dit, is het vers op zijn plaats gezet, het vers waarmee wij zijn begonnen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Wie koren achterhoudt, het volk vervloekt hem”: wie koren achterhoudt, zoals gezegd, “zal vervloekt worden aan de moeder”, zoals u zegt: “En de zoon van de Israëlitische vrouw vloekte de Naam” (Leviticus 24:11). Ook hier: “zij zullen vervloeken”, dat is: zij zullen het aan de moeder verklaren; zij zullen zijn zonden aan de heilige Moeder uiteenzetten. En “zegen is op het hoofd van wie verkoopt”: voor die mens die zijn zoon onderwijst om de Heilige te zegenen en hem te onderwijzen in de geboden van de Tora.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En de geheimenis van de zaak: er staat geschreven, in het geheim van boven: “Hoe is Zijn naam, en hoe is de naam van Zijn zoon, als u het weet?” (Spreuken 30:4). Die bekende naam is: JHWH Tsevaot is Zijn naam. “De naam van Zijn zoon”: Israël is zijn naam, zoals geschreven staat: “Israël is Mijn eerstgeborene zoon” (Exodus 4:22). En dit Israël: alle sleutels van het geloof hangen daaraan! En hij prijst zich en zegt: “JHWH zei tot mij: U bent Mijn zoon” (Psalm 2:7). En zo is het zeker! Want vader en moeder kroonden hem en zegenden hem met vele zegeningen, en zij zeiden en gaven het bevel aan allen: “Kust de Zoon” (Psalm 2:12). Kust de Zoon! Kust de hand tot deze zoon! Als het ware gaf Hij hem heerschappij over alles, zodat alles hem zou dienen! Opdat Hij niet toornig worde, omdat zij hem met oordeel en barmhartigheid hebben gekroond. Wie verdienstelijk is voor het oordeel, die gaat naar het oordeel; wie verdienstelijk is voor de barmhartigheid, die gaat naar de barmhartigheid.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Alle zegeningen van boven en beneden stijgen op naar deze zoon en worden gekroond. En wie zegeningen van deze zoon weerhoudt, over zijn zonden zal worden uiteengezet voor de heilige Koning, aan de Moeder zelf. “En zegen is op het hoofd van de mesjabbir (משביר)”: wie zegent en een beker van zegen aanbiedt aan wie die nodig heeft, daardoor wordt de andere kant gebroken, onderworpen in haar breuk, en de kant van de heiligheid verheven. Dit is wat geschreven staat: “En zegen op het hoofd van de breker.” Zoals hij verheft en de Heilige zegent en de andere kant laat breken, zo trekt de Heilige zegeningen op hem van boven, en wat zegen heet, rust op zijn hoofd.",
+          "notes": [
+            "Het woord משביר (mesjabbir) betekent ‘verkoper’ van graan, maar het komt van dezelfde wortel als שבר (breken); de uitleg speelt op die tweede betekenis."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Vanaf nu: metgezellen, laten wij geven en zegenen! Zij gaven hem de beker van zegen, en hij zegende. En alle metgezellen waren in vreugde, want sinds de dag van het feest van Rabbi Elazar hadden de metgezellen niet zo blij geweest als op die dag waarop zij daar zaten. Zij gingen voor en zegenden hem in vreugde, met de vriendelijkheid van het hart.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Het jongetje zei: Jullie mogen alleen uiteengaan na woorden van de Tora, zoals wij hebben geleerd!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Hij begon en zei: “En JHWH ging voor hen uit, overdag in een wolkkolom, enzovoort” (Exodus 13:21). “En JHWH”: waarom staat de zakef (זקיף, de trope die rechtop staat) boven? Maar op dat moment, hoe passend en schoon was het voor deze bruid, die tot nu toe in de ballingschap was onderworpen, en nu gaat zij met opgeheven hoofd, in haar menigte, in vreugde! Zeker, bij “en JHWH” staat de zakef boven!",
+          "notes": [
+            "De trope zakef (זקיף, rechtop) staat boven het woord ‘JHWH’ in deze tekst."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“Ging voor hen uit overdag.” Tot hier is niet bekend of deze bruid voor hen uit ging of niet, want de accent werd bij “en JHWH” afgebroken. Maar zij was daar, en wie voor hen uit ging, was de hoge oudste, de heer van het huis: hij aan wie de Heilige, gezegend zij Hij, iets toezegde. Wie? Abraham, zoals geschreven staat: “Overdag zal JHWH Zijn goedertierenheid gebieden” (Psalm 42:9), en er staat geschreven: “Als Mijn verbond van dag en nacht niet is” (Jeremia 33:25). Een dag waarin alle dagen zijn begrepen: een dag die zeker boven alle andere dagen is! Daarom wordt het “overdag” genoemd en niet “dag”. Daarom: “Ging voor hen uit overdag.” Hij ging overdag, en de bruid ging ’s nachts, zoals geschreven staat: “En ’s nachts in een vuurkolom, om hun licht te geven” (Exodus 13:21): dat is de bruid. Ieder naar wat hem past.",
+          "notes": [],
+          "uncertainties": [
+            "De zin over ‘iets toezeggen’ (אומי) is onzeker; de vertaling volgt de bron."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "En u, metgezellen! “Dag en nacht” zij voor u op elk moment! Zij kusten hem en zegenden hem zoals voorheen, en zij gingen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Zij kwamen bij Rabbi Sjimon en vertelden hem het verhaal. Hij was verbaasd. Hij zei: Hoe passend is het, maar het is niet in de naam opgestegen! Een dunne vlam: wanneer haar licht opstijgt, stijgt zij op voor het moment en dooft direct en zakt weg. En verder: ik zei al, dit licht, waaruit bestond het?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Hij begon en zei: “Zijn nageslacht zal machtig zijn op aarde; het geslacht der oprechten zal gezegend worden” (Psalm 112:2). Wanneer een mens machtig is op aarde, machtig in de Tora, machtig in zijn aanleg, machtig op aarde zeker, dan stijgt zijn licht op en wordt er een grote trek op hem getrokken. Dan: “het geslacht der oprechten zal gezegend worden”: er staat “zal gezegend worden”.",
+          "notes": [],
+          "uncertainties": [
+            "De vorm יברך (yevorakh, passief: gezegend worden) is hier onderwerp van uitleg; de vertaling volgt de bron."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "12",
+          "nl": "Rabbi Abba zei: Maar wij zien kinderen die hoge woorden zeggen, en die na de leiders van de wereld komen! Hij zei tegen hem: Een kind dat een of twee woorden zegt voor het moment, zonder hun bedoeling, daarvan kan men verzekerd zijn dat hij de Tora in Israël zal mogen leren. Maar deze, wiens licht op zijn grondslag blijft staan met volkomen kennis, is dat niet zo?! En bovendien: de Heilige heeft een verlangen om in deze tappoeach (תפוח, appel) te wandelen! Gelukkig is zijn deel!",
+          "notes": [
+            "Het woord תפוח (tappoeach, appel) verwijst naar Hooglied 2:3; de uitleg speelt op die verwijzing."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצא ב",
+            "occurrence": 1,
+            "paragraph": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "192a",
+      "title": "III 192a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Gelukkig zijn jullie, rechtvaardigen, zoals geschreven staat: “Zo zal het overgebleven ontkomene van het huis van Juda weer wortel schieten naar beneden en vrucht dragen naar boven” (Jesaja 37:31). Wortel naar beneden: zoals mijn vader, die van de wereld is heengegaan, en die een wortel beneden is in de academie van het firmament. Vrucht naar boven: in de hoge academie. Hoe goed is de wortel en de vrucht! En als ik de Heilige, gezegend zij Hij, niet zou aanklagen omdat Hij verlangt in hem te wandelen, zou niemand over hem kunnen heersen! Maar mogelijk wil zijn moeder geen verdriet over hem zien! En zo was het:",
+          "notes": [],
+          "uncertainties": [
+            "De zin over ‘aanklagen’ (לא אהא מקטרגא) is onzeker; de vertaling volgt de bron letterlijk."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Hij stuurde boden naar Bileam, de zoon van Beor, in Petora, dat aan de rivier ligt, in het land van zijn volk, om hem te roepen en te zeggen: Zie, er is een volk uit Egypte gekomen; zie, het bedekt het oppervlak van het land, en het zit tegenover mij. Hier zijn achtentwintig woorden, tegenover de achtentwintig treden van de tovenaars van Tsipor (de vogel). En er is iets om te overwegen! Wie met Bileam wilde spreken en zich met hem wilde verenigen, waarom stuurde hij meteen, voordat hij bij hem kwam, woorden in de uitdrukkelijke zin? Want hij zegt: “Zie, een volk is uit Egypte gekomen; en nu, kom, vloek hen voor mij” (Numeri 22:11). Hij had zich eerst met hem moeten verenigen, hem moeten vleien en omkopen, en daarna zijn woorden moeten meedelen?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Maar Rabbi Josi zei: Hieruit blijkt dat Balak de wil kende van die goddeloze, die altijd met grote woorden geëerd wilde worden, en die alleen verlangen had wanneer hij kwaad deed. Balak beoefende waarzeggerijen en maakte toverkunsten, en bereidde de vogel. En hij wist dat de treden van Mozes hoog en kostbaar waren. Hij oefende zijn toverkunst en deed zijn waarzeggerij, en hij wist dat de treden van Bileam tegenover hen stonden. Direct: “En hij stuurde boden naar Bileam, de zoon van Beor” (Numeri 22:5).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Petora is de naam van de plaats, zoals u zegt: “uit Petor van Aram-Naharaïm om u te vervloeken” (Deuteronomium 23:5). Waarom wordt het zo genoemd? Omdat geschreven staat: “Die een tafel dekken voor Gad” (Jesaja 65:11), en de tafel (patora) daar elke dag werd gedekt. Want dat is de orde van de kwade kanten: zij dekken voor hen een tafel met spijs en drank, en zij verrichten toverkunsten en branden wierook voor de tafel, en daar verzamelen zich alle onreine geesten, en zij maken hun bekend wat zij verlangen. En alle tovenaars en waarzeggers van de wereld waren bij die tafel. Daarom wordt de naam van die plaats Petora genoemd, want zo noemen zij in Aram-Naharaïm de tafel: patora:",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Hij begon en zei: “En u zult een tafel maken van acaciahout, enzovoort” (Exodus 25:23), en er staat geschreven: “En u zult op de tafel het toonbrood leggen, enzovoort” (Exodus 25:30). Al die heilige vaten wilde de Heilige, gezegend zij Hij, voor Zich laten maken, om de heilige Geest van boven naar beneden te trekken. Die goddeloze Bileam richtte het zo in voor de andere kant. En hij richtte een tafel en brood in, dat onrein brood wordt genoemd, zoals gezegd, want zo volgt de andere kant het heilige, zoals een aap de mensen volgt. En koning Salomo riep uit en zei: “Want wat kan de mens doen die na de koning komt, namelijk wat men reeds gedaan heeft?” (Prediker 2:12). En dit vers is al genoemd.",
+          "notes": [],
+          "uncertainties": [
+            "‘Onrein brood’ vertaalt לחם מגואל; de bron gebruikt het woord ook in de betekenis van bezoedeld."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Kom en zie: er staat geschreven: “JHWH, toen U uittrok uit Seïr, toen U marcheerde uit het veld van Edom, beefde de aarde, enzovoort” (Richteren 5:4). Op het moment dat de Heilige, gezegend zij Hij, de Tora aan Israël wilde geven, ging Hij en bood haar aan de kinderen van Esau aan, en zij namen haar niet aan, zoals u zegt: “JHWH kwam van Sinaï en verscheen voor hen uit Seïr” (Deuteronomium 33:2). En zij wilden haar niet ontvangen. Hij ging naar de kinderen van Ismaël, en zij wilden haar niet ontvangen, want er staat geschreven: “Hij verscheen van de berg Paran.” Toen zij niet wilden, wendde Hij zich tot Israël. Zo hebben wij geleerd. Nu is er een vraag! Want wij hebben geleerd dat er geen zonde is wanneer iemand nauwkeurig is in de fijnheden van de Tora en zijn vragen stelt om de woorden te verhelderen! Dit vers is niet opgelost, en er is een vraag! Toen de Heilige naar Seïr ging, aan wie van hun profeten werd Hij geopenbaard? En toen Hij naar Paran ging, aan wie van hun profeten werd Hij geopenbaard? Als u zegt dat Hij aan allen werd geopenbaard, dan hebben wij dat nooit elders gevonden, behalve bij Israël alleen en door de hand van Mozes! En er is gezegd dat het vers zo had moeten luiden: “JHWH kwam naar Sinaï en verscheen voor hen uit Seïr, en verscheen op de berg Paran”? Wat is “van Seïr voor hen” en wat is “van de berg Paran”? Alles is te weten en te overwegen! Ik heb gevraagd, en ik heb niet gehoord en niet geweten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Toen Rabbi Sjimon kwam, kwam hij en vroeg de zaak zoals voorheen. Hij zei tegen hem: Deze vraag is al beantwoord! “JHWH kwam van Sinaï”, zoals u zegt: “Zie, Ik kom tot u in een dichte wolk” (Exodus 19:9). En hij kwam van Sinaï en werd aan hen geopenbaard.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "192b",
+      "title": "III 192b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“En verscheen voor hen uit Seïr”: omdat de kinderen van Seïr hadden gezegd dat zij het niet wilden ontvangen, daardoor liet Hij Israël licht stralen en voegde Hij licht aan hen toe en gaf Hij veel liefde! Zo ook: “Hij verscheen en liet Israël licht stralen van de berg Paran.” Omdat de kinderen van Paran hadden gezegd dat zij het niet wilden ontvangen, daardoor kreeg Israël meer liefde en meer licht, zoals het hoort!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "En wat u vroeg: door wiens hand werd Hij aan hen geopenbaard? Dat is een hoog geheim, en het woord is door u geopenbaard!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "De Tora komt voort uit het hoge geheim van het hoofd van de verborgen Koning. Toen zij bij de linkerarm kwam, zag de Heilige, gezegend zij Hij, in die arm kwaad bloed dat zich daar vermeerderde. Hij zei: “Ik moet die arm zuiveren en witmaken. Anders zal hij U bezoedelen; dat kwade bloed zal alles bevlekken. Maar ik moet van hier al die vlek verwijderen.” Wat deed Hij? Hij riep Samaël, en hij kwam voor Hem en zei tot hem: “Verlangt u naar Mijn Tora?” Hij zei: “Wat is erin geschreven?” Hij zei tot hem: “Gij zult niet doodslaan”, en de Heilige sprong naar de plaats die nodig was. Hij zei: “Dat zij verre! Deze Tora is van U, en van U zal zij zijn! Ik verlang deze Tora niet!” Hij antwoordde en smeekte voor Hem. Hij zei: “Meester van de wereld! Als U haar aan mij geeft, dan zal al mijn heerschappij worden tenietgedaan! Want mijn heerschappij is over het doden, en er zullen geen offers zijn. En mijn heerschappij is over de ster van Mars. Als dat zo is, dan wordt alles uit de wereld tenietgedaan! Meester van de wereld: neem Uw Tora terug, en laat mij daarin geen deel of erfenis hebben! Maar als het U behaagt: hier zijn de mensen, de kinderen van Jakob, toon het hun!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En hij dacht dat dit van de berg over hen gezegd was. Dit is “en verscheen voor hen uit Seïr”: uit Seïr zelf kwam licht voor Israël. Samaël zei: “Zeker, als de kinderen van Jakob dit ontvangen, zullen zij uit de wereld verdwijnen en nooit meer heersen!”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Hij antwoordde hem vele malen en zei dit. En Hij zei tot hem: “U bent de eerstgeborene, en het past u!” Hij zei tot Hem: “Laat hem mijn eerstgeboorterecht hebben! Zie, het is aan hem verkocht, en ik heb het erkend.” Hij zei tot hem: “Aangezien u er geen deel aan wilt hebben, zult u er helemaal van worden weggenomen!” Hij zei: “Goed!” Hij zei tot hem: “Aangezien het zo is, geef mij raad hoe ik het zal doen dat de kinderen van Jakob het aannemen, zoals u zei?” Hij zei: “Meester van de wereld! Ik moet hen omkopen! Neem licht van het licht van het heer van de hemel, en geef het aan hen. En daarmee zullen zij het aannemen. En de mijne zal eerst zijn!” Hij nam het licht dat hem bedekte van hem af en gaf het om het aan Israël te geven. Dit is wat geschreven staat: “En verscheen voor hen uit Seïr”: uit Seïr zelf, dat is Samaël, zoals geschreven staat: “De bok zal op hem al hun ongerechtigheden dragen” (Leviticus 16:22). “Voor hen”: voor Israël.",
+          "notes": [],
+          "uncertainties": [
+            "‘Het heer van de hemel’ vertaalt חילי שמיא (de hemelse heirscharen); de bron is hier verkort."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Toen dit was weggenomen en het kwade bloed uit de linkerarm was overgebracht, keerde Hij zich naar de rechterarm. Hij zag daarin hetzelfde. Hij zei: “Zo moet ik ook dit kwade bloed uit de arm zuiveren.” Hij riep Rahav. Hij zei tot hem: “Verlangt u naar Mijn Tora?” Hij zei tot Hem: “Wat is erin geschreven?” Hij sprong naar hem en zei: “Gij zult geen overspel plegen.” Hij zei: “Wee, als deze erfenis mij door de Heilige, gezegend zij Hij, wordt toebedeeld! Een kwade erfenis, waardoor mijn hele heerschappij zal worden tenietgedaan! Want ik heb de zegen van het water genomen, de zegen van de vissen van de zee, zoals geschreven staat: ‘Wees vruchtbaar en word talrijk, enzovoort’, en er staat geschreven: ‘Ik zal hem vruchtbaar maken en hem talrijk maken, enzovoort’ (Genesis 17:20), en er staat geschreven: ‘En hij zal een wilde ezel van een mens zijn’ (Genesis 16:12).” Hij begon te smeken voor zijn meester. Hij zei tot Hem: “Meester van de wereld! Twee zonen zijn uit Abraham voortgekomen: zie, de zonen van Isaak! Geef ze hun, en laat ze hun zien!” Hij zei tot hem: “Ik kan niet, want u bent de eerstgeborene, en het past u!” Hij begon tot Hem te smeken en zei: “Meester van de wereld! Mijn eerstgeboorterecht zal het zijne zijn! En dit licht, dat ik daarvoor geërfd heb, neem het en geef het hun!” En zo deed Hij. Dit is wat geschreven staat: “Hij verscheen van de berg Paran.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Waarom staat er bij Samaël “stralen”, en bij Rahav “verscheen”? Maar Hij nam uit dat licht dat van Samaël was afgenomen een zwaard en doden, om te doden naar het oordeel en te doden zoals het hoort. Dit is wat geschreven staat: “en het zwaard van uw trots” (Deuteronomium 33:29), hoewel het niet van u was. En Hij nam van die zegen die van Rahav was afgenomen een klein deel, zoals iemand een weinig van hun zegen geeft om vruchtbaarheid en vermenigvuldiging te maken. Daarom staat er “hij verscheen van de berg Paran” en niet “stralen”.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Toen Hij deze gaven voor Israël had genomen van die grote heersers, kwam Hij en riep hen allen…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261529,
+            "revision": 2971943,
+            "section": "דף קצב ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        }
+      ]
+    }
+  ]
+}
