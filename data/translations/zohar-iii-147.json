@@ -1,0 +1,1344 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 3,
+  "chapters": [
+    {
+      "id": "213a",
+      "title": "III 213a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "En JHWH sprak tot Mozes en zei: Pinchas, zoon van Elazar, enzovoort (Numeri 25:10-11). Rabbi Elazar opende en zei: “Hoor, mijn zoon, de tucht van uw vader, en verwerp de leer van uw moeder niet” (Spreuken 1:8). “Hoor, mijn zoon, de tucht van uw vader” – dat is de Heilige, gezegend zij Hij. “En verwerp de leer van uw moeder niet” – dat is Knesset Jisraël. Wat is “de tucht van uw vader”? Tucht – dat is de Tora, waarin zoveel terechtwijzingen en zoveel straffen zijn, zoals er staat: “Want de tucht van JHWH, mijn zoon, veracht niet, en word niet moe van zijn terechtwijzing” (Spreuken 3:11).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Want wie zich in deze wereld met de Tora bezighoudt, voor hem worden daardoor vele poorten geopend naar die andere wereld, vele lichten. Op het moment dat hij uit deze wereld vertrekt, gaat zij voor hem uit en langs alle poortwachters, roept en zegt: “Opent de poorten, dan zal een rechtvaardig volk binnenkomen” (Jesaja 26:2). “Richt tronen in voor Zo-en-zo, de dienaar van de koning.” Er is geen vreugde voor de Heilige, gezegend zij Hij, behalve bij wie zich met de Tora bezighoudt. Des te meer de mens die ’s nachts opstaat om zich met de Tora bezig te houden, want alle rechtvaardigen in de tuin van Eden luisteren naar zijn stem, en de Heilige, gezegend zij Hij, bevindt zich tussen hen, zoals uitgelegd is bij: “U die in de tuinen woont, de metgezellen luisteren naar uw stem; laat mij die horen” (Hooglied 8:13).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Sjimon zei: Dit vers bevat een geheim van wijsheid! “U die in de tuinen woont” – dat is Knesset Jisraël, die in de ballingschap bij Israël is en met hen meegaat in hun benauwdheden. “De metgezellen luisteren naar uw stem; laat mij die horen” – alle hogere legers luisteren naar uw stem, naar de stem van uw lofzang in de ballingschap. “Laat mij horen” – zoals er staat: “Laat mij uw gedaante zien, laat mij uw stem horen” (Hooglied 2:14). “Laat mij de stem horen” van die metgezellen die zich met de Tora bezighouden! Want er is geen lofzang vóór hen zoals die van wie zich met de Tora bezighouden!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Sjimon zei: Als het ware, al wie het verdiend heeft zich vanaf het midden van de nacht met de Tora bezig te houden, en die bij de koningin komen wanneer het licht wordt, om het aangezicht van de koning tegemoet te treden – die wordt sterk en erft de Sjechina! En niet alleen dat, maar er rust op hem een draad van genade, zoals wij uiteengezet hebben.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Kom en zie: al wie het verdiend heeft sterk te worden in de Sjechina, moet zichzelf bewaren met de woorden die aan haar gehecht zijn. Wie zijn dat? Die het heilige teken niet met leugens bedriegt, zoals een vrouw van een vreemde god. En al wie zichzelf bewaart – als het ware houdt Knesset Jisraël zich aan hem vast en bewaart hem, en zij gaat hem voor met vrede. En des te meer als hij het verdient en dit verwerft! Rabbi Sjimon zei: Israël leek op dat moment uitgeroeid te worden, tenzij Pinchas deze daad vooraf was gegaan en de toorn had doen bedaren. Hiervan staat geschreven: “Pinchas, zoon van Elazar, zoon van Aäron de priester, heeft afgewend, enzovoort” (Numeri 25:11).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Een andere uitleg: “Pinchas, zoon van Elazar, enzovoort.” Rabbi Sjimon zei: Een zoon van twee malen komt om een verloren zaak te voltooien. Rabbi Sjimon zei: Deze mens die een gilgul van de ziel ondergaat en het niet verdient daarin vervolmaakt te worden – die is als iemand die de waarheid van de koning bedriegt! En ik lees over hem dit vers: “Of hij heeft iets verloren gevonden, en liegt erover, en zweert vals” (Leviticus 5:22). “En hij liegt erover” – het was beter voor hem dat hij niet geschapen was!",
+          "notes": [],
+          "uncertainties": [
+            "“ben ben tree zemanim” is letterlijk “zoon van twee keer”; de bedoelde betekenis (een ziel die twee keer incarneert) is niet zeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Wij hebben geleerd: Een volmaakt rechtvaardige wordt niet verstoten, maar een rechtvaardige die niet volmaakt is, wordt verstoten. Wie is de volmaakt rechtvaardige, en wie is de rechtvaardige die niet volmaakt is? Wordt degene die niet in de vervulling volmaakt is “rechtvaardige” genoemd? Maar de “volmaakt rechtvaardige” is bekend: hij heeft geen kromme gilgulim ondergaan, en in zijn erfdeel zijn bouwlieden werkzaam die muren oprichten, putten graven en bomen planten. De “rechtvaardige die niet volmaakt is” – dat zijn bouwlieden in een ander erfdeel; hij graaft er putten en het gaat verloren. Hij legt de fundamentstenen weer zoals voorheen en werkt eraan, maar weet niet of iets van hem blijft bestaan. Van zijn kant wordt hij goed en rechtvaardig genoemd; van de kant van dat erfdeel is het niet zo. Voor iemand wiens bouwwerk mooi lijkt om te zien: hij kijkt naar de fundering en ziet dat er van alle kanten scheefheid in is gezakt. Het gebouw is pas af wanneer hij het afbreekt en het weer opbouwt zoals voorheen. Van de kant van dat gebouw van hem blijkt het goed en mooi te zijn.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "(Dit blad bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף ריג א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "213b",
+      "title": "III 213b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Van de kant van de fundering is het slecht en krom. Daarom wordt het werk niet volmaakt genoemd, en het gebouw niet volmaakt. Daarom wordt hij “de rechtvaardige die niet volmaakt is” genoemd en wordt hij verstoten. Daarover staat: “Wanneer de goddeloze de rechtvaardige verslindt die rechtvaardiger is dan hij” (Habakuk 1:13).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie: wie ijvert voor de heilige naam van de Heilige, gezegend zij Hij – ook als hij het grote niet verdient en er niet geschikt voor lijkt, wordt verlicht en opgenomen! Pinchas was op dat moment niet geschikt voor het ambt, maar omdat hij ijverde voor de naam van zijn Heer, kwam alles tot rust, steeg alles op en werd alles in hem hersteld, en hij verdiende het hoge priesterschap te bedienen. Vanaf dat moment is Pinchas, zoon van Elazar, zoon van Aäron de priester, degene die de twee treden voltooide omdat hij ijverde voor de naam van zijn Heer; wat krom was, werd hersteld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Jehoeda opende en zei: “Behoed mijn ziel, want ik ben vroom; red uw dienaar, enzovoort” (Psalm 86:2). Het slot van het vers moet men bestuderen, en daarna het hele vers. Het slot luidt: “die op u vertrouwt” (het woord “elecha”, tot u). Had er niet “bach”, in u, moeten staan? Wat betekent “die op u vertrouwt”? Maar als het ware verzekert David Hem dat hij de helft van de nacht niet in slaap zal doorbrengen, zoals er staat: “Om middernacht sta ik op om u te loven” (Psalm 119:62). Had er niet “ik ben opgestaan” moeten staan? Maar: ik zal opstaan en mij voor altijd aan u hechten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "“Behoed mijn ziel” – had het niet “behoed” (gebiedende wijs) moeten zijn? Hebben wij niet geleerd dat er in de Tora geen letter is die geen hoge en kostbare geheimen bevat? “Behoed” – hij spreekt tot de Heilige, gezegend zij Hij! Behoed het deel waaraan een ziel verbonden is. Want wanneer een ziel uit deze wereld vertrekt, komt zij om de komende wereld te erven. Als zij verdienstelijk is, gaan vele hogere krachten naar buiten om haar te ontvangen, te bewaken en haar binnen te leiden in de verblijfplaats die haar past; en deze hee bewaart haar om zich met haar te verenigen op de nieuwe maan en de sabbatten. Als zij niet verdienstelijk is, komen vele zuivere wachters bijeen om haar te ontvangen, en stoten haar naar buiten. Wee die ziel die leeg rondgeslingerd wordt als een steen in een slinger! Daarover staat geschreven: “De ziel van uw vijanden zal Hij slingeren in de holte van de slinger” (1 Samuël 25:29). David deed zijn verzoek bij de Heilige, gezegend zij Hij, en zei: “Behoed mijn ziel” – dat zij niet naar buiten gestoten wordt; en wanneer zij bij u komt, zullen de poorten voor haar geopend worden en zult u haar voor u aannemen.",
+          "notes": [
+            "Hee is de letter hee."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Want ik ben vroom” – wordt iemand dan vroom genoemd? Rabbi Jehoeda zei: Ja! Zoals er staat: “De trouwe goedertierenheden van David” (Jesaja 55:3). Daarom: “Behoed mijn ziel”, opdat u haar niet laat weggaan. Rabbi Jitschak zei: Elk mens die een aandeel heeft in de rechtvaardige, zal dit land erven, zoals er staat: “En uw volk, zij allen zijn rechtvaardigen, enzovoort” (Jesaja 60:21). En deze rechtvaardige wordt vroom genoemd. David zei: “Omdat ik mij aan deze plaats heb vastgehouden, ben ik vroom! En daarom: behoed mijn ziel, opdat zij zich aan u hecht.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Chijja opende: “Hij stelde het als getuigenis in Jozef, zijn naam, enzovoort” (Psalm 81:6). Men heeft uitgelegd dat hij de zeventig talen leerde, en bovendien de heilige taal, zoals er staat: “Een taal die ik niet kende, hoor ik” (Psalm 81:6). Maar wat is “getuigenis”? Kom en zie: toen de vrouw van Potifar zich met dat woord aan hem vastklampte, deed Jozef alsof hij haar taal niet begreep. En zo elke dag, tot dat laatste moment, waarvan geschreven staat: “en zij greep hem bij zijn kleed” (Genesis 39:12). Wat betekent “en zij greep hem”? Maar omdat hij zichzelf deed alsof hij de taal niet kende. En de heilige geest riep tegen hem: “Om u te bewaren voor de vreemde vrouw, voor de vreemdelinge die vleiende woorden spreekt” (Spreuken 7:5). Wat leert ons dat? Maar wie zichzelf daarvan bewaart, hecht zich aan de Sjechina en houdt vast aan dat “getuigenis”. En wat is dat? De hee die erbij is gevoegd, zoals er staat: “Een getuigenis stelde Hij in Jozef, zijn naam”. Zo ook hier: de jod is aan Pinchas toegevoegd (Numeri 25:11), omdat hij ijverde met deze.",
+          "notes": [
+            "De hee is de letter hee en de jod de letter jod; de bron verbindt de letters met de naam. Met “deze” in de laatste zin wordt de ijver of de daad bedoeld; de bron noemt het niet expliciet."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Jisa opende en zei: “Aan de rivieren van Babel zaten wij, ook weenden wij, toen wij aan Zion dachten” (Psalm 137:1). Het had “aan Jeruzalem” moeten zijn! Zoals er staat: “Als ik u vergeet, Jeruzalem, dan vergete mijn rechterhand” (Psalm 137:5)! Wat betekent “toen wij aan Zion dachten”? Bij iemand die een kostbaar en mooi paleis had, kwamen rovers en verbrandden het. Wiens smart is dat? Is het niet de smart van de heer van het paleis? Zo ook hier: de Sjechina woont in de ballingschap. Wiens smart is dat? Is het niet die van de rechtvaardige? En zij vergaat, zoals uitgelegd is bij: “De rechtvaardige vergaat” (Jesaja 57:1) – vergaat werkelijk. Zo ook hier: “toen wij aan Zion dachten” – wanneer wij denken aan haar smart over haar vereniging – het is haar smart.",
+          "notes": [
+            "Het woord “et” (vóór Jeruzalem) is het markeringswoord voor het lijdend voorwerp."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Jisa zei: Wie de naam van zijn Heer met dit eert en dit bewaart, verdient dat zijn Heer hem boven alles eert! Waaruit blijkt dat? Uit Jozef, van wie geschreven staat: “En hij deed hem rijden op zijn tweede wagen” (Genesis 41:43), en er staat: “En hij stelde hem over het hele land Egypte” (Genesis 41:43).",
+          "notes": [
+            "“Dit” verwijst naar het voorgaande en is in de bron niet nader aangeduid."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריג ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "(Dit blad bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף ריג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "214a",
+      "title": "III 214a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "En niet alleen dat, maar toen Israël de zee overstak, ging de kist van Jozef als eerste naar binnen, en de wateren bleven niet op hun plaats voor hem staan. Daarover staat geschreven: “De zee zag het en vluchtte” (Psalm 114:3). Wat betekent “en vluchtte”? Maar “zag” betreft degene van wie geschreven staat: “en hij vluchtte en ging naar buiten” (Genesis 39:12).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie: hij verdiende eer in zijn leven en verdiende eer in zijn dood. Waarom in zijn leven? Vanwege die tijd, toen hij niet verlangde zich aan haar te hechten, zoals er staat: “Maar hij weigerde en zei tegen de vrouw van zijn heer” (Genesis 39:8), en er staat: “Hij luisterde niet naar haar, om bij haar te liggen, om bij haar te zijn” (Genesis 39:10). Daarom verdiende hij in deze wereld. Omdat er geschreven staat: “zij greep hem bij zijn kleed”, en er staat: “hij vluchtte en ging naar buiten” – verdiende hij, nadat hij de hoge voorhang binnenging, en zo werd het hem getoond. Het zijne ontving hij in deze wereld, en het zijne ontving hij in de andere wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Pinchas verdiende in deze wereld en verdiende de komende wereld. Hij verdiende een langer leven dan allen die uit Egypte trokken, en hij verdiende het hoge priesterschap – hijzelf en al zijn nakomelingen na hem. Als men zegt dat hij het priesterschap niet verdiend had voordat hij deze daad verrichtte – nee! Want dat sommigen zeggen dat hij het eerder niet verdiende, is niet zo! Maar hoe verklaren wij “omdat hij ijverde voor zijn Elohim” (Numeri 25:13)? Het lijkt erop dat door deze daad het priesterschap verkregen werd wat er daarvoor niet was. Kom en zie! Elke priester die een mens doodt, wordt zijn priesterschap voor eeuwig ontnomen, want die trede van hem wordt zeker van hem afgenomen. Pinchas zou volgens het recht uit het priesterschap gesloten zijn. Maar omdat hij ijverde voor de Heilige, gezegend zij Hij, moest het priesterschap hem voor eeuwig worden toegekend, hemzelf en zijn nakomelingen na hem, voor alle generaties.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Jitschak zei: Kom en zie! Pinchas is een afdruk boven en een afdruk beneden, al voordat hij in de wereld kwam, want hij werd meegeteld bij hen die uit Egypte trokken.",
+          "notes": [
+            "“Afdruk” vertaalt het woord “rasjim” (inprenting, merk)."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Rabbi Elazar, Rabbi Josi en Rabbi Chijja liepen in de woestijn. Rabbi Josi zei: Wat er over Pinchas geschreven staat: “Zie, Ik geef hem Mijn verbond van vrede” (Numeri 25:12) – vrede van de engel des doods, die nooit macht over hem heeft gekregen en niet door zijn oordeel getroffen werd. Als men zegt dat hij niet stierf – zeker stierf hij niet zoals de andere mensen; hij leefde lang, langer dan alle mensen van zijn geslacht, omdat hij aan dit hoge verbond vasthield. En toen hij uit de wereld vertrok, vertrok hij met een hoog verlangen en met zijn schone hechting, weg van de andere mensen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Elazar opende en zei: “En Hij liet mij zien Jozua, de grote priester, staande voor de engel van JHWH, enzovoort” (Zacharia 3:1). Kom en zie! Wee die mensen die niet letten op de eer van hun Heer, terwijl elke dag een herold op hen roept en zij er geen aandacht aan schenken. Komt een mens om de geboden van de Tora te beschouwen, dan staan er vele pleitbezorgers die over hem ten goede getuigen! Komt een mens en overtreedt hij de geboden van de Tora, dan zijn het de daden die tegen hem aanklagen voor het aangezicht van de Heilige, gezegend zij Hij.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Jozua was de grote priester, en men heeft het uitgelegd. Wat staat er over hem geschreven? “En de satan stond aan zijn rechterhand om hem aan te klagen” (Zacharia 3:1). Als dit met hem zo is, hoeveel te meer bij de andere mensen die niet letten op de eer van hun Heer! Zie wat er geschreven staat: “En Jozua droeg vuile kleren” (Zacharia 3:3), en men heeft het uitgelegd. Maar “vuile kleren” zijn zeker de kleren waarmee de geest in die wereld bekleed wordt! Gelukkig het lot van wie zijn kleren in die wereld gereed en volmaakt heeft! En er is al gezegd: al wie naar de Gehinnom wil gaan – welke kleren trekt men hun aan? Wat staat hier geschreven: “En Jozua droeg vuile kleren en stond voor de engel.” Wie is die engel? Dat is de engel die over de Gehinnom gesteld is, en over wie die kleren ziet die men draagt. Totdat een stem antwoordde en zei: “Neem de vuile kleren van hem af” (Zacharia 3:4). Hieruit moet men opmerken dat de slechte daden die de mens doet, hem die vuile kleren zijn.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“En Hij zei tot hem: Zie, Ik heb uw ongerechtigheid van u weggenomen, en Ik kleed u met feestgewaden” (Zacharia 3:4). Ik zal hem andere, gereedgemaakte kleren aantrekken, waarin de mens de glans van de eer van zijn Heer aanschouwt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Kom en zie, zo ook Pinchas! Hij vertrok niet uit de wereld voordat er voor hem andere kleren van de geest gereed gemaakt werden; daarmee genoot hij in de komende wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "(Dit blad bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף ריד א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "214b",
+      "title": "III 214b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "In één moment trok hij deze uit en trok die aan, om te bevestigen wat geschreven staat: “Zie, Ik geef hem Mijn verbond van vrede” (Numeri 25:12).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Terwijl zij liepen was de zon heet, en zij gingen zitten in de schaduw van een rots in de woestijn. Rabbi Elazar zei: “Zeker is de schaduw de vreugde van de ziel!” Rabbi Chijja zei tot Rabbi Elazar: “Over deze dagen, van Rosj Hasjana tot de laatste dag van het Loofhuttenfeest – ik wil erop staan!” Rabbi Elazar zei: “Het is al gezegd, en de metgezellen zijn erdoor gewekt.” Rabbi Chijja zei: “Zeker is het zo! Maar ik heb van het hoge heilige licht een woord erover gehoord.” Hij zei tegen hem: “Zeg dat woord!” Hij zei: “Nog niet, voordat ik erop sta!”",
+          "notes": [],
+          "uncertainties": [
+            "de bron heeft “ad lo kaimna bo”; de bedoeling van “voordat ik erop sta” is niet zeker (mogelijk: voordat ik erover begin)."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Elazar zei: Hoewel de metgezellen het woord uitgelegd hebben en het goed is, is de orde van deze dagen een geheim van wijsheid, verborgen tussen de oogst van het veld! Kom en zie: het is gezegd dat de orde van de eenmaking, alles in één, hoe het was, en het is gezegd. Hij begon en zei: “JHWH heeft de arm van zijn heiligheid ontbloot” (Jesaja 52:10). Dit is de ene arm waaraan het hulpgeroep hangt, waaraan de wraak hangt, waaraan de verlossing hangt. En waarom? Om Knesset Jisraël uit het stof op te richten en haar tot Zich te nemen, om zich met haar als één te verenigen. En wanneer die arm haar tot zich wekt, komt er zoveel vrees in de wereld, totdat die arm onder haar hoofd rust om zich te verenigen, zoals er staat: “Zijn linkerarm is onder mijn hoofd” (Hooglied 8:3). Dan wordt het oordeel verzacht en worden de zonden verzoend. Daarna komt de rechterarm om te omhelzen; dan komt er vreugde in de wereld en lichten alle gezichten. Daarna verenigt zij zich in het lichaam, en dan wordt alles één genoemd, zonder scheiding. Dan is het de volmaaktheid van alles en de vreugde van alles, en men grijpt zeker wat men in andere tijden niet zo vindt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Naar het model hiervan: de orde van deze dagen, van Rosj Hasjana tot de laatste dag van het Loofhuttenfeest! Op Rosj Hasjana wordt de linkerarm opgewekt om de koningin te ontvangen, en dan vreest de hele wereld voor het oordeel. In die tijd moet de wereld volledig berouw hebben voor het aangezicht van de Heilige, gezegend zij Hij. Daarna komt de koningin, en de bewoners van het paleis verlangen op de negende van de maand naar vreugde te bedrijven en in de rivier te baden, om zichzelf te reinigen voor de paring van de koningin. Op de volgende dag – dat is haar paring – wordt de linkerarm onder haar hoofd gelegd, zoals er staat: “Zijn linkerarm is onder mijn hoofd” (Hooglied 8:3). Dan vast Israël voor zijn zonden, en het wordt verzoend, want de hoge moeder laat haar aangezicht stralen naar de koningin bij haar paring. En alle bewoners van het paleis worden verzoend! Want de linkerarm ontvangt haar op deze dag; want het hoofd van de koningin rust op de linkerarm.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Op de eerste dag van het Loofhuttenfeest wordt de rechterarm opgewekt om haar te ontvangen, om haar te omhelzen. Dan komt alle vreugde en lichten alle gezichten! En de vreugde van het heldere water om op het altaar te gieten. En de mensen moeten zich verheugen met allerlei soorten vreugde, want de rechterarm brengt het voort! Op elke plaats waar de rechterarm rust, is vreugde nodig voor alles; dan is er vreugde om te spelen. Daarna, op de achtste dag, is het de vreugde van de Tora! Want dan is het de paring van het lichaam, de paring van alles, zodat alles één wordt. En dit is de volmaaktheid van alles. En dit is zeker de dag van Israël, en hun eigen erfdeel alleen, want er is geen deel voor een ander. Gezegend zijn die Israëlieten in deze wereld en in de komende wereld! Over hen staat geschreven: “Want een heilig volk bent u voor JHWH, uw Elohim, enzovoort” (Deuteronomium 7:6) (Deuteronomium 14:2).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“Pinchas, zoon van Elazar, zoon van Aäron de priester, heeft mijn toorn afgewend van de zonen van Israël, enzovoort” (Numeri 25:11). Rabbi Jehoeda opende: “Gedenk toch: wie is de onschuldige die vergaat, en waar zijn de oprechten uitgeroeid?” (Job 4:7). Daar hebben wij geleerd: wie de regenboog in zijn kleuren ziet, moet zeggen: “Baroech zokher ha-brit” – gezegend zij Hij die het verbond gedenkt – omdat dit het heilige, standvastige verbond is dat de Heilige, gezegend zij Hij, op aarde gesteld heeft, zodat de vloed er niet over komt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף ריד ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "(Dit blad bevat alleen de Zohar, zonder Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף ריד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        }
+      ]
+    },
+    {
+      "id": "215a",
+      "title": "III 215a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Want wanneer de schuldigen in de wereld talrijk zijn, wil de Heilige, gezegend zij Hij, hen verderven. Dan gedenkt Hij de eed die Hij aan de aarde zwoer, waarvan geschreven staat: “Ik zal de aarde niet langer vervloeken” (Genesis 8:21), en “ik zal niet langer slaan” (Genesis 8:21). Dit is de eed, zoals geschreven staat: “zoals Ik gezworen heb na de wateren van Noach” (Jesaja 54:9).",
+          "notes": [
+            "Het woord “lo” (niet) staat in het vers tweemaal."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רטו א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Josi zei: De regenboog komt om de wereld te beschermen. Het is als bij een koning wiens zoon steeds tegen hem zondigt: de koning komt om hem te berispen. De koningin verscheen aan hem in het kostbare gewaad van de koningen. De koning zag haar – de toorn van zijn kind verdween en hij verheugde zich over haar, zoals er staat: “En Ik zal het zien om het eeuwige verbond te gedenken” (Genesis 9:16). Daarom verschijnt de regenboog in de wereld alleen in de kostbare gewaden van de koningen. En op het moment dat er een rechtvaardige in de wereld is, is hij het verbond dat het verbond bevestigt, en beschermt hij de wereld. Is er geen rechtvaardige, dan is er de regenboog om te verschijnen! Want de wereld zou vergaan – behalve vanwege deze regenboog!",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רטו א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Elazar zei: Deze regenboog kleedt zich nooit anders dan in het gewaad van de eerste aartsvaders: groen, rood en wit. Groen – dat is het gewaad van Abraham; dit gewaad werd gekleurd toen Ismaël eruit voortkwam. Rood – dat is de kleur van Isaak, die rood werd en gekleurd werd toen Esau eruit voortkwam. En dat rood reikte naar beneden tot de ster Mars, waaraan Esau zich verbond. Wit – dat is het goede gewaad van Jakob, want zijn aangezicht is nooit veranderd, tot in eeuwigheid.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רטו א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Rabbi Abba zei: Het is goed! Maar zo heeft de Heilige Lamp gezegd: Wit – dat is Abraham, die wit werd door het witte vuur van het licht. Rood – dat is Isaak, zeker. Groen – dat is Jakob, die tussen de twee kleuren staat; en over Jakob staat geschreven: “Nu zal Jakob niet beschaamd worden, en nu zal zijn gelaat niet bleek worden” (Jesaja 29:22), want zijn bed was volmaakt. Zo is het: “Nu zal Jakob niet beschaamd worden” – om te verschijnen in de rode kleur, zoals Isaak, uit wie Esau voortkwam; en “nu zal zijn gelaat niet bleek worden” – zoals Abraham, om te verschijnen in de witte kleur, uit wie Ismaël voortkwam. Maar hij nam de kleuren om zich mee te tooien, over zijn aartsvaders. En in deze gewaden kleedt de regenboog zich wanneer hij voor de koning verschijnt.",
+          "notes": [
+            "“De Heilige Lamp” is een eretitel in de bron, die in de Zohar-traditie op Rabbi Sjimon bar Jochai slaat."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רטו א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Raja Mehemna zei tot hem: Goed gezegd! Maar omdat Elia, die Pinchas is, ijverde voor het verbond, moet men daarover veel nieuws zeggen, want deze pericoop is in de Tora op zijn naam geschreven, en over hem is gezegd: “Ik ben vol ijver geweest” (1 Koningen 19). Er zijn twee ijveringen: één in de Sjaddai van boven, en de tweede in de Sjaddai van beneden. Daarom maakte hij twee eden met het dubbele “lo” (niet).",
+          "notes": [
+            "De bron geeft alleen 1 Koningen 19 aan; het precieze vers is niet vermeld."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Jehoeda zei: Wie de regenboog in zijn heldere kleuren ziet, moet “Baroech zokher ha-brit” zeggen. In de ballingschap is hij niet naar behoren helder in zijn kleuren. En niet alleen dat, maar soms is hij een beetje helder, en soms helemaal niet helder. Soms verschijnt hij volledig, en soms niet. Want de regenboog duidt met zijn kleuren op de verdiensten van de priesters, de Levieten en de Israëlieten, wanneer zij zuiver zijn. De regenboog schijnt in zijn kleuren, die er drie zijn.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Sta op, u, Rabbi Josi de Galileeër, en zeg het! Want u sprak mooie woorden in de eerste groep metgezellen: dat de regenboog alleen komt om de wereld te beschermen. Voor de koning: wanneer zijn kind steeds zondigt en de koning de koningin ziet, verdwijnt de toorn van zijn kind, zoals er staat: “En Ik zal het zien om het eeuwige verbond te gedenken” (Genesis 9:16). Daarom verschijnt de regenboog alleen om de wereld te beschermen. En hij verschijnt alleen in het kostbare gewaad van de koningen. En op het moment dat er een rechtvaardige op aarde is, is hij het verbond dat het verbond bevestigt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Zou het dan zijn dat de Heilige, gezegend zij Hij, in de ballingschap van de koningin is verwijderd – en hoe zou de koningin in de ballingschap koninklijke gewaden dragen? Nee! Maar in de ballingschap is zij gekleed in het zwart. En zij zegt: “Kijk mij niet aan, dat ik zwartachtig ben” (Hooglied 1:6). Maar zeker, die regenboog die zich in de ballingschap toont is niets anders dan Metatron, die Sjaddai genoemd wordt. En hij is “de oudste dienaar van zijn huis” (Genesis 24:2), die over al het zijne heerst. En zijn zonen worden “dienaren” van de Heilige, gezegend zij Hij, en de zonen van de koningin “zonen”. Daarom: “hetzij als zonen, hetzij als dienaren.”",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "9",
+          "nl": "In de tijd dat de Tempel verwoest werd, heeft men uitgelegd dat de dienaren hun hoofd bedekten en de mannen van daden verarmden. Zeker worden de “mannen van daden” naar de koningin genoemd, van wie gezegd is: “Vele dochters hebben kracht getoond, maar u hebt hen allen overtroffen” (Spreuken 31:29).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "215b",
+      "title": "III 215b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Kom en zie! Het geheim van het heilige verbond is de jod, die met een hoog merkteken versierd is; en dat is wat voor eeuwig in het verbond getekend staat. En omdat Pinchas ijverde voor het verbond, wordt in zijn naam hier deze letter getekend: Pinchas – de kleine jod. Hij is de jod die het verbond is – zeker die voortkomt uit de hoge heilige jod! Daarom staat hij in volmaakte standvastigheid voor de heilige koning, zodat hij niet uit de wereld verdwijnt. Zo is hij rein van de zonde van Peor, en hij verdwijnt niet uit de wereld. “En waar zijn de oprechten uitgeroeid” (Job 4:7) – dat zijn Nadab en Abihu, die er vanwege hun daad uit de wereld zijn weggenomen.",
+          "notes": [],
+          "uncertainties": [
+            "Het woord “bigineih” (vanwege hem of het) laat open of het op hun daad of op Pinchas slaat. Gekozen is voor “vanwege hun daad”."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Maar als er een rechtvaardige is wiens verdiensten en daden de koningin verlichten, en die haar de gewaden van duisternis uittrekt en haar tooit met de kleurrijke, heldere gewaden van de geheimen van de Tora – wat staat erover geschreven? “En Ik zal het zien om het eeuwige verbond te gedenken.” “En Ik zal het zien” – in de heldere geheimen van de Tora. Want “or” (licht) wordt “RaZ” (geheim) genoemd. Daarover staat geschreven: “Want een gebod is een lamp, en de Tora is licht” (Spreuken 6:23). En over deze geheimen is gezegd: “En Ik zal het zien.”",
+          "notes": [
+            "“Or” (licht) en “raz” (geheim) hebben dezelfde getalswaarde, 207; de bron legt het verband via die getalswaarde."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "3",
+          "nl": "En in die tijd verdween de toorn van zijn kind, en de toorn van de koning bedaarde. De koning zegt tot haar in het gebed van de Amida, terwijl zij voor hem staat: “Wat is uw verzoek? Het zal u gegeven worden; en wat is uw begeerte?” In die tijd vroeg zij om haar verlossing en de verlossing van haar zonen met haar. Daarover staat geschreven: “Mijn ziel zij mij gegeven op mijn verzoek, en mijn volk op mijn begeerte” (Esther 7:3). Maar de regenboog die in de ballingschap in de wereld verschijnt, is gemaakt. Soms verschijnt hij volledig – wanneer haar zonen hun daden zuiveren. En soms is hij niet volledig – wanneer haar zonen hun daden niet zuiveren. (hier ontbreekt tekst)",
+          "notes": [],
+          "uncertainties": [
+            "De bron heeft hier een lacune (“kan chaser”, hier ontbreekt); de tekst is op die plaats niet compleet."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "4",
+          "nl": "(In de bron staat hier geen tekst.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En als het niet was vanwege de jod van Sjaddai, waarvoor Pinchas ijverde, die hem beschermde tegen de stam van Simeon – zij zouden hem doden en uit de wereld verdelgen. Daarom: “Gedenk toch: wie is de onschuldige die vergaat?” (Job 4:7) – dat is Pinchas. “En waar zijn de oprechten uitgeroeid” – de zin is in de bron niet afgemaakt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Diegenen die hun daden voor de koning zuiveren en voor zijn naam ijveren en Hem onder de mensen heiligen – zo heiligen zij Hem boven, onder de machthebbers van de andere volken, en elke machthebber kent Hem bij zijn eigen benaming. Maar Israël is boven geheel bekend onder de naam JHWH, die het leven van alle benamingen is.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "7",
+          "nl": "En elke naam en benaming getuigt van Hem. El getuigt van Hem, want Hij heeft macht over elke el. Daarover staat geschreven: “Ik zou El zoeken” (Job 5:8). El – de Meester van El. Elohim getuigt van Hem, want Hij is de Elohim der elohim. Adonai getuigt van Hem, want Hij is de Adonai der adonim. Zo ook elke naam! Want elke sefira en elke engel heeft een bekende naam, om elke groep bij die naam van zijn koning te laten kennen. Maar Israël is bij Hem bekend door JHWH.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "8",
+          "nl": "En het geheim van het woord: een mens kan voor zijn vader zijn als vele paarden. Zo zijn ook alle Israëlieten zonen van Adam, en elk kind moet voor zijn vader worden als een paard en een ezel om te dragen, en zich onder hem buigen. En dit is het geheim van: “Mens en dier helpt Gij, JHWH” (Psalm 36:7). Wie een zoon van Adam is, maakt zichzelf onder Hem als een dier.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Daarom is het gebod van de Heilige, gezegend zij Hij, in de Tora dat een zwager de vrouw van zijn broer neemt, om een zoon voor zijn broer te verwekken, zodat hij niet uit die wereld verdwijnt. En dit is als het geheim van de kilajim in de tsitsit, waarover gezegd is: “Wat Ik u hier verboden heb, heb Ik u hier toegestaan.” Ik verbood u de kilajim van de wereld – Ik heb u de kilajim van de tsitsit toegestaan. Ik verbood u de vrouw van uw broer – Ik heb u het yibboem toegestaan. Zoals het enten van appel- of palmbomen, soort met soort. En het is verboden een soort op een andere soort te enten. Daarover is gezegd: “Want de mens is een boom van het veld” (Deuteronomium 20:19). En bij het yibboem enten men de ene soort op de andere, opdat de ziel van de overledene niet verloren gaat, en zijn naam niet uit Israël wordt uitgewist.",
+          "notes": [
+            "Kilajim is het verbod op het mengen van soorten; yibboem is het zwagerhuwelijk."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "10",
+          "nl": "En dit is het geheim van de gilgul. Een wiel heeft geen beweging zonder de waterleiding. Zo ook! De waterleiding is het geheim van de vav. Daardoor wordt uit het wiel gilgul. En het geheim van het woord: zoals een wiel geen beweging heeft zonder de waterleiding, zo ook: het wiel is de jod, en het heeft geen beweging zonder de waterleiding, die de vav is. Het yibboem is de hee.",
+          "notes": [
+            "Jod, vav en hee zijn letters; de bron verbindt de woorden galgal (wiel), amat ha-mayim (waterleiding), gilgul en yibboem met deze letters."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "11",
+          "nl": "En dit is Bina: Bina is ben (zoon), Jah. Met de jod schiep Hij de komende wereld; de lange wereld is de vav. Daarom: wie geen zoon heeft, behoort niet tot de zonen van de komende wereld. De zee staat er tegenover, en dat is de jod. En daaruit komt de vav voort tussen hen. En daaruit splitsen zich vele beken, die de wereld omringen, totdat zij terugkeren naar de zee waar zij vandaan kwamen. Daarom zegt de tekst: “Alle beken gaan naar de zee, en de zee wordt niet vol; naar de plaats waar de beken enzovoort” (Prediker 1:7) – totdat zij terugkeren zoals zij voortgekomen zijn.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "12",
+          "nl": "Zo ook: “En de geest keert terug tot de Elohim, die hem gegeven heeft” (Prediker 12:7). Zoals hij gegeven werd, tot volmaaktheid.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטו ב",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        }
+      ]
+    },
+    {
+      "id": "216a",
+      "title": "III 216a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "(Dit blad bevat alleen Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רטז א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Als zij terugkeert in berouw, dat is Bina: ben (zoon), de hoge Jah. De hee klom met de jod tot vijftig, tien keer vijf. Dat is jam, de zee, en Jah. Ben: een beek die uit de zee voortkomt en zich splitst in vele beken, zoals een boom die zich in vele takken uitbreidt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "3",
+          "nl": "Als de volmaakte ziel niet terugkeert zoals zij volmaakt werd, is daarover gezegd: “Daarheen keren zij terug om te gaan” (Prediker 1:7) – zij en alle andere zielen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Zo is ook niet volmaakt in de zoon, als hij geen dochter heeft die deze wereld is, om volmaakt te zijn in deze wereld waarin hij geschapen werd. Daarover staat geschreven: “Dit zijn de geslachten van de hemel en de aarde, toen zij geschapen werden” (Genesis 2:4).",
+          "notes": [
+            "Het woord “behibaram” (toen zij geschapen werden) bevat de letter hee; de bron leest daaruit een verband met de dochter."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“Deze” (elé) – jah-vav: “Zie, God doet al deze dingen tweemaal, driemaal met de mens” (Job 33:29). Van de goddelozen is gezegd: “En zo zag ik de goddelozen begraven en heengaan” (Prediker 8:10). Zij hebben zichzelf bedorven, Israëlieten: “Om drie overtredingen van Israël” (Amos 2:6). Nadat zij zichzelf driemaal hadden bedorven en de jah-vav niet verdienden, waarvan gezegd is: “Waar de boom valt, daar zal hij zijn” (Prediker 11:3) – “Om vier zal Ik het niet terugnemen” (Amos 2:6) – dat is de hee. En zij werden in de Gehinnom geoordeeld, door de verwoester van toorn en grimmigheid.",
+          "notes": [],
+          "uncertainties": [
+            "de passage is in de bron verdicht; de verwijzingen naar Amos en de letters zijn onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "6",
+          "nl": "En de gewaden van deze drie letters worden herkend aan de regenboog, die wit, rood en groen is. Wie in het eerste moment komt, is wit. In het tweede is hij rood. In het derde is hij groen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Omdat in Jakob de letters zijn samengevoegd, en de boom geworteld, geplant en vermenigvuldigd werd en goede vrucht bracht – “Nu zal Jakob niet beschaamd worden, en nu zal zijn gelaat niet bleek worden” (Jesaja 29:22) – om zijn wagen te worden in de boze aandrift, die de slang is, en alle soorten kwade dieren. Daarom: “En hij worstelde met de engel en overwon” (Hosea 12:5).",
+          "notes": [],
+          "uncertainties": [
+            "onduidelijk is of “zijn wagen” op Jakob of op de boze aandrift slaat."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Omdat de mens “boom” (ilana) genoemd wordt, is dit het geheim. Voor een boom die geplant is op een plek waar hij geen vrucht draagt – wat doet men? Men rukt hem uit en plant hem op een andere plaats. Daarom hebben de meesters van de Misjna uitgelegd dat iemand niet geacht wordt onvruchtbaar te zijn, totdat hij naar het land Israël gaat en daar met een vrouw geplant wordt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Zo ook de rechtvaardige die van plaats naar plaats, van huis naar huis verhuist, alsof hij vele malen in de gilgul komt. En dat is: “en barmhartigheid doende aan duizenden die Mij liefhebben” (Exodus 20:6) – totdat hij volmaakt de komende wereld verdient. Maar voor de schuldigen brengt men hem niet meer dan drie keer.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "10",
+          "nl": "En als hij terugkeert in berouw, wordt van hem gezegd dat ballingschap de schuld verzoent. Daarom hebben de meesters van de Misjna uitgelegd: “Rechtvaardigen keren niet terug tot hun stof.” Het wijst op: “Dan neme hij andere aarde en bepleister het huis” (Leviticus 14:42). “En de mens keert terug tot het stof” (Job 34:15). “En het stof keert terug tot de aarde, zoals het was” (Prediker 12:7). Omdat hij besmet is, en er niets in is dan een kwade vrouw, de boze aandrift, van wie gezegd is: “Een kwade vrouw is een zweer voor haar man.” Wat is het herstel? Hij moet haar wegsturen, en hij zal genezen. Want zij veroorzaakte dat “hij de mens verdreef” (Genesis 3:24). “De mens” – dat is de ziel. “Hem” – het woord “et”, de partner van Adam. “Als een vogel die van zijn nest zwerft, zo is een man die van zijn plaats zwerft” (Spreuken 27:8).",
+          "notes": [
+            "“Et” is het markeringswoord voor het lijdend voorwerp; de bron leest het hier als aanduiding van de partner."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Daarom: “Ook een mus vindt een huis” (Psalm 84:4) – dat is de yibboem. “En een zwaluw een nest voor zich” – dat is de goël, de losser. “Waar zij haar jongen legt” – zoon en dochter. Gelukkig is hij die ijvert en zijn broer uit de verkoop loskoopt, want hij is verkocht voor een ibbur die niet van hem is!",
+          "notes": [
+            "“Ibbur” is de intrede van een andere ziel in een lichaam, zodat de dood van de ander ongedaan wordt; de bron gebruikt het woord in die betekenis."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "12",
+          "nl": "Daarom zei Mozes: “En JHWH was toornig op mij om uwentwil” (Deuteronomium 3:26). Hier is het geheim van de ibbur. Raja Mehemna redde zeshonderdduizend, zo vaak als hij in de gilgul kwam! Daarom hangt de verdienste van allen van hem af, en van de Heilige, gezegend zij Hij. Daarom hebben de rabbijnen uitgelegd: “Een vrouw baarde in Egypte zeshonderdduizend in één baarmoeder.” En hoewel de rabbijnen het op andere manieren uitgelegd hebben, heeft de Tora zeventig gezichten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "13",
+          "nl": "Zo is de wijze van de meesters der geheimen: zij zeggen een parel tegen hun leerlingen, en men kent die niet, behalve door een toespeling – hij keert dat woord om met grappige woorden! Zoals die zei dat één ei zestig steden omver wierp. Er kwam een ei dat viel uit een vogel die in de lucht vloog, en het verwoestte deze zestig steden. De spotters zeiden: hij zei dat niet, maar een mens schreef zestig steden, en er kwam een ei dat uit een vogel kwam en de zestig geschreven steden uitwiste. Verre zij het: de meesters van de Tora spreken geen grappige woorden, en er zijn geen lege woorden in de Tora.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 12
+          }
+        },
+        {
+          "id": "14",
+          "nl": "Maar het is uitgelegd: “jonge vogels” (Deuteronomium 22:6) – dat zijn de meesters van de Misjna. “Of eieren” – dat zijn de meesters van de Schrift. En zoals bij het gevallene, dat een zoon van de val is: de val van een ei, dat is de etrog, waarvan de maat die van een ei is. Daarover is gezegd: “Op die dag zal Ik de vervallen hut van David oprichten” (Amos 9:11). En met haar vielen zestig koninkrijken, die erin gewikkeld zijn, zoals hoe men de Sjema windt. En die staan tegenover zestig traktaten. “En jonge vrouwen zonder getal” (Hooglied 6:8) – dat zijn “de maagden achter haar” (Psalm 45:15), die de halachot zijn, die geen telling hebben.",
+          "notes": [],
+          "uncertainties": [
+            "deze alinea is sterk letterspel en de bron is hier verdicht; de precieze strekking is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 13
+          }
+        },
+        {
+          "id": "15",
+          "nl": "En die “nifol” is zoon van Jah, in het midden van de vijftig poorten van Bina, dat is Jah, vijftien. Hij is de nifol die viel na degene van wie gezegd is: “Hoe bent u uit de hemel gevallen, Helel, zoon van de dageraad” (Jesaja 14:12). En hij wordt “nifol” genoemd – en niet “nefel” en niet “noflet” – omdat daarin de jod-vav van nifol valt, en zij daalt af met de hee-hee, waarvan gezegd is: “En zij gingen beiden” (Ruth 1:19). Daarover staat geschreven: “Zend weg, zend zeker weg” (Deuteronomium 22:7) – de ene uit het eerste huis en de andere uit het tweede huis, om hen op te richten. Daarover staat geschreven: “De hemelen zullen zich verblijden, en de aarde zal jubelen” (Psalm 96:11).",
+          "notes": [
+            "De bron markeert in het citaat de letters jod-hee en vav-hee; het letterspel is in de vertaling niet volledig te volgen."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז א",
+            "occurrence": 1,
+            "paragraph": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "216b",
+      "title": "III 216b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "(Dit blad bevat alleen Raja Mehemna.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Kom en zie! Deze zon is overdag zichtbaar en ’s nachts verborgen, en zij schijnt op zeshonderdduizend sterren. Zo ook Raja Mehemna: nadat hij uit de wereld is weggenomen, schijnt hij op zeshonderdduizend zielen van Israël, als de generatie daarvoor waardig is. En dit is het geheim van de gilgul, waarover Prediker zei: “Het ene geslacht gaat, en het andere geslacht komt” (Prediker 1:4). En men heeft uitgelegd dat er geen geslacht minder is dan zeshonderdduizend. “En de aarde staat eeuwig” – dat is Knesset Jisraël, van wie gezegd is: “De aarde is de voetbank van mijn voeten” (Jesaja 66:1), en “uw nageslacht zal zijn als het stof der aarde” (Genesis 28:14).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "3",
+          "nl": "Een ander geheim hebben de rabbijnen uitgelegd: het geslacht dat gaat, is het geslacht dat komt; gaat het kreupel, dan komt het kreupel; gaat het blind, dan komt het blind.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Ook hebben de rabbijnen uitgelegd dat Mozes bestemd was de Tora te ontvangen in het geslacht van de vloed, maar omdat die goddeloos waren, gebeurde dat niet. Daarover staat geschreven: “Hij is ook vlees” (Genesis 6:3), en “bisjgam” – dat is Mozes; de letters van “bisjgam zeh” vormen de naam Mozes. En waarom wordt hij “bisjgam” genoemd? Prediker mist de bet van “bisjgam”, om het woord te verhullen: “Ik zei: ook dit is ijdelheid” (Prediker 8:14). Ook is er over Jitro uitgelegd waarom zijn naam Keni was: omdat hij zich van Kajin afscheidde.",
+          "notes": [
+            "Het woord “bisjgam” bevat de letter bet; de bron laat met de letters de naam Mozes lezen."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "5",
+          "nl": "De heilige lamp stond op en zei: Daarover staat geschreven: “Ik heb een man verworven, met JHWH” (Genesis 4:1). Want hij zag het door de heilige geest, dat zijn zonen in de Lisjkat ha-Gazit zouden zitten.",
+          "notes": [
+            "De Lisjkat ha-Gazit is de zaal van gehouwen steen in de Tempel."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Zo ook Rabbi Elazar ben Pedat, die in benarde tijden zat, zodat hij van de ene sabbat tot de andere niet meer had dan een kab johannesbrood, net als Rabbi Chanina. Waarom dit? Nadat er een stem uit de hemel kwam die zei: “De hele wereld wordt alleen gevoed om Chanina, mijn zoon!?”",
+          "notes": [
+            "Bat kol is een stem uit de hemel."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Maar hij had het eerder veroorzaakt: de kab werd verwoest vanuit de jod, die gelijk is aan het woord “jabek”. Zo had hij alleen een kab johannesbrood. Want de jod is de eenheid. Daaruit komt de bron naar de bet, die de zegen is. En zij is heilig, en daardoor wordt de kof geheiligd, die haar heiligheid is. En Rabbi Pedat deed zijn johannesbroodpitten een kab zijn, die de “kedoesja” (heiligheid) en de “bracha” (zegen) zijn. Zo had hij alleen een kab johannesbrood. Zo was ook Job een kind van het yibboem. Daarom werd hij gestraft om wat hem eerder overkwam.",
+          "notes": [
+            "De bron speelt met de letters van “kab”: kof en bet, met kedoesja en bracha, en met de letters van “jabek”. De vertaling volgt de woordspeling slechts gedeeltelijk."
+          ],
+          "uncertainties": [
+            "de passage is in de bron sterk verdicht en de uitleg is onzeker; “een kind van het yibboem” bij Job is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "8",
+          "nl": "En zij die dit geheim niet kennen, zeggen: “Kinderen, leven en levensonderhoud hangen niet af van verdienste, maar van het sterrenbeeld hangen zij af.” Maar zien wij niet dat Abraham, in zijn sterrenbeeld, zag dat hij geen zoon zou krijgen, en dat de Heilige, gezegend zij Hij, hem uit de tent liet gaan, zoals geschreven staat: “Hij bracht hem naar buiten en zei: Zie nu omhoog” (Genesis 15:5)? En zij hebben uitgelegd: Hij zei tegen hem: ga weg van je sterrenwichelarij, en hij hief hem op boven de sterren, en zei: “Zie nu naar de hemel en tel de sterren.” Tot hier de woorden der rabbijnen. En men moet ze uitleggen op de verborgen wijze.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Kom en zie: alle schepselen van de wereld hingen af van het sterrenbeeld, voordat de Tora aan Israël gegeven werd, ook leven en levensonderhoud. Maar nadat de Tora aan Israël gegeven was, heeft Hij hen bevrijd van de verplichting aan de sterren en sterrenbeelden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "10",
+          "nl": "En dit hebben wij geleerd van Abraham. Omdat zijn zonen de hee van Abraham zouden ontvangen, die de vijf boeken van de Tora is. Daarover staat geschreven: “Dit zijn de geslachten van de hemel en de aarde, toen zij geschapen werden” (Genesis 2:4) – “behibaram”: met de hee schiep Hij hen. Hij zei tot Abraham: Omdat de hee aan uw naam is toegevoegd, zullen de hemelen onder u zijn, en alle sterren en sterrenbeelden die erin schijnen! En niet alleen dat, maar ook daarover is gezegd: “Hier is zaad voor u” (Genesis 47:23) – met de hee. “Want in Izaäk zal zaad voor u genoemd worden” (Genesis 21:12).",
+          "notes": [
+            "De hee is aan de naam van Abram toegevoegd, zodat hij Abraham werd (Genesis 17:5)."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Daarom: wie zich met de Tora bezighoudt, bij hem vervalt de verplichting aan de sterren en sterrenbeelden, als hij haar leert om haar geboden te vervullen. En als niet, is het alsof hij zich er niet mee bezighoudt, en dan vervalt de verplichting aan de sterren en sterrenbeelden niet. Des te meer geldt dit voor de amee ha-aretz, het gewone volk, die als vee worden beschouwd. Zij hebben daarover uitgelegd: “Vervloekt is wie bij enig dier ligt” (Deuteronomium 27:21). Van hen vervalt de verplichting aan de sterren en sterrenbeelden niet.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "12",
+          "nl": "“Een mens – zijn dagen zijn als gras, als de bloem van het veld, zo bloeit hij op” (Psalm 103:15). En over hem is gezegd: “Ik was jong, ook ben ik oud geworden” (Psalm 37:25). “Daarna keert hij terug tot de dagen van zijn jeugd” (Job 33:25) – want de boom, wiens oude takken afgesneden zijn en die weer groeit zoals voorheen met zijn wortels, keert in de wereld terug zoals voorheen. Zij sterven als grijsaards en keren in deze wereld terug als jongeren. Dit is het geheim dat de Heilige, gezegend zij Hij, elke dag altijd het scheppingswerk vernieuwt. Want er sterven er duizend per dag, en er worden duizend per dag vernieuwd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "13",
+          "nl": "“En wijn verblijdt het hart van de mens” (Psalm 104:15) – dat is de wijn van de Tora, zoals geschreven staat: “Komt, eet van mijn brood en drinkt van de wijn die ik gemengd heb” (Spreuken 9:5). Want zo komt de wijn (yayin) op het getal van sod (geheim), zeventig. Zoals de wijn verzegeld moet zijn, zodat hij niet als drankoffer voor een afgod gegoten wordt, zo moet ook het geheim van de Tora verzegeld zijn, en al haar geheimen. En zij wordt alleen gedronken door wie Hem vreest. En men doet er niet veel geboden mee om zich te beschermen, maar men zegent er de Heilige, gezegend zij Hij, mee. En de wijn heeft twee kleuren – wit en rood, oordeel en barmhartigheid; en dat is de bet die aan de wijn is toegevoegd. Zoals de witte en rode lelie: wit van de rechterzijde, rood van de linkerzijde.",
+          "notes": [],
+          "uncertainties": [
+            "de zin over de bet en de getalswaarde is in de bron verdicht en onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 12
+          }
+        },
+        {
+          "id": "14",
+          "nl": "“Levav enosj”, het hart van de mens: men had “lev” moeten zeggen! Maar er is een hart dat aan het hart is overgegeven. En dat zijn de tweeëndertig Elohim van het werk der schepping: de bet van “bereshit”, en de lamed van “le-einei kol Jisrael” – dat is het tweede lev. Dit lev-lev, twee maal, is 64 (sad-dalet). Het mist acht tot 72 (ajin-bet), dat is “vajechoeloe”.",
+          "notes": [
+            "Lev telt 32; ajin-bet telt 72. De getalsuitleg is van de bron."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 13
+          }
+        },
+        {
+          "id": "15",
+          "nl": "Dat zijn de zeven dagen van de schepping. Wat is de achtste? “Dit is het boek van Bereshit, tot ‘dit is het boek van de geslachten van Adam’” (Genesis 5:1). Dat is 72 (ajin-bet) in de telling van de wijn.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 14
+          }
+        },
+        {
+          "id": "16",
+          "nl": "Wat betekent “om het gelaat te doen glanzen van olie” (Psalm 104:15)? Dat zijn de twaalf gezichten: vier van de leeuw, vier van de stier, vier van de adelaar.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רטז ב",
+            "occurrence": 1,
+            "paragraph": 15
+          }
+        }
+      ]
+    }
+  ]
+}

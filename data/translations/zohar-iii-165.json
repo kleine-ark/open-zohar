@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 3,
+  "chapters": [
+    {
+      "id": "283a",
+      "title": "III 283a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Metatron, de engel, koning van de engelen. Maar aan de zijde van de boom des levens is Sjaddai het fundament, Jesod. Daarom zijn er beneden twee, dienaar en meester, die geen eenheid vormen. En boven is er één: Tiferet en Jesod, die als lichaam en verbond als één worden gerekend. Dat is de middelste pilaar en de rechtvaardige.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "2",
+          "nl": "Zoals de tefillin van het hoofd: dat is Bina boven Tiferet, aan de zijde van de boom des levens van de emanatie. En Malchut is de tefillin van de hand. Zo ook beneden, in de boom des levens van de schepping, aan de zijde van de hoge troon: de tefillin van de hand is haar lagere troon. Hierover zei de profeet: ‘Een troon van heerlijkheid, verheven van het begin af’ (Jeremia 17). Maar aan de zijde van de boom der kennis van goed en kwaad wordt in de knoop van de tefillin de boze aanleg onder de goede aanleg verbonden, als een slaaf onder zijn meester: door de stem van de Tora, door de stem van het gebed, door de stem van de sjofar. Die stem staat er tegenover als het getal 248 (rommach).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En dit is de klank van de sjofar: de stem van het middelste pilaar, dat vuur, water en wind omvat. Dat zijn de drie aartsvaders, en daarin zijn de letters hee en jod: het hee in Abraham, het jod in Jitschak. Overal waar de hee over de jod heerst, is dat oordeel, en dit is de hee van Elohim. Daarom: ‘Elohim is opgestegen met gejuich’ (Psalm 47:6). De vav van ‘en de Elohim van Jakob’ is de geest van de sjofar. De Sjechina, de bron van alle drie, is het hee van de sjofar.",
+          "notes": [
+            "De letters van de Naam worden hier als afzonderlijke krachten gelezen, elk met een eigen aartsvader."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Dat zijn de tien sjofarot: kasjrak, kasjak en karak, waarin de letters hee, jod, vav en hee gekleed zijn. Al deze letters zijn oordelen voor de andere zijden en voor de schuldigen; zij gelijken op kettingen, speren en zwaarden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "(In de editie van Izmir staat aan het eind van het boek, teken 17, een verwijzing die het ontbrekende op folio 283a aanvult. Ik heb die hier overgenomen.) De teroea is een ketting (sjalsjelet). In de tien sjofarot zijn er twee teroeot: de ene behoort tot de kasjrak en de andere tot de karak, en die is één in het middelste pilaar. Jisraël is het derde. ‘De tekia van Abraham’ is eenvoudige barmhartigheid. ‘De sjevarim van Jitschak’ zijn de gebroken oordelen van het hart, want sjevarim betekent gebroken, zoals geschreven staat: ‘Gij zult hun stenen breken.’",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "De rechtvaardige is de ketting, de derde, het middelste tussen zijn heerscharen, de twee lippen. Er is een tekia voor en een tekia achter. ‘Twee zilveren trompetten’ worden genoemd wanneer men de barmhartigheid neemt, die de rechterzijde is. ‘Twee gouden cherubs’ (Exodus 25:18) worden genoemd vanaf de zijde van de strengheid, waar de cherubs zijn, en ‘het gezicht van de stier aan de linkerkant’ (Ezechiël 1:10).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Al deze tien zijn verbonden in één knoop, het teken van de knoop: tekia, sjevarim en teroea, tegenover de knoop van de tefillin. De rabbijnen hebben vastgesteld: ‘De Heilige, gezegend zij Hij, toonde Mozes de knoop van de tefillin.’ Dit is het middelste pilaar: de knoop van de drie aartsvaders boven. En de rechtvaardige is de knoop van Netsach, Hod en Jesod. Dit is een knoop in een knoop, een zegel in een zegel, om de schat van de Tora van binnen te bewaren.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Zo is ook de keten: er zijn niet minder dan drie windingen. Dit is de Sjechina, die de enige dochter is, de knoop bij de sjin van de sjabbat. Zij is het teken van de tefillin, de knoop bij de sjin van de tefillin, die de drie takken van de aartsvaders is. Dit is de demon die daarop volgt; er blijft een dalet over om de vier vakjes van de tefillin te vormen. Met deze knoop wordt de demon in de keten van de tefillin-knoop verbonden. Op het moment dat hij gebonden is, ‘als Elohim hem zal redden’, bevrijdt hij zichzelf van de keten van de koning.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Omdat de teroea in de kennis is en zij het middelste pilaar is, de knoop van de drie aartsvaders. ‘Welzalig het volk dat de teroea kent.’ Er staat niet ‘dat hoort’. Zodra de linker met de rechter is verbonden, wordt het oordeel onderworpen en de barmhartigheid versterkt. De knoop van beide is kennis; de keten knoopt zich met de sjofarklanken tekia en sjevarim.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Verder: Pesach is rechts, Rosj ha-Sjana is links, en het middelste pilaar is de gift van de Tora. Dat zijn ‘zeven bij zeven gegoten’ (Zacharia 4:2). Deze zijn ‘de hoge Sjechina’, gekroond uit de zeven sefirot. ‘De lagere Sjechina’ is de dochter van zeven. Dat zijn er veertien. Het middelste pilaar omvat beide in veertien: JHWH, jod hee vav hee.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 10
+          }
+        },
+        {
+          "id": "11",
+          "nl": "En alle zeven aan de zijde van de Sjechina, zoals geschreven staat: ‘Zeven maal per dag prijs ik U’ (Psalm 119:164). Daartegenover maken zij zeven rondgangen. Soekka: Jahadonaj, met de waarde 26 (JHWH) en 65 (Adonaj). De Heilige, gezegend zij Hij, is de lulav, en de Sjechina is de etrog. De lulav gelijkt op het lichaam en de etrog op het hart. In het lichaam zijn achttien gewrichten: achttien schuddingen van de lulav. Bij het nemen van de lulav: achttien schuddingen. Bij ‘Ana JHWH’: achttien schuddingen. Bij ‘Hodoe le-JHWH’: achttien schuddingen, aan het begin en aan het eind. Tweeënzeventig: om daarmee tweeënzeventig gezagsdragers van gezagsdragers te verjagen, die over boze geesten en boze dauw gesteld zijn.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 11
+          }
+        },
+        {
+          "id": "12",
+          "nl": "De zeven dagen van de soekka zijn zeven sefirot. De soekka is de hoge moeder die hen overdekt. Het drankoffer van water en het drankoffer van wijn komen van de rechter- en de linkerzijde. Sjemini Atseret: de lagere Sjechina, de dochter van de koning en de koningin.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 12
+          }
+        },
+        {
+          "id": "13",
+          "nl": "‘Dit zijn de feesten van JHWH, heilige samenkomsten, die gij uitroept op hun tijd’ (Leviticus 23:4). Het is als bij de vogel die piept: haar jongen piepen de hele dag met vele piepjes, en zij broedt op hen. Nadat de vleugels van de jongen zijn gegroeid, vliegen zij allen achter de moeder aan. Er was een slimme jager die hen wilde vangen. Wat deed hij? De jager nam hun moeder en bond haar vast, en zij riep om haar jongen. De jongen hoorden de stem, daalden af naar haar en werden met haar gebonden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 13
+          }
+        },
+        {
+          "id": "14",
+          "nl": "Zo ook de hoge moeder, van wie geschreven staat: ‘De moeder broedt op de jongen of op de eieren’ (Deuteronomium 22:6). Israël piept tot haar met vele piepjes van gebeden (zover de toevoeging uit de editie van Izmir), en zij wil niet naar hen afdalen. Wat doet Israël? Zij nemen de moeder, de Sjechina die bij hen is, en binden haar met de knoop van de tefillin. Wanneer zij bij het Sjema komen, roepen zij haar jongen met de zes woorden van de eenheid: ‘Sjema Jisraël, JHWH onze Elohim, JHWH is één.’ Zie, nu dalen zij af naar hun moeder; zij binden hen aan haar. Dit is ‘die gij zult uitroepen’: hun tijd is zoals hun feest.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 14
+          }
+        },
+        {
+          "id": "15",
+          "nl": "Zo ook: met de matsa nodigt men uit voor de zeven dagen van Pesach. Men nodigt uit voor de zeven dagen van de soekot met zeven soorten: de lulav, de etrog, drie mirten en twee wilgentakken. Sjavoe'ot: die noemen zij in de Tora. Rosj ha-Sjana: op de dag van het oordeel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 15
+          }
+        },
+        {
+          "id": "16",
+          "nl": "Ieder op zijn eigen manier. Wie elke trede op haar eigen manier noemt, over hem zal vervuld worden: ‘Dan zult gij roepen, en JHWH zal antwoorden’ (Jesaja 58:9). ‘Dan’: de zeven dagen van de soekot en het achtste feest van de vergadering. ‘Dan’: de matsa en de zeven dagen van Pesach. ‘Dan’: de soekka, en de zeven soorten van de lulav, namelijk de drie mirten, de twee wilgen, de lulav en de etrog. Samen zijn dat vijftien, naar de getalwaarde van ‘hee-vav’. En men moet daarover de Hallel zeggen, Halleloejah, om de Naam JHWH te voltooien.",
+          "notes": [],
+          "uncertainties": [
+            "De bron zegt bij de som vijftien ‘hee-vav’. De getalwaarde van hee-vav is elf; vijftien hoort bij jod-hee. De vertaling volgt de tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 16
+          }
+        },
+        {
+          "id": "17",
+          "nl": "En men moet het omhoog heffen met de vier soorten, zoals geschreven staat: ‘Ik zal opklimmen in de palmboom’ (Hooglied 7:9): ‘ik zal opklimmen’, namelijk etrog, arava, lulav en hadas. En de Gedachte wordt zo verklaard: daarin wordt veertien voltooid, naar de veertien knokkels van de rechterhand, waarmee men de lulav moet nemen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 17
+          }
+        },
+        {
+          "id": "18",
+          "nl": "En de gift van de Tora, Sjavoe'ot, is zeven maal zeven, veertien. Op Rosj ha-Sjana: veertien, bij de stem van de sjofar en bij de tien sjofarot, zoals hierboven is vastgesteld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 18
+          }
+        },
+        {
+          "id": "19",
+          "nl": "Bij Pesach is het de Sjechina, de grote hand van de zijde van de genade (Chesed). Op Rosj ha-Sjana is het de sterke hand van de zijde van de strengheid (Gevoera). Bij de gift van de Tora is het de verheven hand van het middelste pilaar. En drie maal veertien is tweeënveertig. En de drie aartsvaders die daaraan hangen, komen tot vijfenveertig, naar de getalwaarde van jod-hee-vav-hee.",
+          "notes": [],
+          "uncertainties": [
+            "De getalwaarde van jod-hee-vav-hee is zesentwintig, niet vijfenveertig. De bron geeft dit getal zo; de vertaling volgt de tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 19
+          }
+        },
+        {
+          "id": "20",
+          "nl": "(Gebod om een halve sikkel te geven, parasjat Ki Tisa, folio 187b)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 20
+          }
+        },
+        {
+          "id": "21",
+          "nl": "Gezegend zij JHWH voor altijd, amen en amen. JHWH zal regeren voor altijd, amen en amen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 21
+          }
+        },
+        {
+          "id": "22",
+          "nl": "--------------------",
+          "notes": [
+            "Scheidingslijn in de bron; geen tekst."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261531,
+            "revision": 3007342,
+            "section": "רע\"מ דף רפג א",
+            "occurrence": 1,
+            "paragraph": 22
+          }
+        },
+        {
+          "id": "23",
+          "nl": "Mozes ging en sprak deze woorden tot heel Israël. Rabbi Chizkia opende en zei: (Jesaja 63:12) ‘Die Mozes aan zijn rechterhand leidde, met de arm van zijn heerlijkheid, die het water voor hen splijtte, enzovoort.’ Welzalig zijn de Israëlieten, op wie de Heilige, gezegend zij Hij, een welgevallen had. Omdat Hij een welgevallen op hen had, noemde Hij hen zonen…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפג א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Hoofdtekst"
+        }
+      ]
+    },
+    {
+      "id": "283b",
+      "title": "III 283b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…eerstgeborenen, heilige broeders, als het ware. Hij daalde af om bij hen te wonen, zoals geschreven staat: (Exodus 25:8) ‘Maak Mij een heiligdom, opdat Ik in hun midden woon.’ Hij wilde hen inrichten zoals boven, en zeven wolken van heerlijkheid rustten op hen. Zijn Sjechina ging voor hen uit, zoals geschreven staat: (Exodus 13:21) ‘En JHWH ging overdag voor hen uit.’",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפג ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Drie heilige broeders gingen onder hen. Wie zijn zij? Mozes, Aäron en Mirjam. Om hun verdiensten gaf de Heilige, gezegend zij Hij, hun hoge gaven. Er is al gezegd: ‘Alle dagen van Aäron lieten de wolken van heerlijkheid Israël niet los.’ En het is uitgelegd: Aäron was de rechterarm van Israël. Daarom staat geschreven: (Numeri 21:1) ‘En de Kanaäniet, de koning van Arad, hoorde dat Israël over de weg van de verkenners kwam, enzovoort.’ Een mens die zonder arm gaat en zich tegen elke plaats aanleunt: dan (Numeri 21:1) ‘streed hij tegen Israël en nam er gevangenen van’, omdat zij zonder de rechterarm waren. Daarom moesten de Israëlieten een gelofte aan Hem afleggen, zoals geschreven staat: (Numeri 21:2) ‘Israël deed JHWH een gelofte en zei: Als Gij dit volk zeker in mijn hand geeft, enzovoort.’ Weet: Aäron was de rechterarm van het lichaam, en daarom staat geschreven: (Jesaja 63:12) ‘Die Mozes aan zijn rechterhand leidt, de arm van zijn heerlijkheid.’ En wie is Aäron? ‘En Mozes ging’: wat betekent ‘ging’, waarheen ging hij? Dit is ‘ging’ zoals het lichaam zonder arm gaat, zoals gezegd: (Klaagliederen 1:6) ‘En zij gingen zonder kracht voor de vervolger uit.’ Want Aäron, de rechterarm, was gestorven, en het lichaam wilde zich omhoog verheffen. (Alle dagen van Mozes scheen de zon en was de wereld verlicht.) Alle dagen van Mozes aten de Israëlieten brood uit de hemel. Toen Jozua kwam, wat staat er geschreven? (Jozua 5:12) ‘En het manna hield op de volgende dag op,’ en (Jozua 5:11) ‘zij aten van het graan van het land, de dag na het Pesach.’ Wat is het verschil tussen het een en het ander? Dit is van boven en dat is van beneden. Hieruit leren wij: zolang Mozes er lichamelijk was, heerste de zon en scheen zij op de wereld. Toen Mozes wegging, verzamelde zich het lichaam van de zon en kwam het lichaam van de maan naar voren. Er staat geschreven: (Exodus 33:15) ‘Als Uw aanwezigheid niet meegaat, laat ons dan niet van hier optrekken; waardoor zal dan toch geweten worden…’ Zo leerden wij: toen de Heilige tot Mozes zei: (Exodus 32:34) ‘Zie, Mijn engel zal voor u uitgaan,’ zei Mozes: wat is de zonnekroon, die zich verzamelt, en de maan die spreekt? Het lichaam van de maan wil ik niet. (Exodus 33:15) ‘Als Uw aanwezigheid niet meegaat…’ Het lichaam van de zon wil ik, en niet dat van de maan. Toen werd het lichaam van de zon verlicht en werd Mozes voor Israël als het lichaam van de zon. Toen Mozes was verzameld, verzamelde de zon zich, en de maan werd verlicht, en Jozua gebruikte het licht van de maan. Wee die verduisterd wordt! (Deuteronomium 31:2) ‘En hij zei tot hen: Ik ben honderdtwintig jaar oud, enzovoort.’ Dat is wat Rabbi Elazar zei: veertig jaar verlichtte de zon hen, en zij werd verzameld aan het eind van de veertig jaar, en daarna verlichtte de maan. Rabbi Sjimon zei: Zeker, zo is het. Dat is wat geschreven staat: (Spreuken 13:23) ‘Er is wie door gebrek aan recht verloren gaat.’ De metgezellen hebben dit opgewekt, en wij zullen het zo verklaren. Maar wat de metgezellen hebben opgewekt, is allemaal nodig voor de wereld, om openbaar te worden (andere lezing: tot nut van de mens), voor de mens die verzameld zal worden voordat zijn dagen komen. Weet: er is al gezegd dat alle geesten die van boven uitgaan, mannelijk en vrouwelijk, uitgaan en gescheiden worden. En soms gaat de vrouwelijke ziel uit voordat zij uitgaat, mannelijk, die haar partner is. Telkens wanneer de tijd voor de man om met zijn vrouw te paren nog niet is aangebroken, komt er een ander en wordt met haar gehuwd. Wanneer de tijd van deze om te paren is gekomen, en de rechtvaardigheid in de wereld opwekt om de zonden van de wereld te bestraffen, verzamelt zij die andere die met haar gehuwd was, en komt er een ander en neemt haar. Daarom zijn huwelijken zwaar voor de Heilige. Dat alles komt doordat de man zijn daden heeft verdorven. En ook al heeft hij zijn daden niet zo verdorven, toch wordt hij om zijn zonden op dat moment verzameld, voordat zijn dagen komen, omdat hij niet op rechtvaardige wijze heeft gehandeld. Daarvan is geschreven: (Spreuken 13:23) ‘Er is wie door gebrek aan recht verloren gaat.’ Het oordeel van de rechtvaardigheid treft hem om zijn zonden, omdat de tijd van de ander is gekomen, en zij neemt haar, want zij is de zijne.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפג ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Elazar zei tegen hem: Waarom zou de Heilige, gezegend zij Hij, hen afzonderen, en zou een ander komen en het hem geven? Hij zei tegen hem: Dit is het nut en het goede dat de mens aan hem doet, opdat zijn vrouw (andere lezing: en zie) niet in de hand van een ander komt. En weet: als dit…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפג ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "284a",
+      "title": "III 284a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…zijn daden waren niet oprecht. Hoewel die vrouw van hem is, werd die ander niet van voor hem verdreven. En weet: koning Saul nam zijn koningschap. Waarom? Omdat de tijd van David om te erven nog niet was aangebroken, want zijn koningschap was zeker van David. Saul kwam en nam het. Toen de tijd van David kwam om zijn erfenis te nemen, wekte de rechtvaardigheid (van boven) op en riep Saul bij zijn zonden. Hij werd van voor David verdreven, en David kwam en nam wat van hem was. En waarom liet de Heilige Saul niet van het koningschap af en liet Hij hem niet sterven, maar deed Hij zijn dienaar goed? Hij riep hem uit het koningschap, zodat hij de dienaar niet zou zien heersen over zich en niet zou nemen wat van hem was in het begin. Zo ook dit. Daarom moet de mens om barmhartigheid bidden bij de Heilige, gezegend zij Hij, wanneer hij huwt, opdat hij niet voor de ander wordt weggedreven. Er staat geschreven: ‘En JHWH zei tot mij: Het is genoeg, spreek niet meer tot Mij over deze zaak…’ enzovoort. En wij hebben vastgesteld: de Heilige zei tot Mozes: ‘Mozes, gij wenst de wereld te vernieuwen’ (andere lezing: te ontkennen). Ik heb vanaf uw dag gezien dat de zon de maan dient. Ik heb vanaf uw dag gezien dat de maan zal heersen terwijl de zon nog staat. Maar als uw dagen naderen om te sterven, roep Jozua. Dan zal de zon verzameld worden en zal de maan heersen. En niet alleen dat: als gij het land binnengaat, zal de maan voor u verzameld worden en niet heersen. Zeker, de heerschappij van de maan is gekomen, en zij zal niet heersen zolang gij in de wereld zijt.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפד א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "‘Roep Jozua…’ enzovoort. En wat betekent: ‘Zie, gij zult slapen met uw vaderen, en dit volk zal opstaan…’ enzovoort? Wij vinden echter niet dat de Heilige Jozua iets gebood, behalve Mozes, tot wie Hij zei: ‘Al wat geschreven is, dat zij Mij zullen verlaten en Mijn verbond zullen breken, en Mijn toorn zal op die dag ontbranden. En nu, schrijf dit lied voor jullie en leer het de Israëlieten, leg het in hun mond.’ Als het zo is, wat betekent dan ‘en gebied’? Er staat: ‘Gij zult slapen met uw vaderen.’ De Heilige zei tot Mozes: Al zult gij slapen met uw vaderen, toch blijft gij altijd om de maan te verlichten, zoals de zon: die wordt verzameld, maar alleen om de maan te verlichten. Dan verlicht zij de maan wanneer zij verzameld wordt. Daarom: ‘Gij zult slapen om te verlichten,’ en dat is ‘en gebied’. Dan wordt Jozua aangekondigd om te verlichten (andere lezing: dan werd Jozua bekwaam). Daarom staat geschreven: ‘Zie, gij zult slapen met uw vaderen, om Jozua te verlichten,’ en dat is ‘gebied Jozua en versterk hem.’ ‘En gebied Jozua’: alles om te verlichten.",
+          "notes": [
+            "De bron speelt met het gebiedende woord ‘en gebied’ (vetsivv) en met het woord voor verlichten (le-anhara)."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפד א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "‘Want gij zult komen…’ Wat is het verschil tussen het een en het ander? Het ene is dat hij komt om het vlees te verkondigen dat hij het land binnengaat en daar zal bestaan. Het andere is dat hij komt om hem de heerschappij over Israël te verkondigen, en hij wordt verkondigd over zijn eigen voortbestaan en over de heerschappij van Israël. Rabbi Sjimon begon: (Jesaja 24:16) ‘Van de vleugel van de aarde horen wij lofzangen, heerlijkheid voor de rechtvaardige,’ enzovoort. Wee de mensenkinderen die niet letten op de eer van hun Meester en niet op de hoge heiligheid zien, om in deze wereld heilig te worden en in de komende wereld heilig te zijn. ‘Van de vleugel van de aarde’: dit is de hoogste heilige bedekking. ‘Lofzangen hebben wij gehoord’: zoals geschreven staat: (Job 35:10) ‘Die lofzangen geeft in de nacht.’ Dit zijn de lofzangen van Knesset Jisraël voor de Heilige in de nacht, op het moment dat zij zich vereent om de Heilige, gezegend zij Hij, te prijzen in de nacht, op het moment dat zij paart. Hij speelt dan met de rechtvaardigen in de tuin van Eden. En wanneer? Vanaf middernacht en verder. Dan zijn er ‘lofzangen hebben wij gehoord’, in de nacht: lof en gezang. Zoals geschreven staat: (Jesaja 25:5) ‘De lofzang der tirannen zal verstommen.’ De tirannen worden van hun plaats weggerukt. Wanneer de nacht valt, zijn er vele tirannen, geesten van de aanklacht, die gewoon zijn in de wereld rond te gaan om aan te klagen. Vanaf middernacht wekt een wind op die hen allen van hun plaats rukt en hen wegzendt, zodat zij niet kunnen heersen. ‘Lofzangen hebben wij gehoord’: de lof van Knesset Jisraël in de nacht. En waarom ‘verlangt naar de rechtvaardige’ alles? Om met één paring van heiligheid te paren met de Heilige, gezegend zij Hij…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפד א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "284b",
+      "title": "III 284b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…om met één heiligheid geheiligd te worden. En hij zegt: ‘Mijn geheimen, mijn geheimen’: dit is het hoge geheim, dit is de heilige geest. Maar wee over dit geslacht en deze wereld. De verraders hebben verraden, want allen spreken leugen tegen Hem. Zij liegen tegen zichzelf, en niet alleen dat zij tegen zichzelf liegen: ook de zonen die zij verwekten, worden door hun leugen aangetast, en zij vinden gebreken boven en beneden. Toen Jesaja hiernaar keek, verzamelde hij degenen die zondigden en leerde hun de heilige weg, zodat zij geheiligd zouden worden met de heiligheid van de Koning, en hun zonen werden heilig. Toen zij geheiligd waren, werden de zonen die zij verwekten genoemd naar zijn naam. Zoals geschreven staat: (Jesaja 8:18) ‘Zie, ik en de kinderen die JHWH mij gegeven heeft, tot tekenen en wonderen in Israël,’ die zich afscheidden van de andere volken. Een andere uitleg: ‘Van de vleugel van de aarde horen wij lofzangen’: op het moment dat de Israëlieten het land binnengingen en de heilige ark voor hen stond, hoorden de Israëlieten van één kant van het land lof en vreugde, en de stem van de hoge zangers die in het land zongen. Toen was de lof van Mozes in dat moment welgevallig. Overal waar de ark in het land rustte, hoorden zij de stem die zei: (Deuteronomium 4:44) ‘En dit is de Tora die Mozes voor de kinderen van Israël heeft gelegd.’ Maar wee over de verraders, die bereid zijn Israël te laten liegen tegen de Heilige en uit het land te worden uitgeroeid, één keer. En omdat zij zich met elkaar verbonden in hun leugen, zullen zij een tweede keer worden uitgeroeid, totdat hun zonden in een ander land zijn voltooid.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפד ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "‘Neem dit boek van de Tora…’ enzovoort. Wij hebben de woorden al verklaard: ‘uw Elohim’ (Elokeikhem), ‘uw Elohim’ (Elokeikha), ‘Kel’, ‘onze Elohim’ (Elokeinoe). Rabbi Abba zei, Rabbi Jehoeda zei: Wat er geschreven staat: (Exodus 3:5) ‘Want de plaats waarop gij staat, is heilige grond.’ Heilige grond is zeker het land van de levenden. ‘Waarop gij staat’: op wat gij staat, dat is zeker in het begin en nog meer daarna. Het is geleerd: Rabbi Josi zei: Er staat geschreven: (Jozua 24:27) ‘En het zal daar een getuige voor u zijn, voor altijd.’ Drie zijn het die getuigenis afleggen, en dit zijn: de put van Jitschak, het lot en de steen die Jozua zette. Dit lied is meer getuige dan alles. Rabbi Jitschak zei: Als het zo is, zijn het er vier. Hij zei tegen hem: Zeker, maar van het lot staat niet geschreven dat het getuigenis is. De put van Jitschak: waaruit weten wij dat? Er staat geschreven: (Genesis 21:30) ‘opdat gij voor mij een getuige zoudt zijn.’ Het lot: zoals geschreven staat: (Numeri 26:55) ‘Bij het lot wordt zijn erfdeel verdeeld’, en dat zei: dit voor Juda en dit voor Benjamin, en zo voor allen. De steen van Jozua: er staat geschreven: (Jozua 24:27) ‘Deze steen zal een getuige voor u zijn,’ en hier: ‘en daar zal een getuige voor u zijn, voor altijd.’ En er staat: (Deuteronomium 31:21) ‘En dit lied zal voor hem getuigen, voor altijd.’ Die getuigde zeker van hen in Israël. Rabbi Elazar zei: Wat er geschreven staat: (Deuteronomium 31:30) ‘En Mozes sprak de woorden van dit lied tot hun voleinding.’ Hier is te bezien: waarom staat ‘de woorden van’ en ‘dit lied’, en wat betekent ‘tot hun voleinding’? Zo is het geleerd in het geheim van de Mishna: alle woorden die Mozes sprak, waren allemaal gegraveerd in de naam van de Heilige, gezegend zij Hij. Al die woorden kwamen opstijgen, dalen en daar gegraveerd worden, en elk woord kwam voor Mozes om door hem gegraveerd te worden, en het stond voor hem. Daarom staat geschreven: ‘tot hun voleinding.’ Rabbi Abba zei: ‘De woorden van dit lied’: het had ‘dit lied’ moeten zijn. Wat wordt hier aangeduid? Het lied van de Heilige. Zoals gezegd: (Hooglied 1:1) ‘Het lied der liederen, dat van Salomo,’ de koning van vrede, van wie alles is. En wij hebben al verklaard: (Psalm 92:1) ‘Een psalm, een lied voor de sabbatdag,’ de sabbatdag zelf. Het lied van de Heilige: ‘het lied der liederen’, en hier ‘de woorden van dit lied’. Het lied van de Heilige. Maar hier moet men letten: daar staat ‘lied’, hier ‘lied’ in het vrouwelijke. Dit is het mannelijke, dit het vrouwelijke. Wij hebben geleerd: alle profeten waren bij Mozes als een aap in de ogen van de mensenkinderen. Zij zeiden ‘lied’, en Mozes zei ‘lied’ in de vrouwelijke vorm. (En waaruit weten wij dat dit het vrouwelijke is? Omdat er staat: ‘en dit lied zal getuigen,’ enzovoort.) Mozes had ‘sjir’ (mannelijk) moeten zeggen. Zij zeiden ‘sjira’ (vrouwelijk).",
+          "notes": [],
+          "uncertainties": [
+            "Het verschil tussen ‘sjir’ en ‘sjira’ wordt in de bron als grammaticaal argument gebruikt. De vertaling volgt de tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפד ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "285a",
+      "title": "III 285a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Maar dit is het geheim van het woord: Mozes zei dit niet tot zichzelf, maar tot Israël. Rabbi Sjimon zei tegen hem: Nee, zo is het niet. Uit dit blijkt juist dat Mozes van een hogere trede is dan allen. Mozes steeg op van beneden naar boven, en zij daalden van boven naar beneden. Hij steeg op van beneden naar boven, zoals wij geleerd hebben: men wordt opgetild in heiligheid en men daalt niet af. Mozes steeg van beneden naar boven toen hij het lied zei, de lof van de Koningin, die de Koning bereikt. Mozes was met alles verenigd (andere lezing: met de Koning). En zij daalden van boven naar beneden toen zij het lied zongen, dat de lof is die de Koning aan de Koningin toebrengt. Zij verenigden zich met de Koningin. Daarom werd door dit de lof van Mozes boven allen bekend. Dit is wat geschreven staat: (Exodus 15:1) ‘Toen zongen Mozes en de Israëlieten dit lied voor JHWH.’ Het lied van de Koningin is voor JHWH. Daarom: ‘Mozes schreef de woorden van dit lied op’ (Deuteronomium 31:22), en: ‘En dit lied zal getuigen.’",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפה א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "‘En dit lied zal getuigen.’ Het had ‘en deze woorden zullen antwoorden’ moeten zijn. Maar het geheim van het woord: zoals wij hebben uitgelegd, staat geschreven: ‘en de aarde verheft zich tegen Hem,’ en Mozes overzag alles. Daarom sprak hij een lied, opdat de woorden zich op deze plaats verenigen, om oordeel over hen te brengen. Zoals geschreven staat: ‘Want ik weet dat hij…’, en: ‘want ik weet na mijn dood…’ enzovoort. En als gij dat doet: ‘en dit lied zal voor hem getuigen, voor altijd.’ Gij weet dat er geschreven staat: (Job 20:27) ‘De hemelen onthullen zijn ongerechtigheid,’ maar niet meer; ‘en de aarde verheft zich tegen hem.’ Met dit oordeel wordt gedaan aan wie gedaan wordt. Er staat geschreven: (2 Samuel 22:1) ‘En David sprak tot JHWH de woorden van dit lied.’ De lof van David is dat hij van beneden naar boven zong. Hij bereikte deze trede en zei dit lied niet dan aan het einde van zijn dagen, en het was volmaakter dan dit lied, zoals wij leerden: ‘vertrouw op jezelf niet tot de dag van je dood.’ En hier: waarom bereikte David om van beneden naar boven te zingen aan het einde van zijn dagen, toen hij van alle kanten rust had, zoals geschreven staat: (2 Samuel 22:1) ‘op de dag dat JHWH hem redde uit de hand van al zijn vijanden’? Rabbi Sjimon zei: Welk is het beste lied van alle? Zoals wij geleerd hebben in het geheim van de Mishna: ook in woorden en daden, zo: van beneden naar boven, en van boven naar beneden, en dan om het hart te richten en alles in één knoop te verbinden. Van waar weten wij dat? Van Mozes. Eerst van beneden naar boven: (Deuteronomium 32:3) ‘want de naam van JHWH roep ik.’ Wat is ‘roep’? Zoals geschreven staat: ‘En hij riep Mozes,’ dat is de Sjechina. Daarna: (Deuteronomium 32:3) ‘geeft grootheid aan onze Elohim,’ dat is de hoge Koning. Daarna daalde hij door zijn trede van boven naar beneden, zoals geschreven staat: (Deuteronomium 32:4) ‘De Rots, volmaakt is zijn werk.’ Daarna legde hij de knoop van het geloof en zei: ‘Hij is de Rots,’ en dit is de knoop van alles. Daarom moet de mens het lof van zijn Meester zo ordenen, eerst van beneden naar boven, om de heerlijkheid van zijn Meester te verheffen naar de plaats waar de bron van de diepte opwelt en uitgaat. Daarna moet hij van die bron van de rivier overvloeien van boven naar beneden naar elke trede, tot de laatste trede, om zegeningen van boven naar beneden te trekken voor allen. Daarna moet hij een knoop leggen in het geheel van de knoop van het geloof. Dit is de mens die de naam van zijn Meester eert en de heilige naam eenmaakt. Daarom staat geschreven: (1 Samuel 2:30) ‘Wie Mij eert, zal Ik eren.’ En ‘wie Mij verachten, zullen licht geacht worden.’ Wat is ‘en wie Mij verachten, zullen licht geacht worden’? Dit is wie de heilige naam niet weet eenmaken, de knoop van het geloof niet weet te leggen, en de zegeningen niet weet te trekken naar de plaats waar het nodig is, en de naam van zijn Meester niet eert. En wie de naam van zijn Meester niet eren kan, het is beter voor hem dat hij niet geschapen was. Rabbi Jehoeda zei: ‘En wie Mij verachten, zullen licht geacht worden’: wie zijn Meester niet eert en niet op het Amen let, zoals wij hebben geleerd: ‘groter is wie Amen antwoordt dan wie zegent.’ En wij hebben het voor Rabbi Sjimon uitgelegd, die zei: hij trekt zegeningen van de bron naar de Koning, en van de Koning naar de Koningin. En met de gegraveerde letters van Rabbi Elazar, van de alef tot de mem, en van de mem tot de nun, zodra de zegeningen bij de nun aankomen, stromen zij daar vandaan weer…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפה א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "285b",
+      "title": "III 285b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…en de zegeningen gaan uit naar de hogere en lagere werelden en verspreiden zich over alles. En er gaat een stem uit: de bron van zegeningen die de dienaar van de heilige Koning heeft uitgegoten. Wanneer Israël beneden acht geeft om het Amen terug te geven, met de juiste intentie zoals nodig, openen zich vele poorten van zegeningen boven. Veel goeds wordt gevonden in alle werelden; hoe groot is de vreugde in alles. Wat is de beloning voor Israël, die deze beloning in deze wereld en in de komende wereld bewerkt? In deze wereld, wanneer zij worden verhoord en bidden tot hun Meester, wordt in alle werelden een stem uitgeroepen: (Jesaja 26:2) ‘Opent de poorten, opdat een rechtvaardig volk dat de trouw bewaart binnengaat.’ Lees niet ‘emoenim’ maar ‘amanim’. ‘Opent de poorten’: zoals Israël de poorten van zegeningen opent, zo nu ‘opent de poorten’, en hun gebed wordt aangenomen van hen die hen antwoorden. Dat is in deze wereld. De beloning in de komende wereld: wanneer een mens uit deze wereld vertrekt, die het Amen bewaarde om terug te geven, wat is ‘bewaren’? Dat is de zegen bewaren die hij die zegent uitsprak, en wachten tot hij het Amen terugantwoordt, zoals nodig. Zijn ziel stijgt op, en men roept voor hem: ‘Opent de poorten voor hem,’ zoals hij elke dag poorten opende toen hij de trouw bewaarde. Rabbi Josi zei tot Rabbi Jehoeda: Wat is Amen? Rabbi Abba zei: Men noemt Amen de bron van die rivier die opwelt. Amen wordt zo genoemd, en er staat geschreven: ‘en Ik zal bij hem zijn als een amon,’ lees niet ‘amon’ maar ‘amen’. Het is de vastheid van alles van die rivier die opwelt en uitgaat. Amen wordt zo genoemd, zoals geleerd is: ‘van de wereld tot de wereld.’ De wereld boven, de wereld beneden; zo ook hier: Amen en Amen, Amen boven, Amen beneden, de vastheid van alles. En wij hebben Amen uitgelegd met die letters. Rabbi Sjimon zei: De alef is de diepe bron van de put; van daar ontspringen alle zegeningen en komen daar vandaan. De mem open is de rivier die opwelt en uitgaat, en heet mem. Dit is het geheim dat geleerd is: mem open, mem gesloten, zoals wij hebben uitgelegd. De nun recht is de som van twee nunnen. De nun gebogen is de som van de vav. De nun recht is de som van het geheel, en zo heet alles nun-vav-nun. In het geheim van de Mishna is zo geleerd: de vav is het mannelijke, de nun recht is het geheel van mannelijk en vrouwelijk. De nun gebogen zit in het geheel van de rechte. In het boek van Rav Hamnuna de Oude is de mem hier een notarikon van malkh (koning). En Amen is een notarikon: El Melech Ne'eman (El is koning, trouw). Dat is het geheel van alles, en het is goed, en het is gezegd. Wij hebben geleerd: wie een zegen hoort van wie zegent en niet het Amen daarbij bedoelt, over hem wordt gezegd: ‘en zij verachten,’ zoals geschreven staat: (Maleachi 1:6) ‘Tot u, priesters, die mijn naam verachten.’ Wat is zijn straf? Zoals hij de zegeningen boven niet opent, zo worden ze voor hem niet geopend. En bovendien: wanneer hij uit deze wereld vertrekt, roepen zij voor hem: ‘Sluit, openbaar voor die ene; laat hem niet binnengaan, gij zult hem niet ontvangen.’ Wee hem, wee zijn ziel. Wij hebben geleerd: de schuldigen van de Gehinnom stijgen allemaal op naar de verblijven, en de Gehinnom heeft vele poorten, en alle poorten staan tegenover de poorten van Gan Eden. Wanneer zij de schuldigen die hun straf ontvingen naar buiten brengen, openen zij de poorten en zetten hen buiten. En alle poorten worden genoemd met namen die overeenkomen met de poort van de Gehinnom, en men herkent de poorten tegenover hen als de poorten van Gan Eden. In de Gehinnom is er een laatste, onderste verblijf van allen. Dat verblijf is een verblijf op een verblijf, en het wordt Erets Ejfa genoemd. Zoals ejfa: ‘een vierkant zal verdubbeld zijn’ (Exodus 28:16), in de vertaling ‘vierkant zal moe zijn’; zo hier ejfa, dat wil zeggen verdubbeld. Dat wordt Sjeol genoemd; het onderste deel van Sjeol is een verblijf, en daarom heet het Erets Ejfa, het onderste, en het heet Avadon. Daarom staat geschreven: ‘Sjeol en Avadon’: alle verblijven worden niet verdubbeld, en allen zijn niet moe, behalve deze. En wij hebben geleerd: wie naar Avadon afdaalt…",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפה ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "286a",
+      "title": "III 286a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…die het onderste heet, stijgt nooit meer op naar de eeuwigheid. Die wordt een man genoemd die verloren gaat en uit alle werelden verdwijnt. Wij hebben geleerd: naar die plaats dalen de mannen af die het Amen verachten, en vanwege de vele Amen die van hem zijn verloren gegaan en die hij niet waardeert. Zij oordelen hem in de Gehinnom en brengen hem af naar dat laagste verblijf, waar geen poort is. Daar gaat hij verloren en stijgt nooit meer op. Daarvan is geschreven: (Job 7:9) ‘Wie neerdaalt naar het dodenrijk, komt niet meer op.’ Maar er staat ook geschreven: (Jona 2:3) ‘Uit de buik van het dodenrijk riep ik, en Gij hoorde mijn stem,’ en (1 Samuel 2:6) ‘Hij doet neerdalen naar het dodenrijk en doet opstijgen.’ Hier is Sjeol iets anders, en Tachtit daar. En wij hebben vastgesteld wat terugkeerde en wat niet terugkeerde. Rabbi Josi zei: Wat is geschreven? (Jeremia 2:13) ‘Want twee kwaden heeft mijn volk gedaan: Mij hebben zij verlaten, de bron van levend water, om zich putten te hakken, gebroken putten.’ ‘Mij hebben zij verlaten’: de bron van levend water, dat is wie de naam van de Heilige niet met het Amen wil heiligen. Wat is zijn straf? Er staat: ‘om zich gebroken putten te hakken’: zij dalen af naar de Gehinnom, trede na trede, tot zij naar Avadon afdalen, dat Tachtit heet. En als hij de naam van de Heilige op de juiste wijze met het Amen heiligt, stijgt hij trede na trede op, om verlustigd te worden in die komende wereld, die altijd stroomt en nooit ophoudt. Zoals geschreven staat: (Psalm 31:24) ‘De getrouwen bewaart JHWH, en vergeldt rijkelijk wie hoogmoed bedrijft.’ Wij hebben geleerd: een lied trekt zegeningen van boven naar beneden, totdat de zegeningen in alle werelden worden gevonden. (Rabbi Josi zei: Israël is bestemd om het volmaakte lied te zingen, het lied dat alle andere liederen omvat, zoals geschreven staat: (Jesaja 12:4) ‘En gij zult op die dag zeggen: Dank JHWH, roep Zijn naam aan, maak Zijn daden bekend onder de volken.’) Rabbi Elazar zei: Israël is bestemd om het lied van beneden naar boven te zingen, en van boven naar beneden, en de knoop van het geloof te leggen, zoals geschreven staat: (Numeri 21:17) ‘Dan zal Israël dit lied zingen: ontspring, o put, zingt haar toe.’ Er staat niet ‘dan zong’, maar ‘dan zal zingen’, en zo alles op dezelfde manier. Dit lied van beneden naar boven. ‘Ontspring, o put’ betekent: stijg op naar je plaats, om je te verenigen met je echtgenoot. Dit is van beneden naar boven, en daarna van boven naar beneden, want tot nu toe wordt ons volk in de ballingschap gevonden. ‘Put die de vorsten groeven’: die het vader en moeder van boven baarden. ‘Die de edelen van het volk groeven’: dat zijn de aartsvaders, die edelen van de volken worden genoemd. Zij groeven een plaats waar de Koning zich met de zegeningen verenigt. En hoe is de vereniging? Met de wetgever: dat is het fundament. Met hun staf: dat is Netsach en Hod, van boven naar beneden. ‘En van de woestijn een gave.’ En van de gave Nachaliel, en van Nachaliel de hoogten. Dat is de volledige knoop, de knoop van het geloof, de knoop waarin alles bestaat. Rabbi Josi zei: Israël is bestemd om het volmaakte lied te zingen, het lied dat alle andere liederen omvat, zoals geschreven staat: (Jesaja 12:4) ‘En gij zult op die dag zeggen: Dank JHWH, roep Zijn naam aan, maak Zijn daden bekend onder de volken.’ Op die tijd staat geschreven: (Zacharia 14:9) ‘En JHWH zal Koning zijn over de hele aarde; op die dag zal JHWH één zijn en Zijn naam één.’ En er staat: ‘Dan zal ons mond vol gelach zijn en onze tong vol gejubel. Dan zal men onder de volken zeggen: JHWH heeft groots gedaan met deze.’ Bi-la-vav, yi-la-vav.",
+          "notes": [],
+          "uncertainties": [
+            "De slotwoorden van dit folio (‘bjla'u jila'u’) zijn in de bron onduidelijk; de vertaling laat ze staan zoals ze er staan."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפו א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "(Deuteronomium 32:1) ‘Luistert, hemelen, en ik zal spreken, en de aarde hoort de woorden van mijn mond.’ Rabbi Jehoeda opende: (Hooglied 5:6) ‘Ik heb mijn geliefde opengedaan, maar mijn geliefde was weggeglipt en voorbijgegaan. Ik zocht hem en vond hem niet, ik riep hem en hij antwoordde mij niet.’ Wat staat er daarboven? (Hooglied 5:2) ‘Ik slaap, maar mijn hart is wakker.’ ‘Ik slaap’, zei de Knesset Jisraël: ik slaap van de geboden van de Tora, in de tijd dat wij in de woestijn gingen. ‘Maar mijn hart is wakker’: om het land binnen te gaan om de wetten te doen, want alle geboden van de Tora worden in het land gevonden. ‘De stem van mijn geliefde klopt’: dat is Mozes, die Israël met vele twistgesprekken terechtwees.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפו א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "286b",
+      "title": "III 286b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Met vele twisten, zoals geschreven staat: (Deuteronomium 1:1) ‘Dit zijn de woorden…’ enzovoort. (Deuteronomium 9:7) ‘Weerspannig zijt gij geweest…’ enzovoort. (Deuteronomium 9:8) ‘Bij Horeb hebt gij de toorn opgewekt…’ enzovoort. Dat is wat geschreven staat: ‘klopt,’ en het is het verhaal van Mozes, die Israël terechtwees. Alle woorden waren in liefde: zoals geschreven staat: (Deuteronomium 7:6) ‘Want gij zijt een heilig volk voor JHWH uw Elohim, en u heeft JHWH uitverkoren om Hem tot een volk te zijn…’ enzovoort. ‘Kinderen zijt gij voor JHWH uw Elohim.’ ‘En gij die aanhangt aan JHWH.’ Daarom: (Deuteronomium 11:13) ‘En gij zult luisteren naar de stem van JHWH uw Elohim.’ Want uit de liefde van JHWH tot u. Dat is wat geschreven staat: (Hooglied 5:2) ‘Open voor mij, mijn zuster, mijn vriendin.’ Wat staat er geschreven? ‘Ik sta op om mijn geliefde te openen.’ Israël zei: Terwijl wij op het punt stonden het land binnen te gaan en de geboden van de Tora te ontvangen door de hand van Mozes, wat staat er? ‘En mijn geliefde was weggeglipt en voorbijgegaan,’ zoals geschreven staat: (Deuteronomium 34:5) ‘En Mozes, de dienaar van JHWH, stierf daar.’ ‘Ik zocht hem en vond hem niet,’ zoals geschreven staat: (Deuteronomium 34:10) ‘En er is geen profeet meer opgestaan in Israël zoals Mozes.’ ‘Ik riep hem en hij antwoordde mij niet’: omdat er geen generatie was zoals de generatie van Mozes, tot wie de Heilige hun stem hoorde en voor hen wonderen en wetten deed, zoals Hij door hem deed. Rabbi Jitschak zei: ‘Ik sta op om mijn geliefde te openen’: dat is de Heilige, in de dagen van Mozes, want in al zijn dagen wilde Hij niet dat een engel of gezant met hem sprak, zoals geschreven staat: (Exodus 33:15) ‘Als Uw aanwezigheid niet meegaat…’ Gezegend is het lot van Mozes, dat de Heilige hem tot zijn vriend hield. ‘En mijn geliefde was weggeglipt en voorbijgegaan’ in de dagen van Jozua, zoals geschreven staat: (Jozua 5:14) ‘Nee, maar als vorst van het leger van JHWH ben ik nu gekomen.’ Weet: Mozes hoorde de heilige stem van de hoge Koning en beefde niet, des te meer de engel die er niet om vroeg en (niet ontving) na zijn dood. Wat staat er geschreven? ‘En hij zei: Nee, maar als vorst van het leger van JHWH ben ik nu gekomen.’ En er staat: (Jozua 5:14) ‘En Jozua viel op zijn aangezicht ter aarde.’ ‘Nu ben ik gekomen in de dagen van Mozes, uw meester; ik kwam, en hij ontving mij in dat moment.’ Israël wist de lof van Mozes; in die tijd vroegen de Israëlieten naar de Heilige, en het was hun niet gegeven zoals in de dagen van Mozes. Daarvan geldt: ‘Ik zocht hem en vond hem niet,’ enzovoort.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפו ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "‘De hemelen, luister, en ik zal spreken…’ (Deuteronomium 32:1). Rabbi Chijja zei: Welzalig is het lot van Mozes, meer dan alle profeten van de wereld. Weet: er staat geschreven: (Jesaja 1:2) ‘Luister, hemelen, en hoor, aarde, want JHWH heeft gesproken.’ ‘Luister, hemelen’: Jesaja, die verder van de koning was, daar staat geschreven ‘luister, hemelen’. Mozes, die dichter bij de koning was, daar staat geschreven ‘hemelen, luister’. Wij hebben geleerd: in die tijd dat Jesaja zei ‘luister, hemelen, en hoor, aarde’, verzamelden zich vele heerlijke geesten om zijn hoofd te breken. Toen klonk een stem en zei: wie is deze, die de wereld wil doen beven? Totdat hij begon en zei: ‘Nee, ik ben het niet, en het is niet van mij, maar JHWH heeft gesproken, en niet ik.’ Bij Mozes, wat staat er? ‘Luister, hemelen, en ik zal spreken,’ ik, en geen ander, ‘en ik zal spreken,’ zonder vrees. ‘En de aarde hoort de woorden van mijn mond,’ en niet van een ander. Welzalig is zijn lot. Rabbi Abba zei: Met de geschreven letters van Rabbi Elazar: ‘Luister, hemelen, en ik zal spreken, en de aarde hoort’: hier wordt de heilige, hoge Naam aangeduid. Rabbi Josi zei: Verder, wat is het verschil tussen Mozes en Jesaja? Mozes zei: ‘Luister, hemelen’: de hemelen zijn de hoge hemelen, die bekend zijn en die de naam van de Heilige dragen. ‘En de aarde hoort’: de hoge aarde, die bekend is, en zij is het land van de levenden. Bij Jesaja staat: ‘Hoor, hemelen,’ niet ‘de hemelen’; ‘luister, aarde,’ niet ‘de aarde’. Dat zijn de lagere hemelen en aarde. En toch wilden zij hem straffen, totdat hij zei: ‘want JHWH heeft gesproken, en niet ik.’ En Mozes zei zo veel: ‘Luister, hemelen, en ik zal spreken, en de aarde hoort de woorden van mijn mond.’ Rabbi Jitschak begon: (Hooglied 2:3) ‘Als een appelboom tussen de bomen van het woud…’ enzovoort. Welzalig is het lot van Israël boven alle volken, want alle andere volken zijn aan grote heersers en overheden in heerschappij gegeven. Maar Israël is heilig; welzalig is hun lot in deze wereld en in de komende wereld, omdat de Heilige hen niet aan een engel of een andere heerser heeft gegeven, maar Hij Zelf heeft hen tot Zijn deel genomen. Zoals geschreven staat: (Deuteronomium 32:9) ‘Want het deel van JHWH is zijn volk,’ en: (Psalm 135:4) ‘Want Jakob heeft JHWH voor zich uitverkoren.’ Als een appelboom tussen de bomen van het woud: zoals de appelboom zich onderscheidt door zijn kleuren boven alle andere bomen van het veld, zo wordt de Heilige onderscheiden en getekend boven alle hoge en lage legers. Daarom is ‘JHWH Zebaot’ Zijn naam, het teken in alle hoge legers. Weet: de Heilige is als een appelboom die drie kleuren heeft. De Knesset Jisraël is als een roos. Wat is de roos? Rabbi Abba zei: De roos is de algemene roos, die uit zes bladeren bestaat. Deze heeft twee kleuren, rood en wit, en alles is van die twee kleuren, zo ook de Knesset Jisraël. De Heilige is als de appelboom, en de Knesset Jisraël als de roos. Zo zegt zij: ‘Onder de appelboom heb ik u gewekt’ (Hooglied 8:5). ‘Onder de appelboom…’",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפו ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "287a",
+      "title": "III 287a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…hier is de plaats, behalve deze vaderen die wij noemden. Rabbi Josi zei: Dit is het jubeljaar. Rabbi Abba zei: Alles is goed, maar deze vaderen die wij noemden, dat zijn de drie kleuren die zich in de appelboom verenigen. Rabbi Jitschak zei: Hier is de plaats waar de roos zich met de appel verenigde. Door die kussen van de liefde, waarmee zij zich aan de hoge Koning hechtte, nam zij twee rozen, zoals geschreven staat: (Hooglied 5:13) ‘Zijn lippen zijn rozen,’ en daarom zei de Knesset Jisraël: (Hooglied 1:2) ‘Hij kusse mij met de kussen van zijn mond,’ omdat zij met rozen in zijn twee lippen verenigd is. Rabbi Jehoeda zei: De Heilige wordt hemel genoemd. En omdat alle firmamenten die met deze naam verenigd zijn hemel worden genoemd, als zij samen zijn, worden zij hemel genoemd en de naam van de Heilige. Welke zijn die firmamenten? Zeven zijn het, zoals wij hebben geleerd: Vilon, Raqia, Sjechakim, Zevul, Maon, Makhon en Arvot. In de haggada van het huis van Rabbi Hamnuna de Oude leerden wij zo. Rabbi Jitschak zei: Deze wereld van het huis van Rav Hamnuna leerden wij zo, en het zijn er vele in deze vormen. Zoals wij geleerd hebben: Rabbi Sjimon zei, wij hebben geleerd in die werelden, dat voor deze zeventig kronen van de koning hun klanken gelijk zijn: zeven firmamenten en zeven sterren die lopen en gaan, en hun namen worden bij hun namen genoemd. Hoewel alle troonen van de zeven firmamenten van de zeven sterren, Saturnus, Jupiter, Mars, de zon, Venus, de ster, de maan, gelijk zijn, staan deze tegenover die in de bedekking van woorden. Tegenover hen staat geschreven: (Jesaja 47:13) ‘Laat hen nu opstaan en u redden, de sterrenwichelaars die kijken naar de sterren.’ Al die woorden zijn bedekt, hoewel het niet de manier van de Tora is; wij gaan echter naar de wegen van de Tora, zoals geschreven staat: (Genesis 2:19) ‘en hij noemde ze bij namen, zoals hun vader hen noemde.’ Zoals de Heilige sprak, gaan wij mee en gaan wij met Hem, zoals geschreven staat: (Deuteronomium 28:9) ‘en gij zult in Zijn wegen gaan.’ Rabbi Josi zei: Deze woorden zijn voor de metgezellen duidelijk, en de woorden daarin zijn bekend, hoewel zij bedekt zijn. Hij zei tot hem: Zo leerden wij, zoals Rabbi Jehoeda zei, Rabbi Chijja zei, verder: zo leerden wij uit die wereld die in de dagen van koning Salomo was: de maan was volmaakt, en op vele plaatsen werden deze woorden van die wereld bekend. Rabbi Sjimon zei: Ik hef mijn hand op in gebed tot de hoge Heilige, dat deze woorden op de hemelse wereld zijn geopenbaard, zoals zij in mijn hart verborgen waren. Wij nemen niet de wegen van die werelden als wegen van de Tora. Rabbi Jehoeda zei: Wie is de meester in wijsheid, zoals koning David en koning Salomo, zijn zoon, in deze kroon die in die werelden bekend is? De maan noemde koning David rechtvaardigheid, want het is van hem, zoals geschreven staat: (Psalm 118:19) ‘Opent mij de poorten der rechtvaardigheid, ik zal daarin JAH prijzen.’ Koning Salomo was ook zo, en hij werd rechtvaardigheid genoemd, en de zon die in die werelden verbond heet, werd oordeel genoemd, en dat zijn de tronen van de glorie van de Koning, zoals geschreven staat: (Psalm 89:15) ‘Gerechtigheid en recht zijn de vestiging van Uw troon.’ De rechtvaardige en de rechtvaardigheid waren in één trede. Rabbi Jehoeda zei: De zeven kronen hebben zij uitgelegd, en negen worden genoemd; zelfs in die werelden zijn de zeven firmamenten negen. Rabbi Sjimon zei: Tot wanneer zullen de metgezellen in deze woorden spreken? Wij gaan immers achter de Heilige aan, en wij kennen de woorden, en door ons is een woord geopenbaard dat voor de vorigen niet geopenbaard was. Van nu af aan zullen al deze woorden en al deze werelden opstijgen naar hen die niet zijn binnengegaan en uitgegaan, en hun zonen en kleinzonen zullen komen om te vragen. Wanneer zij vragen, zullen de metgezellen zeggen: wee voor het geslacht van Rabbi Sjimon bar Jochai, dat van hem is weggenomen. Maar weet: van nu af aan zal er geen geslacht zijn zoals dit, en de Tora zal niet aan de metgezellen worden geopenbaard. Weet: het laatste geslacht dat uit Egypte kwam, kende alles, want Mozes openbaarde hun al die veertig jaren die zij in de woestijn waren, zoals ik heb gezegd. Rabbi Jitschak zei: En ook Mozes openbaarde dit alleen op de dag dat hij van de wereld heenging, zoals geschreven staat: (Deuteronomium 31:2) ‘Ik ben honderdtwintig jaar oud vandaag,’ op die dag zelf. En toch zei hij niet voordat hun toestemming was gegeven, zoals geschreven staat: (Deuteronomium 31:19) ‘en nu, schrijf deze lied voor jullie.’ Toen hij het openbaarde, zei hij niet ‘luister, Israël’, maar ‘luister, hemelen.’ Rabbi Josi zei: Er staat geschreven: ‘het lied,’ en wordt het lied dan wel zo genoemd? Rabbi Jitschak zei: Lied, zeker, wat…",
+          "notes": [],
+          "uncertainties": [
+            "De tekst van dit folio breekt midden in een zin af; de vertaling sluit daar aan."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 262626,
+            "revision": 2999829,
+            "section": "דף רפז א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 2,
+  "chapters": [
+    {
+      "id": "269a",
+      "title": "II 269a",
+      "volume": 2,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "…dat niet gekend is, niet bekend wordt en niet onthuld wordt. En dan (andere lezing: deze) is dit het licht van de Gedachte die niet bekend wordt, dat treft het licht van de pariesa, en zij lichten samen op. Er ontstonden negen paleizen, en de paleizen zijn niet de lichten, zijn niet de geesten, zijn niet de zielen, en er is niemand die in hen staat. De wil van alle negen lichten: zij staan allen in de Gedachte, die één van hen is in de telling. Allen zijn om achter hen aan te jagen op het moment dat zij in de Gedachte staan, zonder zich te hechten en zonder bekend te worden. En deze staan niet in de wil en niet in de hogere Gedachte; zij vatten het en vatten het niet. In deze staan alle geheimenissen van het geloof. En al die lichten, van het geheim van de hogere Gedachte tot beneden, worden allen Ein Sof genoemd. Tot hier reiken de lichten, en ze reiken niet, en ze worden niet bekend; hier is geen wil en geen Gedachte. Wanneer de Gedachte licht en niet bekend wordt bij degene die schijnt, dan kleedt zij zich aan en verbergt zich binnen in Bina. Degene die licht, licht, en brengt dit in dat, totdat allen samen als één worden opgenomen. En in het geheim van het offer, wanneer alles opstijgt, wordt dit aan dat verbonden, en dit licht op dat; dan staan allen in de opstijging, en de Gedachte wordt gekroond met Ein Sof. Dat licht dat de hogere Gedachte van zich laat uitgaan, waarvan zij in het geheel niets weet, wordt Ein Sof genoemd, die uit haar (andere lezing: en uit haar) gevonden wordt; zij staat en licht voor wie licht. Daarom staat alles. Gezegend is het deel van de rechtvaardigen in deze wereld en in de komende wereld. En kom en zie: deze Andere Kant die ‘het einde van alle vlees’ wordt genoemd, is zoals de verbinding boven in de eenheid gevonden wordt; zo ook beneden in vreugde en wil, om alles boven en beneden te voorzien, en de Moeder staat over Israël zoals het hoort.",
+          "notes": [
+            "pariesa is Aramees voor voorhangsel.",
+            "‘De Moeder’ is de sefira Bina."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261512,
+            "revision": 994228,
+            "section": "דף רסט א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "En kom en zie: op het begin van elke maand, wanneer de maan vernieuwd wordt, geeft men aan dat ‘einde van alle vlees’ één extra deel boven de offers om zich ermee bezig te houden. Het gebruikt zijn deel, en het is een zijde voor Israël alleen, opdat zij één worden in hun koning. Dat is de se’ir, want het is het deel van Ezau, waarvan geschreven staat: het woord ‘se’ir’ (harig). Daarom gebruikt hij zijn deel, en Israël gebruikt zijn deel. Daarom staat geschreven: “Want Jakob heeft Jah voor zich gekozen, Israël tot zijn eigendom.” En kom en zie: dit einde van alle vlees, al zijn wil is niets anders dan steeds in het vlees. Daarom is de verzorging van het vlees steeds bij hem, en daarom wordt hij ‘einde van alle vlees’ genoemd. En wanneer hij heerst, heerst hij over het lichaam en niet over de ziel. De ziel stijgt op naar haar plaats, en het vlees wordt gegeven aan deze plaats. Zoals bij het offer: de wil stijgt op naar één plaats, en het vlees naar één plaats. En de mens die rechtvaardig is, is werkelijk een offer tot verzoening; maar de ander, die niet rechtvaardig is, is dat niet, omdat er een gebrek in hem is, zoals geschreven staat: “Want het zal niet tot welbehagen zijn voor jullie.” Daarom is de rechtvaardige een verzoening in de wereld, en is werkelijk een offer. Gezegend zijn de rechtvaardigen in deze wereld en in de komende wereld.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261512,
+            "revision": 994228,
+            "section": "דף רסט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“En de wolk bedekte de tent van de samenkomst”, want wanneer de wolk de Woning overdekte, woonde de Sjechina op aarde, en de onreine geest, die het einde van alle vlees is, werd uit de wereld weggenomen. Hij steeg op en ging binnen in de nukba van de grote Afgrond, en de heilige geest rustte op de wereld, zoals geschreven staat: “En de wolk bedekte de tent van de samenkomst.” En er staat geschreven: “En Mozes kon de tent van de samenkomst niet binnengaan, omdat de wolk erop rustte.” Dit omdat de heilige geest op de wereld rustte, en de onreine geest steeg op, behalve dat de schuldigen hem, zoals eertijds, naar de wereld trekken; want als zij hem niet naar de wereld zouden trekken, zou hij niet gevonden worden. En voor de komende tijd zal de Heilige, gezegend zij Hij, hem uit de wereld doen verdwijnen, zoals geschreven staat: “Hij zal de dood voor altijd verslinden.” “En JHWH Elohim zal tranen van alle gezichten wegvegen, en de smaad van zijn volk zal hij van de hele aarde wegnemen, want JHWH heeft gesproken.” En er staat geschreven: “En de geest van de onreinheid zal ik uit het land wegnemen.” Gezegend zij JHWH voor altijd, amen en amen. JHWH zal regeren voor altijd, amen en amen. Voltooid en volmaakt is de lofzang voor El, de Schepper van de wereld.",
+          "notes": [
+            "nukba: Aramees voor de vrouwelijke zijde of opening."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-4.json",
+            "pageId": 261512,
+            "revision": 994228,
+            "section": "דף רסט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        }
+      ]
+    }
+  ]
+}

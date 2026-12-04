@@ -1,0 +1,1403 @@
+{
+  "version": 1,
+  "status": "concept",
+  "license": "CC-BY-SA-4.0",
+  "volume": 3,
+  "chapters": [
+    {
+      "id": "248a",
+      "title": "III 248a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "“En op het begin van uw maanden …” enzovoort (Numeri 28:11). Hoeveel hoofden heeft de maan dan? Heeft de maan geen hoofd behalve de zon, die voor haar het hoofd is? Maar ‘hoofden’ betekent: twee in elke maand. Dat zijn Jakob en Jozef, die over de maan worden vernieuwd. Daarom wil men haar vernieuwen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמח א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Twee jonge stieren, zonen van het rund.” Maar dit zijn degenen van wie de maan zei: “Hoe zullen zij mij gebruiken?” Zij zijn samen, en zij maakte zichzelf klein onder hen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמח א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En “één ram”: dit is de ram van Jitschak. Maar waar is Abraham heen gegaan? Omdat Esau daar gewekt zou worden, trok Abraham zich terug, zodat hij hem niet zou zien. En wie is die? De bok van de nieuwe maan (Rosj Chodesj). (twee lezingen) Omdat Esau, die de bok is, daar gewekt zou worden, trok Abraham zich terug en was hij er niet. Jitschak was er wel, want zijn liefde daartoe was als wijn op zijn bezinksel. Jakob was daar om zijn gezicht te breken. Jozef, die voor Rachel de stier van hem is (andere lezing: satan).",
+          "notes": [
+            "‘Sjaar’ betekent bok; het woord wordt hier als woordspeling op Esau gebruikt, die behaard was (Genesis 27:11)."
+          ],
+          "uncertainties": [
+            "De variant ‘satan’ past niet goed bij de rest van de zin; de lezing van de zin is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמח א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En drie tienden: dat zijn haar eerste drie treden, want elk ervan is tien, net als hierboven. Tienden: één van de tien.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמח א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "“En één bok als zondoffer” (Numeri 28:15). Waarom wordt het een zondoffer genoemd? Omdat het zelf zonde is en van de kant van de zonde komt. Rabbi Elazar zei: Maar er staat toch “voor JHWH”!?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמח א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Boven op mij was de maan een ware kroon, zo [afbeelding: segoelta]. Daarna werd zij kleiner en daalde af naar haar voeten, zo [afbeelding: segol]. Op dat moment werd over haar gezegd: “Breng voor mij een zoenoffer”, en over haar werd gezegd: “Zij is het brandoffer”. Zij steeg op van haar voeten, waarover gezegd is: “De aarde is de voetenbank van Mijn voeten”, om daarvan te zeggen: “De hemel is Mijn troon.”",
+          "notes": [
+            "De bron bevat tekeningen van de maan in verschillende standen; die zijn hier aangeduid als [afbeelding]."
+          ],
+          "uncertainties": [
+            "De zin begint met een onzekere lezing van het woord ‘boven’ en de tekst is hier niet zeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "7",
+          "nl": "En dit is het geheim van: “Wie rechtvaardig heerst in de vreze van Elohim”, die het oordeel in ontferming verandert. En het geheim van het woord: “De steen die de bouwers verwierpen, is de hoeksteen geworden.” Zo is het: “hwhy”, de letters van JHWH in een andere volgorde.",
+          "notes": [],
+          "uncertainties": [
+            "De letters ‘hwhy’ worden in de bron niet verder toegelicht; de vertaling volgt de tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "8",
+          "nl": "En verder: een lam en twee volmaakte jaarlammeren, tegenover de drie sefirot. Zeven jaarlammeren, tegenover de zeven sefirot. Zeven lammeren zijn de zeven dagen van de maan. “Jaarlammeren”: zonen van de maan, die “jaar” wordt genoemd, want zij is een van de oude jaren.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "9",
+          "nl": "De Trouwe Herder (Raja Mehemna) zei: Zeker, de jaarlammeren zijn genoemd naar de zon (andere lezing: Malchoet), de heilige moeder, van wie gezegd is: “Het gelaat van Mozes was als het gelaat van de zon.” (andere lezing: de maan die “jaar” heet, en die 355 dagen telt). “Jaar” telt 365 dagen: de 365 negatieve geboden, “gij zult niet”, en dat is naar de weg van de linkerzijde. De hogere moeder, de maan, is aan de rechterkant gebonden: de dochter aan de vader, die aan de rechterkant de Chesed is, en zij is gekroond met de 248 geboden en wordt gevonden met de moeder aan de linkerzijde als de letter vav. De dochter met de vader aan de rechterkant (en zij is gekroond met de 248 geboden, en wordt gevonden als vav samen met de moeder; de dochter met de vader aan de rechterkant).",
+          "notes": [],
+          "uncertainties": [
+            "De zin is zeer verdicht; vooral de rol van de letter vav en de rechter- en linkerzijde is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "10",
+          "nl": "En het geheim van het woord: “Met wijsheid heeft Hij de aarde gegrondvest.” Chokhma is Abba, aarde is de dochter. “Hij bevestigde de hemelen”: dat is de zoon, met de moeder, die Bina is. En dit is “Jehahoe”, de Havayot in het midden.",
+          "notes": [],
+          "uncertainties": [
+            "‘Jehahoe’ is een transcriptie van de letters van de Naam in een afwijkende volgorde; de betekenis in deze context is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "11",
+          "nl": "En verder: “en één geitenbok” (Numeri 28:15). Er zijn twee bokken waarover gezegd is: “En hij neemt de twee bokken” enzovoort, “één lot voor JHWH en één lot voor Azazel” (Leviticus 16:8). De bok voor JHWH: vanwege het kleiner worden van de maan, en dat is de ene bok voor JHWH als zondoffer, van de kant van de eenwording (jichoed). Maar bij de bok van Azazel staat niet “één” geschreven, niet “offergave”, niet “vuuroffer”, niet “brandoffer”, maar: “en hij zal hem zenden door de hand van een geschikte man naar de woestenij” (Leviticus 16:21). “Zenden”: zoals Jakob zei: “Dit is een geschenk, gezonden aan mijn heer Esau” (Genesis 32:19). Zo ook is het een steekpenning om de toorn van Samaël te breken, zodat hij het heiligdom niet nadert om te beschuldigen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "12",
+          "nl": "Aan de hond die hongerig is: wie wil dat hij niet bijt, geeft hem vlees om te eten of brood, en laat hem water drinken. En het geheim van het woord: “Als je vijand hongert, geef hem brood te eten” enzovoort. Hierdoor keert de liefde van de mens terug: niet alleen dat hij hem niet met veel smarten laat bijten, maar hij keert terug om zijn verdediger te worden, en zijn liefde keert terug.",
+          "notes": [
+            "Het citaat is Spreuken 25:21."
+          ],
+          "uncertainties": [
+            "De zin “niet alleen dat” volgt een korte, onzekere lezing van de bron."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "13",
+          "nl": "En waarom zonden zij hem door de hand van een man van “ati pegim” (van de gebreken)? Omdat de andere kanten allemaal heersers van gebreken zijn, en zij worden “sjaarim” genoemd, zoals geschreven: “En saters zullen daar dansen” (Jesaja 13:21). Over hen is gezegd: “En zij zullen hun slachtoffers niet langer offeren” (Leviticus 17:7), aan de sjaarim, over wie gezegd is: “Zij offerden aan demonen, niet aan Eloah” (Deuteronomium 32:17). Maar deze bok is van alles afgescheiden en draagt alle zonden van Israël op zich, zoals gezegd is: “En de bok zal op zich al hun ongerechtigheden dragen” (Leviticus 16:22). En verder: nadat hij het genomen en gedragen heeft, draagt de Heilige, gezegend zij Hij, de schuld. Wat is het verschil tussen nosé en nasa? “Nasa” komt van het opnemen; “nosé” is het omhoogbrengen van het opnemen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח א",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "14",
+          "nl": "(en in de eerste groep)??",
+          "notes": [],
+          "uncertainties": [
+            "De bron heeft hier alleen een korte, losse zin met vraagtekens; de betekenis is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח א",
+            "occurrence": 1,
+            "paragraph": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "248b",
+      "title": "III 248b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Maar zeker wordt het aan JHWH geofferd, zoals geschreven: “om verzoening te doen”, om de aangezichten te breken. En alles wordt naar het heiligdom gebracht, maar één deel wordt aan Samaël gegeven, en hij eet het, en hij grijpt niet naar de andere offers. Dit is alleen het zijne: dat niemand anders met hem deelt om ervan te eten. Hij geniet met dit deel te midden van het banket van de koning, en daarom is hij blij, en hij wordt van Israël afgescheiden en klaagt hen niet aan. En als er niet de minder wordende maan was, zouden zij hem niets geven aan het banket van de koning. En wat doet hij bij de minder wordende maan? Omdat hij nadert en zuigt en kracht uit de linkerkant van de maan voor zijn volk neemt en daardoor sterk wordt. En met deze bok wordt hij van alles afgescheiden en profiteert hij daarvan. En omdat de Heilige, gezegend zij Hij, de maan klein heeft gemaakt, brengen zij deze bok naar hem toe, opdat hij daarvan wordt afgescheiden en het heiligdom niet nadert. Daarom hebben wij geleerd: “Breng voor mij een zoenoffer, voor mij.” Omdat zij klein is gemaakt, hebben jullie dit om mijnentwil nodig.",
+          "notes": [],
+          "uncertainties": [
+            "De bron herhaalt “voor mij”; de vertaling volgt dat. De zin over de linkerkant van de maan is niet zeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "En verder: “En op het begin van uw maanden” (Numeri 28:11). De rabbijnen van de Misjna hebben gezegd: toen zij de maanden heiligden volgens het besluit van het gerechtshof, staken zij vuren aan op de toppen van de bergen en zeiden: “Zo, zie en heilig!” Soms keek de maan zo omhoog met haar horens [afbeelding]. En soms keek zij zo naar beneden [afbeelding]. Soms keek zij naar het oosten [afbeelding], soms naar het westen [afbeelding], soms naar het zuiden en soms naar het noorden. En dit is haar blik naar de zes richtingen, die de Tiferet omvat, de letter vav: Gedoela, Gevoera, Tiferet, Netsach, Hod en Jesod.",
+          "notes": [
+            "De bron bevat tekeningen van de maan in verschillende standen; die zijn hier als [afbeelding] weergegeven."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "3",
+          "nl": "Het punt dat van binnen oplicht is Chokhma, en de draad die er omheen loopt is Keter. Dat punt is soms een kroon, soms een troon om op te zitten, soms een voetenbank voor zijn voeten. En waarom werd zij “Levana” genoemd? Naar de witheid van de Halacha, die van binnen is: “Alle glorie van de dochter van de koning is van binnen” (Psalm 45:14). En door het vuur van Bina dat op haar afdaalt, wordt zij wit. En het geheim van het woord: “Al zijn jullie zonden als scharlaken, zij zullen wit worden als sneeuw” (Jesaja 1:18). Wat de rode Adonai van het oordeel in Gevoera was, daar is Bina. Zij wordt wit van de kant van Chesed, waar Chokhma is, en keert terug naar JHWH.",
+          "notes": [],
+          "uncertainties": [
+            "Het woord “Levana” speelt op “wit”; de zin over de rode Adonai van het oordeel is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En wat maakt dat zij van oordeel naar ontferming wordt omgekeerd? De volmaakte rechtvaardigen van de maan komen van de kant van de boom van de kennis van goed en kwaad. Haar schil is donker: “als het een witte vlek is”, zwart is zij. De boze driften, een dienstmaagd en nederig, is er niet, en zij is donker, en zij heeft niets van zichzelf behalve de draad die op haar schijnt. Die leent haar in de nacht, dat is de ballingschap, en zij wordt in de dag van haar weggenomen, dat is de komende wereld, waarover gezegd is: “Voor jullie die mijn Naam vrezen, zal de zon der gerechtigheid opgaan, met genezing onder haar vleugels” (Maleachi 3:20). Maar de maan van de boom des levens: dat punt van binnen is als een bron die geen einde kent, zoals geschreven: “als water dat niet tekortschiet” (Jesaja 58:11). Zij wordt Ajelet Ahavim (hinde der liefden) genoemd, van de kant van Chesed, dat wil zeggen: “Met eeuwige liefde heb Ik u liefgehad, daarom heb Ik u getrokken met goedertierenheid” (Jeremia 31:3).",
+          "notes": [],
+          "uncertainties": [
+            "De zin “als het een witte vlek is” citeert een term uit de reinheidswetten; de bron is hier onduidelijk en de tekst over de boze driften is onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En zij heeft twee horens van licht, zo [afbeelding]. Soms is de ene hoger dan de andere, zo [afbeelding]; soms zijn de horens gelijk [afbeelding].",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמח ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "249a",
+      "title": "III 249a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "En “in de eerste maand” … enzovoort. Rabbi Abba opende en zei: “Zoals een hert snakt naar beekwater, zo snakt mijn ziel naar U, Elohim” (Psalm 42:2). Dit vers is al eerder uitgelegd. Hier staat “ajil” (hert, mannelijk), en daar staat “ajelet” (hinde, vrouwelijk), want er is mannelijk en er is vrouwelijk. En hoewel er mannelijk en vrouwelijk is, is alles één. Dit “ajil” wordt zowel mannelijk genoemd als vrouwelijk. Daarom staat geschreven: “zoals het hert snakt”, met de vrouwelijke vorm “taarog” en niet de mannelijke vorm “jaarog”. En alles is één.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Hinde van de dageraad” (Psalm 22:1). Wat is “hinde van de dageraad”? Dit is een bijzonder barmhartig dier, dat in de hele wereld geen barmhartiger heeft. Want op het moment dat de tijd haar drukt en zij voedsel nodig heeft voor zichzelf en voor alle dieren, gaat zij naar een verre plaats, en zij komt terug en brengt voedsel. En zij wil niet eten voordat zij is teruggekeerd naar haar plaats. Waarom? Opdat de andere dieren zich bij haar verzamelen en zij hun van dat voedsel uitdeelt. En wanneer zij komt, verzamelen alle andere dieren zich bij haar, en zij staat in het midden en deelt het aan ieder uit. En het teken: “Zij staat op terwijl het nog nacht is en geeft voedsel aan haar huis” enzovoort (Spreuken 31:15). En van wat zij hun uitdeelt, wordt zij verzadigd, alsof zij meer van het voedsel van alle dieren had gegeten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "En wanneer de morgen komt, die “dageraad” heet, komen er weeën van de ballingschap over haar. Daarom wordt zij “hinde van de dageraad” genoemd, naar de duisternis van de morgen, want zij krijgt weeën als een barende vrouw, zoals geschreven: “Zoals een zwangere vrouw die nadert om te baren, wringt zich en schreeuwt in haar weeën” enzovoort (Jesaja 26:17).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Wanneer deelde zij het hun uit? Wanneer de morgen wil komen, terwijl het nog nacht is en de duisternis opstijgt om te verlichten. Zoals gezegd: “Zij staat op terwijl het nog nacht is en geeft voedsel aan haar huis” enzovoort. Zodra de morgen licht is, zijn zij allen van haar voedsel verzadigd. Dan klinkt één stem in het midden van het firmament, en roept krachtig en zegt: “Die dichtbij zijn, keert terug naar uw plaatsen! Die ver weg zijn, ga weg! Ieder verzamel zich op de plaats die hem past!” Zodra de zon opgaat, verzamelt ieder zich op zijn plaats. Dit is wat geschreven staat: “De zon gaat op, dan verzamelen zij zich” enzovoort (Psalm 104:22). En zij gaat overdag, zij wordt zichtbaar in de nacht, en zij deelt uit in de morgen. Daarom wordt zij “hinde van de dageraad” genoemd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Daarna versterkt zij zich als een held, gaat en wordt “hert” genoemd. Naar welke plaats gaat zij?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "(De Trouwe Herder (Raja Mehemna) zei: Op dat moment “deze meesters van de wijsheid” enzovoort, tot “de slang uit de wereld wordt verdreven”. Dit is afgedrukt bij de parasjah Achare Mot, blad 66b, en hierop volgt wat direct daarna staat.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמט א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "7",
+          "nl": "En als je zegt dat zij bij de ajin (zeventig) weeën krijgt, en in twee jaren na twaalfhonderd baart, naar de telling van “honger”: zie, er staat: “Voordat zij weeën krijgt, baart zij” (Jesaja 66:7). En het geheim van het woord: “En het zal geschieden: voordat zij roepen, zal Ik antwoorden” enzovoort (Jesaja 65:24). En wat is “voordat” (andere lezing: “de dag”)? Namelijk: voordat de tweeënzeventig jaren na de twaalfhonderd vervuld zijn. Dat zijn de weeën van de barende; twee messiassen zullen in de wereld onthuld worden. En op dat moment: “En in Zijn tempel zegt alles: Glorie” (Psalm 29:9). En dit hebben wij al verklaard: “De wijzen zullen glorie erven” (Spreuken 3:35).",
+          "notes": [],
+          "uncertainties": [
+            "De zin over de zeventig en de telling van “honger” is in de bron verdicht en niet zeker te lezen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמט א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "8",
+          "nl": "In dat uur zullen deze meesters van de Tora geëerd worden. Zij die zoveel weeën en smarten als van een barende hebben verdragen, en die onder de volken van het land veracht werden, zullen geëerd worden. En onmiddellijk: “JHWH zit op de vloed” (Psalm 29:10), dat is tegen de goddelozen. Wat is “vloed” (mabbul)? Het zijn de oordelen van de vloed, zoals: “Alle bronnen van de grote diepte barstten open, en de sluizen des hemels gingen open” (Genesis 7:11) in de dagen van de tofna. Zo zullen hier oordelen over hen ontwaken, boven en beneden, zonder einde en grens. En alle hoon en spot die de heidense volken van de wereld hebben bedreven tegen de Naam JHWH en tegen Zijn volk, en de vele smaadwoorden die Israël om de Naam JHWH van hen heeft verdragen: van hen allen neemt de Heilige, gezegend zij Hij, wraak. Daarom wordt Hij genoemd: “JHWH is een wreker en vergelder, en houdt toorn jegens hen” (Nahum 1:2).",
+          "notes": [
+            "Tofna is het Aramese woord voor vloed."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמט א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "9",
+          "nl": "En in de eerste maand: wie is “de eerste”? Dat is Nisan. Daar werd dat dier geboren, om te vervullen wat de meesters van de Misjna hebben uitgelegd: “In Nisan werden zij verlost, en in Nisan zullen zij in de toekomst verlost worden.” En met Zijn hand: “Want er is een hand op de troon van JAH” (Exodus 17:16). Daar zweer Ik de nakomelingen van Esau, Amalek, uit de wereld weg te doen. In die tijd: “Trek en neem voor jullie kleinvee, naar jullie geslachten, en slacht het Pesach” (Exodus 12:21). “Trek”: hij trok zijn hand terug van de spotters. In die tijd is gezegd: “Zo zegt JHWH tot de herders die tegen Mij zondigen”, en er staat: “En zij zullen het land van Israël niet betreden” (Ezechiël 13:9). Dit zijn de herders van de kudde, de leiders van de generatie. Daarom is over hen gezegd: “Zie, Ik zal haar verleiden en naar de woestijn brengen, en Ik zal jullie oordelen” enzovoort (Ezechiël 20:35), “zoals Ik jullie vaders heb geoordeeld, die Hij met de plaag der duisternis doodde.”",
+          "notes": [],
+          "uncertainties": [
+            "De uitleg van “trek” als “trek de hand terug” is in de bron kort en onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמט א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "10",
+          "nl": "(Rabbi Elazar zei enzovoort: dat staat op de andere zijde van het blad.)",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמט א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "249b",
+      "title": "III 249b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Zij gaat dertig parasangen van de plaats waar zij uitgaat, en komt in de berg van de duisternis. Zij gaat in die berg van duisternis, en een gekromde slang komt haar tegemoet op haar pad en gaat met haar mee. En zij stijgt van daar op naar de berg van het licht. Zodra zij daar aankomt, laat de Heilige, gezegend zij Hij, een andere slang voor haar komen, en die komt tevoorschijn en beschuldigt de een de ander. En zij wordt gered, en van daar neemt zij voedsel en keert terug naar haar plaats om middernacht. Vanaf het midden van de nacht begint zij te delen tot de duisternis van de morgen opstijgt. Zodra de dag verlicht, gaat zij weg en wordt zij niet gezien, zoals gezegd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "En op het moment dat de wereld regen nodig heeft, verzamelen zich alle andere dieren bij haar, en zij klimt naar de top van de hoge berg. Haar hoofd is gewikkeld tussen haar knieën, en zij kreunt, kreun na kreun. De Heilige, gezegend zij Hij, hoort haar stem, en Hij wordt vervuld van ontferming en heeft medelijden met de wereld. Zij daalt af van de top van de berg, rent en verbergt zichzelf. En alle andere dieren rennen achter haar aan en vinden haar niet. Dit is wat geschreven staat: “Zoals een hert snakt naar beekwater” (Psalm 42:2). Wat is “naar beekwater”? Naar de beekwateren die zijn opgedroogd, en de wereld dorst naar water. Dan “snakt” zij.",
+          "notes": [],
+          "uncertainties": [
+            "“Tussen haar knieën” is een vrije weergave van een onzekere zin in de bron."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Op het moment dat zij zwanger is, is zij verborgen. Zodra de tijd komt om te baren, jammert zij en roept zij stem na stem, tot zeventig stemmen, naar het getal van de woorden van “Moge JHWH u antwoorden op de dag der benauwdheid” (Psalm 20). Dat is het lied van deze zwangere. En de Heilige, gezegend zij Hij, hoort haar en komt haar te hulp. Dan laat Hij één grote slang uit de donkere bergen komen, en hij komt tussen de bergen. Zijn mond likt het stof. Hij bereikt dit hert, komt en bijt haar op die plaats twee keer. De eerste keer komt er bloed uit, en zij likt het. De tweede keer komt er water uit, en alle dieren die in de bergen zijn drinken ervan, en zij gaat open en baart. En jouw teken: “En hij sloeg de rots met zijn staf tweemaal” (Numeri 20:11), en er staat: “En de gemeente dronk, en hun vee” (ibid.).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Op dat moment, toen de Heilige, gezegend zij Hij, medelijden had met haar, over deze daad van de slang: wat staat er? “De stem van JHWH doet de hinden baren, en ontbloot de bossen” enzovoort (Psalm 29:9). “De stem van JHWH doet de hinden baren”: dat zijn de weeën en smarten die de zeventig stemmen opwekken. Onmiddellijk: “en ontbloot de bossen”, om die slang te laten voorbijgaan en opdat dat dier tussen hen openbaar wordt om te gaan.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "En “in Zijn tempel”: wat is “in Zijn tempel”? In de tempel van de Heilige, gezegend zij Hij, openen al die legers en zeggen: “Glorie.” Wat is “glorie”? “Gezegend is de glorie van JHWH vanuit Zijn plaats” (Ezechiël 3:12).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“En in de eerste maand”: wie is de eerste maand? Dat is de maand waarin dit dier openbaar werd en zich in haar versterkte, en naar de wereld kwam op de veertiende dag.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "“Op de veertiende”: dit zijn de andere dieren, die elk tien, tien aan elke kant van de vier zijden van de wereld zijn. En in de oude boeken zijn het tien en één aan elke kant voor de vier zijden, en dat zijn veertien. Zodra deze vier zich verenigen en worden geordend met die tien aan de rechterkant, dan zijn het veertien (jod-dalet) met vreugde, om dit dier in haar orde te brengen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Rabbi Elazar zei: Zeker, zo is het. En kom zien: er staat “Trek en neem voor jullie kleinvee” enzovoort (Exodus 12:21). “Trek”: wat is “trek”? Zoals iemand die van de ene plaats naar deze plaats trekt: de hogere dagen trekken naar de lagere dagen. De hogere dagen zijn 366 naar de telling van “trek” (mesjechu).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 8
+          }
+        },
+        {
+          "id": "9",
+          "nl": "De Trouwe Herder (Raja Mehemna) zei: Deze woorden zijn verborgen en moeten voor de metgezellen geopend worden, want wie ze verbergt, de verborgen schatten van de Tora, bedroeft ze. Want voor de goddelozen keren de lichten van de geheimenissen zich tot duisternis, en dit is een gelijkenis met geld dat verborgen is: wie het graaft totdat het aan het licht komt, dat is niet van hemzelf. Hij keert terug in zijn dwaasheid, in duisternis en kabbala. Voor wie het eigen is, is het licht. Daarom is het de mens toegestaan de verborgen geheimenissen van de Tora te onthullen.",
+          "notes": [],
+          "uncertainties": [
+            "De zin over “kabbala” en de dwaasheid is in de bron onduidelijk; de vertaling is een lezing van de tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "10",
+          "nl": "“Op de tiende”: negen zijn het aan elke kant, tegenover de negen maanden van de vrouw die baart, naar het getal Ach (9). Wie baart de dalet uit één? Ach is negen voor de vier zijden van de dalet. En dat zijn veertig. Ach is “zachor” (gedenk), de dalet is “sjamor” (bewaar). Zo blijven er tweeënveertig over, de glorie waarvan gezegd is: “Gezegend zij de naam van de glorie van Zijn koninkrijk voor eeuwig en altijd.” En de glorie is 32, vier keer voor elke zijde van de dalet. Zie: 64 voor de vier zijden, 256. En wij hebben verklaard: glorie boven, 32 beneden. Daarom …",
+          "notes": [],
+          "uncertainties": [
+            "De getalsverhoudingen zijn in de bron niet helder en de zin eindigt midden in een betoog."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רמט ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "250a",
+      "title": "III 250a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "De lagere dagen: soms zijn het er 355, en op het moment dat de maan volledig verlicht is, stijgen zij op om die 365 dagen te worden, naar de telling van “trek”, min één.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "“Trek”: de hogere dagen naar de lagere dagen, zodat alles samen in één gemeenschap is. En wie trekt hen? Dit zijn de tien aan de rechterkant. Want er staat “op de tiende”: had het niet “op tien” (ba-asara) moeten zijn? Wat is “op de tiende”? Negen zijn er aan elke kant, en één punt dat in het midden loopt, zo [figuur 1]. Dat punt maakt het tien. Daarom “op de tiende”, zoals gezegd: “Gedenk en bewaar.” De letter bet wijst op de dienst “op tien”: dat zijn negen dagen in dat punt.",
+          "notes": [],
+          "uncertainties": [
+            "De functie van de letter bet en de uitleg van “op tien” zijn in de bron onduidelijk."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "“Voor deze maand”: de dagen van de rechterkant, opdat deze met dit verbonden wordt, zodat alles één is. Wanneer zij de vier zijn, worden zij met de vier zijden verbonden, die zich met hen verenigen. Dan wordt dat dier geboren, en de slang gaat weg. Op dat moment heiligen zij dit dier van boven en noemen het “glorie”. Dan wordt de vastgestelde tijd, het feest, geheiligd, wat tot dan toe niet was. En nu noemen zij het “glorie”. Dit is wat geschreven staat: “En in Zijn tempel zegt alles: glorie” (Psalm 29:9).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Wie is “Zijn tempel”? Dit is de hoge, innerlijke tempel, waar alles geheiligd wordt. Daar worden geheiligd die geheiligd worden. Hoe wordt men in die tempel geheiligd? Eerst worden de poorten geopend: een verborgen sleutel wordt klaargemaakt, en één poort wordt aan de zuidzijde geopend. Dan treedt de grote priester door die opening en maakt hij zich gereed met zijn sieraden en versieringen, en hij wordt bekroond met de kroon der heiligheid. Hij draagt de borstplaat, de efod en de mantel van zeventig bellen en granaatappels, dat zijn de gouden bel en de granaatappel, en het plaatje van de heilige kroon op zijn voorhoofd, dat “plaatje van de kroon der heiligheid” heet. Hij versiert zich met vier gouden kleden en vier witte kleden. Op dat plaatje schitteren en fonkelen tweeënveertig letters. En die hele tempel wordt verlicht met hoge lichten.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Die sleutel wordt omgedraaid en opent de Andere Kant aan de noordzijde. Dan treedt Levi binnen, het tiende van Jakob dat voor de Heilige, gezegend zij Hij, is afgezonderd, met de harp van tien snaren bij zich, en hij wordt met zijn kronen versierd. Dan wordt de sleutel omgedraaid en opent in die tempel één poort: de poort die in het midden staat, de pilaar aan de oostzijde.",
+          "notes": [],
+          "uncertainties": [
+            "Het werkwoord bij de sleutel en de Andere Kant is in de bron niet eenduidig."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Zij verenigen elke dag twee keer, waarbij wij twee keer “glorie” zeggen, dat is 64, en twee keer de dalet van “echad” (één), wat 72 maakt. Hier de vier van één: het volmaakte van de 42 namen en het volmaakte van de 72 namen. Daarom zeggen wij in de psalm van David: “Wie is deze Koning der glorie? JHWH, sterk en machtig” (Psalm 24:8), en de tweede keer: “Wie is deze Koning der glorie?” (Psalm 24:10).",
+          "notes": [],
+          "uncertainties": [
+            "De getallenrekening met de dalet van “echad” is in de bron niet zeker te lezen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנ א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "7",
+          "nl": "Die tempel wordt gedraaid en opent een andere poort aan de zuidzijde (andere lezing: noordzijde) met tweeënzeventig kronen. Daarna wordt de derde poort geopend aan de oostzijde, met vijftig (en twee) lichten van de vijftig poorten van Bina. Daarna wordt een andere poort geopend aan de noordzijde (andere lezing: westzijde) met tweeënzeventig kronen. En al deze tellen samen 248, naar het getal van de woorden van de paragrafen van het Sjema.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנ א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "8",
+          "nl": "En wat in het begin dat dier klein was, werd op dat moment groot. Dit is wat geschreven staat: “Heel de aarde is vol van Zijn glorie” (Jesaja 6:3). Dat is de glorie boven en beneden. Wanneer men komt tot de achttien (chai) werelden, dat zijn de achttien zegeningen van het gebed, en men opent met: “Adonai, open mijn lippen, en mijn mond zal Uw lof verkondigen” (Psalm 51:17), dan verbindt zich daarmee de middelste pilaar in de liefde van het kussen van de lippen. Dat zijn Netsach en Hod, en de tong daartussen is rechtvaardig, de tong van de geleerden. Op dat moment kuste Jakob Rachel (Genesis 29:11). Dan noemen zij dat dier “glorie, glorie”: Abba en Ima. “Heilig, heilig”: twee(?) maanden worden naar behoren geheiligd. Dan: “En in de eerste maand”: de eerste, zeker.",
+          "notes": [],
+          "uncertainties": [
+            "Het getal “twee” bij de maanden is in de bron met een vraagteken aangegeven."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנ א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Dan: “trekken”. Daarom: “op de tiende van deze maand”, dat de heilige maan met de zon verenigd wordt, waarvan gezegd is: “Want JHWH Elohim is zon en schild (Sebaot)” (Psalm 84:12). En wat een klein punt was (andere lezing: zo) [afbeelding] wordt gevuld met de maan, en dan is zij de volle maand …",
+          "notes": [],
+          "uncertainties": [
+            "De zin eindigt midden in de bron; het slot van het betoog staat op het volgende blad."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנ א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "250b",
+      "title": "III 250b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Hij treedt binnen en wordt met zeventig kronen gekroond, en wordt gekroond met de vier letters die twaalf zijn. Hij wordt versierd met de graveringen van tweehonderd en zeventigduizend werelden, en wordt versierd met kronen van het ene uiteinde van de wereld tot het andere, met vele kostbare kleden en vele heilige kronen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Die sleutel wordt omgedraaid en opent voor hem alle verborgen poorten en alle verborgen poorten van heiligheid. Hij wordt daarin geheiligd en blijft daar als een koning. Hij wordt met vele zegeningen gezegend en met vele kronen versierd. Dan komen zij allen samen in één gemeenschap en worden zij naar behoren met hun kronen gekroond. Zodra zij naar buiten komen, wordt Levi gewekt met zijn versieringen, en dit dier wordt gewekt en maakt zichzelf klein uit liefde voor het lied. Hoe maakte zij zichzelf klein uit liefde voor het lied? Zij maakte zichzelf stap voor stap kleiner, totdat zij één punt werd.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Zodra zij zichzelf klein heeft gemaakt, staat geschreven: “En een man uit het huis van Levi ging heen en nam een dochter van Levi” (Exodus 2:1). “Dochter van Levi” zeker, van de linkerkant. Hoe pakt hij haar? Hij reikt zijn linkerhand onder haar hoofd uit, uit liefde voor haar. En als je zegt: aangezien zij één punt is, hoe kan hij zich met een klein punt verenigen? Maar ten opzichte van de hoge: alles wat klein is in een woord, dat is lof, en dat is verheffing, en de grootheid van de hoge grootheid.",
+          "notes": [],
+          "uncertainties": [
+            "De slotzin over de hoge grootheid is in de bron kort en niet eenduidig."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Onmiddellijk wekt de grote priester haar, pakt haar vast en omhelst haar. Want als zij groot was, zouden zij haar in het geheel niet kunnen verenigen. Maar zodra zij zichzelf klein heeft gemaakt en één punt is geworden, verenigen zij zich met haar en brengen haar omhoog. Zodra zij haar omhoogbrengen en zij tussen deze twee zijden zit, verbindt zich de pilaar die in het midden staat met haar, in de liefde van het kussen, in de liefde van één gemeenschap. Dan kuste Jakob Rachel. In de liefde van het kussen hechten zij zich aan elkaar zonder scheiding, totdat de ziel van de verrukkingen naar behoren is aangenomen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Op het moment dat de ziel van de verrukkingen naar behoren is aangenomen en haar legers wil bevelen, verzamelen zij zich allen en roepen haar uit de heilige tempel: “Glorie, glorie, glorie!” In de heilige tempel openen Abba en Ima en zeggen: “Heilig, heilig.” Dan wordt de maand naar behoren geheiligd, en dan staat geschreven: “En in de eerste maand”: de eerste, zeker. Daarom: “trekken” enzovoort. Daarom: “op de tiende van deze maand”, dat de maan met de zon verenigd wordt. En wat één punt was toen zij afdaalde, breidt zich stap voor stap uit en wordt vol. De letter hee wordt aan alle kanten vol, en wordt naar behoren geheiligd.",
+          "notes": [],
+          "uncertainties": [
+            "De zin over de letter hee die vol wordt is in de bron niet helder; de vertaling volgt de tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Rabbi Chijja opende en zei: “Op de veertiende dag van de eerste maand is het Pesach” enzovoort (Numeri 28:16). Waarom is het lam het Pesach? Maar het angstbeeld van de Egyptenaren en hun elohim was het lam, omdat de Egyptenaren het sterrenbeeld Ram dienden, en daarom dienden zij het lam. Kom zien: er staat: “Zullen wij de gruwel van Egypte offeren?” (Exodus 8:22). Wat is “gruwel van Egypte”? Zou er staan “gruwel van Egypte” omdat zij dat haatten?! Maar het angstbeeld en hun elohim werden “gruwel van Egypte” genoemd, zoals geschreven: “als de gruwelen der volken”, het angstbeeld van de andere volken.",
+          "notes": [
+            "Elohim wordt hier als gewone naam voor de god van de Egyptenaren gebruikt."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Kom zien de wijsheid van Jozef: er staat: “En uit het uiterste van zijn broers nam hij vijf mannen” (Genesis 47:2). Zou een koning die over het hele land heerste, en die een vader voor de koning was, zo doen, en zijn broers laten haten en hen niet achten?!",
+          "notes": [
+            "Jozef was een vader voor de farao (Genesis 45:8)."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "En de maan wordt vol zo [afbeelding]: “Heel de aarde is vol van Zijn glorie” (Jesaja 6:3). Eerst was zij onvolledig, nu is zij volledig.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "9",
+          "nl": "De Trouwe Herder (Raja Mehemna) zei: Zoals het woord “makel” (staf) voor al de mensen van zijn huis, en dat is de taal van de letter vav. En het is de staf waarin tien letters zitten. En daarmee sloeg de Heilige, gezegend zij Hij, met Zijn hand de tien plagen. En omdat alle plagen van de kant van de he waren.",
+          "notes": [],
+          "uncertainties": [
+            "De zin over de tien letters in de staf en de he is in de bron verdicht en niet zeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Rabbi Akiva zegt: Waarvandaan dat elke plaag die de Heilige, gezegend zij Hij, over de Egyptenaren bracht, in Egypte vijf plagen was? enzovoort. Zeg dan vanaf nu: enzovoort. En de he gaat met de jod omhoog tot vijftig plagen. Vijf maal vijftig, dat zijn resj-nun (250). Daarom: “En bij de zee werden zij geslagen met resj-nun plagen” (dat is tweehonderdvijftig).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Jozef zei: “Het beste van het land Egypte is Ramses”, en dat land werd afgezonderd voor hun angstbeeld, om te weiden en te wandelen in alle genoegens van de wereld. En alle Egyptenaren achtten hen die herders zijn …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנ ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "251a",
+      "title": "III 251a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Maar zeker: de gruwel van Egypte, zo worden het angstbeeld en hun elohim genoemd. Daarom staat geschreven: “Zullen wij de gruwel van Egypte offeren?” (Exodus 8:22).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Jozef zei: “Het beste van Egypte is het land Ramses”, en dat land werd afgezonderd voor hun angstbeeld, om te weiden en te wandelen in alle genoegens van de wereld. En alle Egyptenaren achtten degenen die hun angstbeeld hoeden naar hun angstbeeld. Ik zal mijn broers dat land laten erven, en de Egyptenaren zullen zich voor hen neerbuigen en hen naar behoren achten. En dat is wat geschreven staat: “Want een gruwel voor de Egyptenaren is elke herder van schapen” (Genesis 46:34).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Josi zei: Maar wij hebben geleerd: zoals de Heilige, gezegend zij Hij, afrekent met hen die afgoden dienen, zo rekent Hij af met de afgoden zelf! En zou Jozef zijn broers tot afgoderij hebben aangezet?! Hij zei tegen hem: Jozef heeft zijn broers geen afgoderij laten bedrijven. Maar hij maakte hen heersers over hun afgoden, om hun afgoderij onder hun hand te onderwerpen en hen met de staf te besturen. Jozef zei: Als mijn broers over hun afgoden kunnen heersen, dan zeker ook over zichzelf. Daarom zette hij hen in het beste van het land en stelde hen over het hele land.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "En daarom: waarom is het lam het Pesach? Maar het angstbeeld van de Egyptenaren en hun elohim was het lam. De Heilige, gezegend zij Hij, zei: Vanaf de tiende van de maand, neem hun angstbeeld van de Egyptenaren, grijp het en laat het gebonden zijn, en het wordt door jullie gegrepen: één dag, twee dagen, enzovoort. En op de vierde dag leiden zij het ter berechting en verzamelen zij zich eromheen. En toen de Egyptenaren het geluid hoorden van hun angstbeeld dat door de handen van Israël werd gegrepen, en zij het niet konden redden, waren zij daar. Het was zwaar voor hen, alsof zijzelf gebonden waren voor de slacht.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "De Heilige zei: Het zal gegrepen zijn in jullie macht, dag na dag, vier dagen, opdat de Egyptenaren het gegrepen zien. En op de vierde dag leiden zij het ter dood, en de Egyptenaren zullen zien hoe jullie het oordeel erover voltrekken. Dit was voor hen zwaarder dan alle slagen die de Heilige, gezegend zij Hij, hun had toegebracht: de oordelen die zij over hun angstbeeld zouden voltrekken. Daarna oordelen zij het met vuur, zoals geschreven: “De gesneden beelden van hun elohim zult gij met vuur verbranden” (Deuteronomium 7:25).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Naar hun angstbeeld, zoals hun angstbeeld: dit vroeg Jozef aan Farao, heerschappij voor zijn broers over de angstbeelden van de Egyptenaren, die onder zijn hand gebogen worden als knechten na hun koningen, zodat zij allen door de naam JHWH van hun kant gebogen worden, en in de wereld heerst niemand dan de naam JHWH. En alle opzieners werden onder zijn hand gebogen, om hun te tonen dat Hij van hen zal afrekenen, zoals geschreven: “En over alle elohim van Egypte zal Ik oordelen, Ik ben JHWH” (Exodus 12:12). Wanneer zij de mensen misleiden en zichzelf tot goden maken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנא א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "7",
+          "nl": "Omdat Taleh (de ram) zijn eigen opziener is en boven alle opzieners van vreemde goden staat, heeft de Heilige, gezegend zij Hij, Israël aangesteld: “En zij nemen voor zich een schaap per vaderhuis, een schaap per huis” (Exodus 12:3), en Hij stelde hen daarover aan. Zij grijpen het in hun macht, één dag, twee en drie. En daarna leiden zij het ter berechting voor de ogen van alle Egyptenaren, om hun te tonen dat hun elohim in de macht van Israël is, om het oordeel over hem te voltrekken. Daarom: “Eet het niet rauw, noch gekookt in water, maar geroosterd met vuur, met zijn kop op zijn poten en zijn ingewanden” (Exodus 12:9), om het oordeel met het geroosterde vuur te zijn.",
+          "notes": [],
+          "uncertainties": [
+            "De rol van Taleh (de ram) als opziener is in de bron verdicht; de vertaling volgt de tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנא א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "8",
+          "nl": "En Hij liet het op de markt werpen om het te schande te maken, en daarom: “En gij zult geen been daarin breken” (Exodus 12:46). En Hij bestemde de vierde dag, nadat het drie dagen gebonden was, om het oordeel erover te voltrekken. Dit was voor hen zwaarder dan alle plagen die de Heilige, gezegend zij Hij, door de hand van de Trouwe Herder over hen bracht. En niet alleen dat: Hij bestemde ook dat zij het niet met gretigheid zouden eten. En zodra zij zien dat het op de markt ligt en zij het niet kunnen redden, is dat het zwaarst van alles voor hen.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנא א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "9",
+          "nl": "En niet alleen dat: over hen is gezegd: “En uw staf in uw hand” (Exodus 12:11), om alle angstbeelden van Egypte onder hun hand te onderwerpen. En omdat hij de eerstgeborene en de grootste van alle opzieners is, staat geschreven: “En JHWH sloeg alle eerstgeborenen” (Exodus 12:29).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנא א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "10",
+          "nl": "Na dit alles staat geschreven: “Er zal geen gezuurd brood gegeten worden; zeven dagen eet men daarop ongezuurde broden, het brood van ellende”, en er staat: “Alles wat gezuurd is, zult gij niet eten” (Exodus 12:20). De Trouwe Herder (Raja Mehemna) zei: Waarom bestemde Hij dat men zeven dagen geen gezuurd brood eet, en daarin ongezuurde broden eet? En waarom “zal niet gegeten worden” en waarom “zult gij niet eten”?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנא א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "11",
+          "nl": "Maar: zeven planeten, dat zijn de letters van “Sjatsam Chanachal”, dat zijn Sjabtai, Tsedek, Maadiem, Chamah, Noga, Kochav en Levana. En zij zijn van de kant van goed en kwaad. Het binnenste licht is matsa, de buitenste schil is chametz. Chametz is mannelijk, machmetset is vrouwelijk. De binnenste matsa wordt bewaard, en dat zijn de zeven meisjes die geschikt zijn om haar uit het huis van de koning te geven (Ester 2:9). En over hen is gezegd …",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנא א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "251b",
+      "title": "III 251b",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "De Heilige zei: “Eet het niet rauw”, opdat men niet zegt: uit welgevallen en lust hebben zij het zo gegeten, zoals hun angstbeeld dat wil. Maar bereid het geroosterd en niet gekookt. Want als het gekookt was, zou het verborgen zijn en niet gezien worden. De vorm ervan moet zo zijn dat men het ziet: geroosterd in het vuur, opdat de geur ervan opstijgt. En verder: zijn kop gebogen op zijn enkels, opdat men niet zegt: het is een dier of iets anders. Maar opdat men weet dat dit hun angstbeeld is. En verder: dat men het niet met lust eet, maar op zeven manieren met spot en vernedering. En verder: “En gij zult geen been daarin breken”, opdat zij hun eigen lichaam liggen zien op de markt en het niet kunnen redden. Daarom staat geschreven: “En aan hun elohim voltrok JHWH oordelen” (Exodus 12:12), veel oordelen. Verder: “en uw staf in uw hand”, en niet het zwaard, de speer en de rest van het krijgstuig.",
+          "notes": [],
+          "uncertainties": [
+            "De zin over de zeven manieren en de gebogen kop is in de bron verdicht."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Rabbi Jehoeda zei: Dit is al verklaard: de Egyptenaren dienden het sterrenbeeld Ram, en daarom dienden zij het lam. Rabbi Josi zei: Als het zo is, zouden zij de ram dienen en niet het lam? Hij zei tegen hem: Zij dienden alles! Maar het sterrenbeeld Ram daalt af en stijgt op in de ram en het lam, en daarom dienden zij alles. Hij zei tegen hem: Zo heb ik gehoord dat elk groot vee hun angstbeeld was, en daarom doodde de Heilige, gezegend zij Hij, elke eerstgeborene van het vee. En het is al gezegd dat dit de treden van boven zijn, die zo genoemd worden.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Rabbi Elazar zei: Er staat: “Alles wat gezuurd is, zult gij niet eten” (Exodus 12:20), en er staat: “Gezuurd brood zal niet gegeten worden” (Exodus 13:3). Maar het ene is mannelijk en het andere vrouwelijk. Rabbi Sjimon zei: Elazar, mijn zoon! Bij het ene staat “zult niet eten” en bij het andere “zal niet gegeten worden”. Waarom staat er niet “zult niet eten”? Maar de vrouwelijke, wier weg verzwakt is, is met een waarschuwing, zeker. De mannelijke, die vastgehouden wordt aan de draad van grotere zuiverheid, met een verzoek. Daarom staat geschreven: “zal niet gegeten worden” en “zult niet eten”.",
+          "notes": [],
+          "uncertainties": [
+            "De uitleg van “verzwakte weg” en de tegenstelling mannelijk en vrouwelijk is in de bron niet eenduidig."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא ב",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "4",
+          "nl": "Hij zei tegen hem: Vader, er staat toch: “Gij zult er geen gezuurd brood op eten” (Deuteronomium 16:3)? Hij zei tegen hem: Ik heb meer inzichten toegevoegd om het offer te eren. Maar eerst met een verzoek: “zal niet gegeten worden”, daarna met een waarschuwing: “zult niet eten”. Dat is het zwaarste van beide.",
+          "notes": [],
+          "uncertainties": [
+            "De zin over de “meer inzichten” is onzeker; het woord dat hier staat kan ook anders gelezen worden."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא ב",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Waarom “machmetset”? Omdat daar de geur van de dood is. Chametz is mannelijk, machmetset is vrouwelijk: “haar voeten dalen af naar de dood” (Spreuken 5:5). Aan het begin en het eind van het woord vind je haar: de letters mem en tav, de letters van “mawet” (dood). Daarom: wie chametz eet met Pesach, bij hem wordt de dood eerder gebracht, en hij moet weten dat hij sterft in deze wereld en in de komende wereld, zoals geschreven: “En die ziel zal uitgeroeid worden” (Numeri 9:13).",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא ב",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "6",
+          "nl": "Waarom wordt “matsa” zo genoemd? Zo hebben wij geleerd: “Sjaddai”, omdat Hij tot Zijn wereld heeft gezegd: “Genoeg” (dajjie), dat Hij tot onze plagen zegt: “Genoeg.” Zo ook: matsa verdrijft en verjaagt alle kwade kanten en voert er strijd tegen. Zoals de mezoeza, die demonen en schadelijke geesten van de deur verjaagt, zo verjaagt zij hen uit alle heilige woningen, en voert zij strijd en twist tegen hen, zoals gezegd: “Massa en Meriba” (Exodus 17:7). Maar massa is met een samech?! De Aramese vertaling van massa is “mitsvota”, en dat is matsa.",
+          "notes": [],
+          "uncertainties": [
+            "De woordspeling op “Sjaddai” en “genoeg” en de vertaling van “massa” zijn in de bron onzeker."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא ב",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Rabbi Sjimon opende en zei: “Bestraf het gedierte van het riet, de kudde der machtigen met de kalveren der volken” (Psalm 68:31). “Bestraf het gedierte”: dit is het dier waarmee Esau verenigd is. “Riet”: wij hebben geleerd dat op de dag dat koning Salomo de dochter van Farao nam, Gabriël een riet in de grote zee plantte, en daarop de stad Rome werd gebouwd. Wat is “riet”?",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנא ב",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        },
+        {
+          "id": "8",
+          "nl": "“En jullie zullen de matsot bewaren” (Exodus 12:17). De matsa wordt bewaard voor haar meester, die de vav is, en daarin wordt het gebod voltrokken. En wie haar bewaart bij Jah(?), die verborgen zijn in de letters mem en tsadi van matsa, dat zijn jod-mem en hee-tsadi. De Heilige, gezegend zij Hij, beveelt haar zeven zegeningen te zegenen in de nacht van Pesach, dat zijn haar zeven meisjes, Sjatsam Chanachal. En Hij beveelt om chametz en machmetset weg te nemen, dat zijn de donkere wolken die de lichten van de zeven planeten bedekken, waarover gezegd is: “En zij kwamen in haar binnenste, en men wist niet dat zij daarin kwamen, en hun aanzien was slecht, donker als in het begin” (Genesis 41:21). Want zo donker is hun wolkendek, dat de lichten hen niet kunnen verlichten. Daarom: “en men wist niet dat zij in haar binnenste kwamen.”",
+          "notes": [],
+          "uncertainties": [
+            "De zin over “Jah(?)” is in de bron onduidelijk; “binnenste” is een letterlijke weergave van een onzeker woord."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנא ב",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "9",
+          "nl": "Rabbi Sjimon opende en zei: “Bestraf het gedierte van het riet, de kudde der machtigen met de kalveren der volken” (Psalm 68:31). “Bestraf het gedierte van het riet”: dit is het riet waarmee Esau verenigd is, de grote stad Rome, waarin Gabriël het riet in de grote zee plantte en zij er een grote stad van Rome op bouwden. Het riet van chametz. En wanneer de verlossing voor Israël komt, zal Hij het breken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנא ב",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "252a",
+      "title": "III 252a",
+      "volume": 3,
+      "completeFolio": true,
+      "passages": [
+        {
+          "id": "1",
+          "nl": "Dit is het mannelijke van dit kwade dier, dat een kleine zijde heeft in de eenheid van heiligheid. Zeker is het het riet dat in de grote zee geplant is, en daarom heerst zij over de wereld. En over deze heerschappij staat geschreven: “Riet en bies verwelken” (Jesaja 19:6). Het riet is de heerschappij, en het hoofd van alle koninkrijken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנב א",
+            "occurrence": 1,
+            "paragraph": 1
+          }
+        },
+        {
+          "id": "2",
+          "nl": "Ook: het riet, dat de Heilige, gezegend zij Hij, bereid is te breken zoals dit riet. Kom zien: in Egypte heerste zij, en daaruit kwamen vele heerschappijen voort, en alles is in het geheim van de chametz. Toen de Heilige, gezegend zij Hij, haar brak, haalde Hij de chametz eruit en bracht Hij de matsa binnen. Hoe? Met de kleinste draad van alles: Hij brak de chet van chametz, en het werd matsa. Dat zijn de letters. Maar de chet van dit dier, dat chametz heet, en daarom heet het “gedierte van het riet”, dat gemakkelijk te breken is als dit riet. Hoe werd het gebroken? Met een kleine draad als een mug: Hij brak de chet, en het werd van zijn kracht ontdaan en werd matsa. Daarom staat geschreven: “Bestraf het gedierte van het riet”: de Heilige, gezegend zij Hij, bestrafte het, en de chet van chametz werd gebroken en werd he. En de Heilige, gezegend zij Hij, beveelt dat riet te breken. Zoals zijn dunne been van het riet gebroken zal worden, en “zie” zal blijven: “Zie, Adonai JHWH komt met kracht, en Zijn arm heerst voor Hem; zie, Zijn loon is bij Hem, en Zijn werk gaat voor Hem uit” (Jesaja 40:10). Wat is “Zijn werk”? Dat is het werk van die kof, die gebroken zal worden, en zij is “werk voor Hem”. Hij zal Zijn been laten overgaan, en het zal “zie” zijn: “De eerste voor Sion: zie, zie hen” (Jesaja 41:27).",
+          "notes": [],
+          "uncertainties": [
+            "De zin over de kleine draad als een mug en de letter kof is in de bron verdicht; de vertaling volgt de tekst."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "דף רנב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "3",
+          "nl": "Dit is wat geschreven staat: “Bestraf het gedierte van het riet, de kudde.” En onmiddellijk wordt chametz uit de wereld weggenomen; haar machmetset is Rome. En matsa wordt in de wereld geopenbaard, dat is het heiligdom van de Eerste en de Tweede Tempel.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנב א",
+            "occurrence": 1,
+            "paragraph": 1
+          },
+          "sectionTitle": "Raja Mehemna"
+        },
+        {
+          "id": "4",
+          "nl": "De heilige lamp (andere lezing: de Trouwe Herder) zei: Deze zijn tegenover de dochter van het rechteroog en de dochter van het linkeroog. En deze zijn tegenover “lechem misjne” (dubbel brood): Groot-Rome, Klein-Rome. Tegenover de twee wolken die de dochter van het rechter- en het linkeroog bedekken, en die zijn tegenover zuurdesem en chametz. En totdat deze uit de wereld verwijderd zijn, “bal jeraeh, bal jimatsa”, zal een van hen, het eerste en het tweede huis, in de wereld niet openbaar worden, en de genezing van de wolken van het oog, die verduisterd zijn voor de dochter van het rechter- en linkeroog. Wat zal hun genezing zijn? De bitterheid van het kalf. Dat is: “Daar zal het kalf weiden, en daar zal het rusten” (Jesaja 27:10). “Daar zal het kalf weiden”: dat is de Messias, zoon van Jozef, waarover gezegd is: “De eerstgeborene van zijn stier, pracht is hem” (Deuteronomium 33:17). “En daar zal hij rusten”: dat is de Messias, zoon van David. De een zal Groot-Rome voorbijgaan, en de ander zal Klein-Rome voorbijgaan. Michaël en Gabriël staan tegenover hen.",
+          "notes": [],
+          "uncertainties": [
+            "De zin over de bitterheid van het kalf en de wolken van het oog is in de bron onduidelijk."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנב א",
+            "occurrence": 1,
+            "paragraph": 2
+          }
+        },
+        {
+          "id": "5",
+          "nl": "Daarom: de chet, die de kleine draad is, breekt Hij, en laat de he op haar plaats komen. Want eerst: “Riet en bies verwelken.” Riet is de heerschappij van Rome, en bies is voor alle koningen. Die de Heilige, gezegend zij Hij, in de toekomst zal breken.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנב א",
+            "occurrence": 1,
+            "paragraph": 3
+          }
+        },
+        {
+          "id": "6",
+          "nl": "“Bestraf het gedierte van het riet”: bestraf dat kwade dier, de chet van chametz, en haar been wordt gebroken van machmetset, waarvan gezegd is: “haar voeten dalen af naar de dood”. En verder: “Bestraf het gedierte van het riet”: het been van de kof wordt van het riet gebroken, en “zie” blijft. Onmiddellijk: “Zie, JHWH Elohim komt met kracht” (Jesaja 40:10), “De eerste voor Sion: zie, zie hen; en aan Jeruzalem geef Ik een bode” (Jesaja 41:27). “Zie” (hinne) is zestig na de twaalfhonderd. En de heilige lamp (Botsina Kadisja) zei: “Alle ziel van het huis van Jakob, zesenzestig” (Genesis 46:26). Zestig voor het opwekken van de eerste Messias, en zes voor het opwekken van de tweede Messias. Er blijven zes jaren over van de tweeënzeventig, om daarin te vervullen: “Zes jaar zult gij uw akker bezaaien, en zes jaar uw wijngaard snoeien, en gij zult de opbrengst ervan verzamelen” (Leviticus 25:3), waarvan gezegd is: “Israël is heilig voor JHWH, het eerste van zijn oogst” (Jeremia 2:3).",
+          "notes": [],
+          "uncertainties": [
+            "De getalsrekening van “zie” (hinne) als zestig is in de bron aangegeven, maar het verband met de twaalfhonderd is niet helder."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנב א",
+            "occurrence": 1,
+            "paragraph": 4
+          }
+        },
+        {
+          "id": "7",
+          "nl": "Wat staat er dan hierboven? “Juicht voor Jakob met vreugde” (Jeremia 31:7). Maar er zullen vier verlossingen zijn, tegenover de vier bekers van Pesach, omdat Israël verspreid is over de vier hoeken van de wereld. Degenen die het verst van de volken zijn, komen eerst tot “renoe” (juicht); de tweede tot zestig; de derde tot zestig en zes; en de vierde tot tweeënzeventig.",
+          "notes": [
+            "“Renoe” is de Hebreeuwse vorm van “juicht”, uit Jeremia 31:7."
+          ],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנב א",
+            "occurrence": 1,
+            "paragraph": 5
+          }
+        },
+        {
+          "id": "8",
+          "nl": "Deze verlossingen zullen zijn in vier dieren, in de naam van JHWH die op hen rijdt. Dit is wat geschreven staat: “Want Gij rijdt op uw paarden, uw wagens zijn heil” (Habakuk 3:8). Tegenover hen zal beneden wakker worden: vier vaandels en twaalf stammen, in het geheim van: “JHWH is koning, JHWH is koning, JHWH zal koning zijn voor eeuwig en altijd” (Exodus 15:18). Twaalf letters zijn tegenover de twaalf stammen, en de twaalf aanzichten van de drie aartsvaders, waarvan gezegd is: “De aartsvaders, zij zijn de wagen.” En de tien stammen zijn duizend jaar, twee stammen tweehonderd jaar. Uit de tweeënveertig letters hangen de tweeënzeventig namen, dat zijn tweeënzeventig jaar na de twaalfhonderd. En dat zijn vierentwintig voor elk van de drie dieren. De vierentwintig heeft zijn geheim: “En de een riep tot de ander en zei” (Jesaja 6:3). En dat zijn drie groepen van de vierentwintig (vormen?): de ene groep zegt “heilig”, de tweede groep zegt “heilig”, de derde groep zegt “heilig”. Onmiddellijk wordt de linkerkant gewekt met de tweeënveertig letters, die oordeel voltrekt over Amalek.",
+          "notes": [],
+          "uncertainties": [
+            "Het getal tussen haakjes en de precieze indeling in groepen zijn in de bron niet zeker te lezen."
+          ],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנב א",
+            "occurrence": 1,
+            "paragraph": 6
+          }
+        },
+        {
+          "id": "9",
+          "nl": "Ook: “Als een vogelnest voor u op de weg voorkomt” (Deuteronomium 22:6): de meesters van de Schrift. “In elke boom”: de meesters van de Misjna, die zijn als jonge vogels die in de takken van de boom nestelen. Sommigen zeggen: “in elke boom”, dat zijn deze: Israël.",
+          "notes": [],
+          "uncertainties": [],
+          "sourceSegment": {
+            "file": "data/sources/containers-6.json",
+            "pageId": 261530,
+            "revision": 3087612,
+            "section": "רע\"מ דף רנב א",
+            "occurrence": 1,
+            "paragraph": 7
+          }
+        }
+      ]
+    }
+  ]
+}
