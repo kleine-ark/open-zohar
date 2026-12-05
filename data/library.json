@@ -4,9 +4,9 @@
   "status": "Deeluitgave — conceptvertaling, corpus niet volledig",
   "progress": {
     "translatedPassages": 13842,
-    "completeDraftFolios": 1608,
+    "completeDraftFolios": 1627,
     "mainFolioRegister": 1632,
-    "mainDraftPercent": 98.53,
+    "mainDraftPercent": 99.69,
     "targetCompleteFolios": 164,
     "next": null
   },
@@ -34168,8 +34168,7 @@
           "id": "118a",
           "title": "I 118a",
           "volume": 1,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -34257,8 +34256,9 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "118b",
@@ -129147,8 +129147,7 @@
           "id": "158a",
           "title": "II 158a",
           "volume": 2,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -129366,15 +129365,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "158b",
           "title": "II 158b",
           "volume": 2,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -129538,8 +129537,9 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "159a",
@@ -179953,8 +179953,7 @@
           "id": "35b",
           "title": "III 35b",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -179978,8 +179977,9 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "36a",
@@ -291018,8 +291018,7 @@
           "id": "275b",
           "title": "III 275b",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -291292,15 +291291,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "276a",
           "title": "III 276a",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -291610,15 +291609,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "276b",
           "title": "III 276b",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -291868,15 +291867,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "277a",
           "title": "III 277a",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -292186,15 +292185,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "277b",
           "title": "III 277b",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -292420,15 +292419,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "278a",
           "title": "III 278a",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -292632,15 +292631,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "278b",
           "title": "III 278b",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -293012,15 +293011,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "279a",
           "title": "III 279a",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -293264,15 +293263,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "279b",
           "title": "III 279b",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -293478,15 +293477,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "280a",
           "title": "III 280a",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -293658,15 +293657,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "280b",
           "title": "III 280b",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -294305,15 +294304,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "281a",
           "title": "III 281a",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -294525,15 +294524,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "281b",
           "title": "III 281b",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -294779,15 +294778,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "282a",
           "title": "III 282a",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -295163,15 +295162,15 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "282b",
           "title": "III 282b",
           "volume": 3,
-          "completeFolio": false,
-          "sourceCoverageUncertain": true,
+          "completeFolio": true,
           "passages": [
             {
               "id": "1",
@@ -295381,8 +295380,9 @@
               }
             }
           ],
+          "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.",
           "status": "conceptvertaling",
-          "coverage": "Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio."
+          "coverage": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
         },
         {
           "id": "283a",

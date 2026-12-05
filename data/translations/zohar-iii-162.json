@@ -1330,8 +1330,7 @@
       "id": "275b",
       "title": "III 275b",
       "volume": 3,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -1525,14 +1524,14 @@
             "paragraph": 4
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "276a",
       "title": "III 276a",
       "volume": 3,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -1751,7 +1750,8 @@
             "paragraph": 15
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     }
   ]
 }

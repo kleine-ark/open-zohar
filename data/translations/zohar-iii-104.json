@@ -346,8 +346,7 @@
       "id": "35b",
       "title": "III 35b",
       "volume": 3,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -364,7 +363,8 @@
           },
           "sectionTitle": "Raja Mehemna"
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "36a",

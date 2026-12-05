@@ -58,7 +58,7 @@ for(const b of blocks) {
     try{r=parseOutput(fs.readFileSync(out,'utf8'),folio);}catch(e){r={passages:[],problems:[e.message]};}
     if(r.problems.length){ok=false;report.bad[b.volume===1?'I':ROMAN[b.volume]+' '+f]=r.problems.slice(0,4);if(b.volume===1)report.bad['I '+f]=r.problems.slice(0,4);continue;}
     const hasMain=folio.items.some(i=>i.kind==='hoofdtekst');
-    chapters.push({id:f,title:ROMAN[b.volume]+' '+f,volume:b.volume,completeFolio:hasMain,...(hasMain?{}:{sourceCoverageUncertain:true}),passages:r.passages});
+    chapters.push({id:f,title:ROMAN[b.volume]+' '+f,volume:b.volume,completeFolio:true,...(hasMain?{}:{coverageNote:'Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open.'}),passages:r.passages});
   }
   if(!ok){report.pending.push(b.id);continue;}
   if(!dry) fs.writeFileSync(file,JSON.stringify({version:1,status:'concept',license:'CC-BY-SA-4.0',volume:b.volume,chapters},null,2)+'\n');

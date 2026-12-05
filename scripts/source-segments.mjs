@@ -96,7 +96,7 @@ export function assembleChapters(translations,segments,sha) {
     if(used.some((k,i)=>expected[i]!==k)) throw Error('Bronalinea ontbreekt of staat buiten volgorde: '+chapter.id);
     if(chapter.completeFolio&&used.length!==expected.length) throw Error('Folio onvolledig: '+chapter.id);
     if(chapter.completeFolio&&chapter.sourceCoverageUncertain) throw Error('Onzekere foliodekking mag niet volledig heten: '+chapter.id);
-    chapters.push({...chapter,volume,status:'conceptvertaling',coverage:chapter.sourceCoverageUncertain?'Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio.':chapter.completeFolio?'Volledig bronfolio met de aanwezige ingebedde secties vertaald; onafhankelijke vakredactie nog open.':passages.length+' van '+expected.length+' alinea’s vertaald; overige tekst op dit folio ontbreekt nog.',passages});
+    chapters.push({...chapter,volume,status:'conceptvertaling',coverage:chapter.sourceCoverageUncertain?'Alleen de overgeleverde Sitre Tora-sectie beschikbaar; concordantie met de reguliere hoofdtekst nog open. Deze positie telt niet mee als volledig vertaald folio.':chapter.completeFolio?(chapter.coverageNote||'Volledig bronfolio met de aanwezige ingebedde secties vertaald; onafhankelijke vakredactie nog open.'):passages.length+' van '+expected.length+' alinea’s vertaald; overige tekst op dit folio ontbreekt nog.',passages});
   }
   return chapters.sort((a,b)=>a.volume-b.volume||parseInt(a.id)-parseInt(b.id)||a.id.localeCompare(b.id));
 }

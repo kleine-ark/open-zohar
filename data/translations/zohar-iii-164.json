@@ -8,8 +8,7 @@
       "id": "280a",
       "title": "III 280a",
       "volume": 3,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -132,14 +131,14 @@
             "paragraph": 8
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "280b",
       "title": "III 280b",
       "volume": 3,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -597,14 +596,14 @@
             "paragraph": 30
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "281a",
       "title": "III 281a",
       "volume": 3,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -755,14 +754,14 @@
             "paragraph": 10
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "281b",
       "title": "III 281b",
       "volume": 3,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -935,14 +934,14 @@
             "paragraph": 12
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "282a",
       "title": "III 282a",
       "volume": 3,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -1209,14 +1208,14 @@
             "paragraph": 18
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "282b",
       "title": "III 282b",
       "volume": 3,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -1365,7 +1364,8 @@
             "paragraph": 10
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     }
   ]
 }

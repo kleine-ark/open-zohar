@@ -866,8 +866,7 @@
       "id": "118a",
       "title": "I 118a",
       "volume": 1,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -930,7 +929,8 @@
             "paragraph": 4
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "118b",

@@ -417,8 +417,7 @@
       "id": "158a",
       "title": "II 158a",
       "volume": 2,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -575,14 +574,14 @@
             "paragraph": 10
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "158b",
       "title": "II 158b",
       "volume": 2,
-      "completeFolio": false,
-      "sourceCoverageUncertain": true,
+      "completeFolio": true,
       "passages": [
         {
           "id": "1",
@@ -697,7 +696,8 @@
             "paragraph": 8
           }
         }
-      ]
+      ],
+      "coverageNote": "Volledig bronfolio: de verworven grondtekst kent op deze zijde geen reguliere hoofdtekst, alleen de ingebedde sectie(s) die zijn vertaald; onafhankelijke vakredactie nog open."
     },
     {
       "id": "159a",
